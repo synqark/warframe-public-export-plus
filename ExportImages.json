@@ -65,6 +65,9 @@
     "/Lotus/Interface/Cards/Images/AbilityAugments/BrokenDestructAugmentCard.jpg": {
         "contentHash": "00_fw99csecDM7WoxDbYNt2oA"
     },
+    "/Lotus/Interface/Cards/Images/AbilityAugments/ChoirEruptAugmentCard.jpg": {
+        "contentHash": "00_XKignhTRju2c33MJ0lc4kw"
+    },
     "/Lotus/Interface/Cards/Images/AbilityAugments/ChoirPoolAugmentCard.jpg": {
         "contentHash": "00_-ohXH7EnWFdzsdhn1gqWMw"
     },
@@ -91,6 +94,9 @@
     },
     "/Lotus/Interface/Cards/Images/AbilityAugments/DagathApparitionAugment.jpg": {
         "contentHash": "00_iRgikUG-RdqyDs+Q3qOdpQ"
+    },
+    "/Lotus/Interface/Cards/Images/AbilityAugments/DagathHorseAugmentCard.jpg": {
+        "contentHash": "00_bjU4RiuEaDn1ejDaeJjH0Q"
     },
     "/Lotus/Interface/Cards/Images/AbilityAugments/EmberFireBlastAugment2.jpg": {
         "contentHash": "00_H8fJB+iYpoGY+QepzwFm2Q"
@@ -461,8 +467,14 @@
     "/Lotus/Interface/Cards/Images/AbilityAugments/RhinoStompAugment.jpg": {
         "contentHash": "00_T5KMuCHcRVXhAo5xzVZ2Uw"
     },
+    "/Lotus/Interface/Cards/Images/AbilityAugments/RunnerRedlineAugmentCard.jpg": {
+        "contentHash": "00_2WmNWnN1zWG5hc0nZVGcKg"
+    },
     "/Lotus/Interface/Cards/Images/AbilityAugments/RunnerTransferAugment.jpg": {
         "contentHash": "00_3No2o7eSe7OOwsZG5FgmtA"
+    },
+    "/Lotus/Interface/Cards/Images/AbilityAugments/SandmanPassiveAugmentCard.jpg": {
+        "contentHash": "00_xawDtTgg4kYABLXfouHBTA"
     },
     "/Lotus/Interface/Cards/Images/AbilityAugments/SarynContagionAugment.jpg": {
         "contentHash": "00_jVip-mlzqd6g1BTZsmpu+Q"
@@ -704,6 +716,9 @@
     "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingEventColdStatusMeleeMod.jpg": {
         "contentHash": "00_Tpa0LaSJ3Refhi3gAgSJ+A"
     },
+    "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingEventCorrosiveMeleeDamageMeleeMod.jpg": {
+        "contentHash": "00_FhBQkSBJpnXhdqP-QrwJOA"
+    },
     "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingEventElectricityStatusMeleeMod.jpg": {
         "contentHash": "00_SEqHVQpXfI4ytM94JasuZw"
     },
@@ -766,6 +781,9 @@
     },
     "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingEventColdStatusRifleMod.jpg": {
         "contentHash": "00_7NcQs+sLBl9h2BwWWvc+qg"
+    },
+    "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingEventCorrosiveAmmoMaxRifleMod.jpg": {
+        "contentHash": "00_LV1+dQx5Y8GBv-ZWvcZ6nQ"
     },
     "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingEventElectricityStatusRifleMod.jpg": {
         "contentHash": "00_C5gWDf7RjzC-87RGeUVusw"
@@ -902,6 +920,12 @@
     "/Lotus/Interface/Cards/Images/Auras/PlayerMeleeStartingComboAuraMod.jpg": {
         "contentHash": "00_y0g6CFeN0gZqZ3v9Wbx9xw"
     },
+    "/Lotus/Interface/Cards/Images/Auras/PlayerOvershieldMaxAuraMod.jpg": {
+        "contentHash": "00_Ea-PS3NT2sHzo-N3zqPfRA"
+    },
+    "/Lotus/Interface/Cards/Images/Auras/PlayerStatusChanceAuraMod.jpg": {
+        "contentHash": "00_K3tf6awfajN9W11ZaT1U-Q"
+    },
     "/Lotus/Interface/Cards/Images/Auras/PlayerWeakpointCriticalChanceAuraMod.jpg": {
         "contentHash": "00_LMBmLAHjDy0HX890tW7B0w"
     },
@@ -973,6 +997,9 @@
     },
     "/Lotus/Interface/Cards/Images/AvatarMods/AvatarEnergyRegenMod.jpg": {
         "contentHash": "00_CfE8MTPe3j7spU0zaAZc6Q"
+    },
+    "/Lotus/Interface/Cards/Images/AvatarMods/AvatarHealthRegenMaxMod.jpg": {
+        "contentHash": "00_76bGnCff+3F3qm55-T-FVg"
     },
     "/Lotus/Interface/Cards/Images/AvatarMods/AvatarHeavyImpactMod.jpg": {
         "contentHash": "00_i1kwC57Zk+d0sXW5FwEu6A"
@@ -1084,6 +1111,12 @@
     },
     "/Lotus/Interface/Cards/Images/DataSpike/DataSpikeIntruderMod.jpg": {
         "contentHash": "00_ylRrrRgEMv2lVKTPYmstPQ"
+    },
+    "/Lotus/Interface/Cards/Images/DataSpike/ElementalAmmoOnEximusExecutionMod.jpg": {
+        "contentHash": "00_Cl0CIf+EUYjFICPA7-gz8A"
+    },
+    "/Lotus/Interface/Cards/Images/DataSpike/ExplodeOnExecutionMod.jpg": {
+        "contentHash": "00_BOI+vmkY9Vvhy8Jhv+5Z2w"
     },
     "/Lotus/Interface/Cards/Images/DataSpike/OnExecutionAmmoMod.jpg": {
         "contentHash": "00_Wi3MJkBjMOspAhzB6rM-MQ"
@@ -1409,6 +1442,9 @@
     "/Lotus/Interface/Cards/Images/Kubrow/KubrowColdConversionMod.jpg": {
         "contentHash": "00_glLoytAK3crxNO+nfaG9-A"
     },
+    "/Lotus/Interface/Cards/Images/Kubrow/KubrowCorrosiveEventMeleeMod.jpg": {
+        "contentHash": "00_b9NtqbYReqZjo-SsOJkpcg"
+    },
     "/Lotus/Interface/Cards/Images/Kubrow/KubrowDig.jpg": {
         "contentHash": "00_hlYetPvcc+jOpXjmHQOt8g"
     },
@@ -1478,6 +1514,9 @@
     "/Lotus/Interface/Cards/Images/Kubrow/KubrowVIPChase.jpg": {
         "contentHash": "00_QC1RQ8KcyLQ87KD-SqTUWA"
     },
+    "/Lotus/Interface/Cards/Images/Kubrow/WeaponTauDamageMod.jpg": {
+        "contentHash": "00_Pqi4yr0Xe-M02BAy1-4YWQ"
+    },
     "/Lotus/Interface/Cards/Images/Melee/AckBruntNightwatchMod.jpg": {
         "contentHash": "00_M0Znl0RLPap0OQWulfForg"
     },
@@ -1498,6 +1537,9 @@
     },
     "/Lotus/Interface/Cards/Images/Melee/ComboTimeStatusChanceMod.jpg": {
         "contentHash": "00_v7ovG1veSvM1D5QsFfbxfA"
+    },
+    "/Lotus/Interface/Cards/Images/Melee/CorrosiveRangeMeleeMod.jpg": {
+        "contentHash": "00_anBSNFre50Wd9lCsfyjF6Q"
     },
     "/Lotus/Interface/Cards/Images/Melee/CorruptedChargeDmgForChargeSpeedMod.jpg": {
         "contentHash": "00_nHFsyfyqJbrpPoH8QeO6nQ"
@@ -1675,6 +1717,9 @@
     },
     "/Lotus/Interface/Cards/Images/Melee/WeaponProcTimeMeleeMod.jpg": {
         "contentHash": "00_0pKj8gL9I8u2JUp1CjIDpw"
+    },
+    "/Lotus/Interface/Cards/Images/Melee/WeaponTauDamageMod.jpg": {
+        "contentHash": "00_BG6r1GNeSrklTh34GVFyCg"
     },
     "/Lotus/Interface/Cards/Images/MeleeChanneling/ChannelingArmour.jpg": {
         "contentHash": "00_hf2penrrwNjH90VK2SSo+Q"
@@ -1868,9 +1913,6 @@
     "/Lotus/Interface/Cards/Images/Nightwave/GlaxionNightwaveMod.jpg": {
         "contentHash": "00_KCOzaEUjdHFa1Vh-7f1KYg"
     },
-    "/Lotus/Interface/Cards/Images/Nightwave/NightwaveAkjagaraAugmentMod.jpg": {
-        "contentHash": "00_AbyONcBny6UrC6ii+aa4wQ"
-    },
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveBasmuAugmentMod.jpg": {
         "contentHash": "00_w4ZMIvS-3NTzxSjo7ukSMA"
     },
@@ -1885,9 +1927,6 @@
     },
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveEmbolistAugmentMod.jpg": {
         "contentHash": "00_8F2TegMBFZvUa6WWD1JKWw"
-    },
-    "/Lotus/Interface/Cards/Images/Nightwave/NightwaveGorgonAugmentMod.jpg": {
-        "contentHash": "00_6XjDi1PfHcGA3fQvgxQO1Q"
     },
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveHemaAugmentMod.jpg": {
         "contentHash": "00_kiZ1RGuL+d3V+4W4py8TzA"
@@ -1919,9 +1958,6 @@
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveTiberonAugmentMod.jpg": {
         "contentHash": "00_+H3F-7EdkbNPezd2A4lD2w"
     },
-    "/Lotus/Interface/Cards/Images/Nightwave/NightwaveTigrisAugmentMod.jpg": {
-        "contentHash": "00_N05nhY+qqWwuRZJSzdUZyg"
-    },
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveTnJetTurbinePistolAugmentMod.jpg": {
         "contentHash": "00_hmLUQch5v7iJtOQ0Pksvvg"
     },
@@ -1930,9 +1966,6 @@
     },
     "/Lotus/Interface/Cards/Images/Nightwave/NightwaveVenatoAugmentMod.jpg": {
         "contentHash": "00_916Tjjw9OC4ay0H42D3LdA"
-    },
-    "/Lotus/Interface/Cards/Images/Nightwave/NightwaveZylokAugmentMod.jpg": {
-        "contentHash": "00_fmqfdiPNdu9r+mdHisNTwg"
     },
     "/Lotus/Interface/Cards/Images/Nightwave/SobekNightwaveMod.jpg": {
         "contentHash": "00_FHd736CJ-qo+04Aqh9SYvQ"
@@ -1966,6 +1999,9 @@
     },
     "/Lotus/Interface/Cards/Images/Parkour/AntigravDilator.jpg": {
         "contentHash": "00_L3wh6RV7Y5fr6pD2LtcRYA"
+    },
+    "/Lotus/Interface/Cards/Images/Parkour/AvatarParkourArmorRegenMod.jpg": {
+        "contentHash": "00_cOEdmRMYbyXIq5O27vmsdw"
     },
     "/Lotus/Interface/Cards/Images/Parkour/ElectricityParkourTwoMod.jpg": {
         "contentHash": "00_q0vzpAmPLVfV965eLTVVFA"
@@ -2240,6 +2276,9 @@
     "/Lotus/Interface/Cards/Images/Pistol/CorpusArenaDetronMod.jpg": {
         "contentHash": "00_-ps2LzmIef8F0cjAK6hJIg"
     },
+    "/Lotus/Interface/Cards/Images/Pistol/CorrosiveCritChancePistolMod.jpg": {
+        "contentHash": "00_etQRz+384RS9f7I7Bov7cw"
+    },
     "/Lotus/Interface/Cards/Images/Pistol/CorruptedCritChanceFireRatePistolMod.jpg": {
         "contentHash": "00_Rt5TOetOckQTbjehbB7Vkw"
     },
@@ -2305,6 +2344,12 @@
     },
     "/Lotus/Interface/Cards/Images/Pistol/MagnusNightwaveMod.jpg": {
         "contentHash": "00_tbquLldAHHMgQceoYgMSPw"
+    },
+    "/Lotus/Interface/Cards/Images/Pistol/PistolAllianceModA.jpg": {
+        "contentHash": "00_016sGmVgrpdNhcGMUO1StA"
+    },
+    "/Lotus/Interface/Cards/Images/Pistol/PistolAllianceModB.jpg": {
+        "contentHash": "00_fjIoJRxNXGG4Dzte8wMxQA"
     },
     "/Lotus/Interface/Cards/Images/Pistol/PistolAmmoMaxMod.jpg": {
         "contentHash": "00_NYBjsp0zZegKAJOSRSJv9Q"
@@ -2396,14 +2441,23 @@
     "/Lotus/Interface/Cards/Images/Pistol/WeaponPistolFactionDamageMurmurs.jpg": {
         "contentHash": "00_q5E+dHF5vFM-kbIVWXRz6A"
     },
+    "/Lotus/Interface/Cards/Images/Pistol/WeaponPistolWeakpointDamageMod.jpg": {
+        "contentHash": "00_0N+-O+8LBkHvs9eXyRsw5w"
+    },
     "/Lotus/Interface/Cards/Images/Pistol/WeaponProcTimePistolMod.jpg": {
         "contentHash": "00_Uj21SBtkQSTc2nEIUgOr7Q"
     },
     "/Lotus/Interface/Cards/Images/Pistol/WeaponProjectileSpeedPistolMod.jpg": {
         "contentHash": "00_5mzJW4Y-dVFuFqVMahbUqA"
     },
+    "/Lotus/Interface/Cards/Images/Pistol/WeaponTauDamageMod.jpg": {
+        "contentHash": "00_CMOVcSieAqGkrvmPnftL0g"
+    },
     "/Lotus/Interface/Cards/Images/Pistol/WeaponWeakpointCriticalChanceMod.jpg": {
         "contentHash": "00_VLKbsGCWl31vstqrtpxsuQ"
+    },
+    "/Lotus/Interface/Cards/Images/Pistol/WeaponWeakpointMercyKillPistolMod.jpg": {
+        "contentHash": "00_v4Jtxrg1SfF9cPrY5qRH2A"
     },
     "/Lotus/Interface/Cards/Images/PvP/Augments/AntiMatterAugment.jpg": {
         "contentHash": "00_KZp6NEMi-h-07iYw4OnbYw"
@@ -3002,6 +3056,9 @@
     "/Lotus/Interface/Cards/Images/Rifle/BowMultiShotOnHitMod.jpg": {
         "contentHash": "00_0xsPvCRIz4XIPNcYLZNT6Q"
     },
+    "/Lotus/Interface/Cards/Images/Rifle/CorrosiveFireRateRifleMod.jpg": {
+        "contentHash": "00_OI+Pqmecm4U2aj5KHg+xrA"
+    },
     "/Lotus/Interface/Cards/Images/Rifle/CorruptedCriticalRateForFireRateMod.jpg": {
         "contentHash": "00_5H0C57DQilPdpFUxK9p7Yg"
     },
@@ -3221,11 +3278,20 @@
     "/Lotus/Interface/Cards/Images/Rifle/WeaponResistSelfDamageMod.jpg": {
         "contentHash": "00_iyRSOf8IXY1YMh9JEuoDjQ"
     },
+    "/Lotus/Interface/Cards/Images/Rifle/WeaponRifleWeakpointDamageMod.jpg": {
+        "contentHash": "00_0HokuXC6LXP6sejB6mf4Tg"
+    },
     "/Lotus/Interface/Cards/Images/Rifle/WeaponSpreadFreezeProcsMod.jpg": {
         "contentHash": "00_gQ07ZCYgfRONB5bE40SruQ"
     },
+    "/Lotus/Interface/Cards/Images/Rifle/WeaponTauDamageMod.jpg": {
+        "contentHash": "00_len0Lp0ywRZOXASOZsBP-g"
+    },
     "/Lotus/Interface/Cards/Images/Rifle/WeaponWeakpointCriticalChanceMod.jpg": {
         "contentHash": "00_sKkNx8QS5fztCSYjcq0hCg"
+    },
+    "/Lotus/Interface/Cards/Images/Rifle/WeaponWeakpointMercyKillRifleMod.jpg": {
+        "contentHash": "00_3SQtjKTPfq+W+ZqaV2KeVw"
     },
     "/Lotus/Interface/Cards/Images/SentinelShieldingPrecept.jpg": {
         "contentHash": "00_iaDIgOr58cUsd7MKXaukQg"
@@ -3509,6 +3575,9 @@
     "/Lotus/Interface/Cards/Images/Shotgun/ColdDmgReloadSpeedMod.jpg": {
         "contentHash": "00_2P1Vir5aD+dJv+IefMszCA"
     },
+    "/Lotus/Interface/Cards/Images/Shotgun/CorrosiveCritDamageShotgunMod.jpg": {
+        "contentHash": "00_ecMcThhHdJjYW1tvB-9TkQ"
+    },
     "/Lotus/Interface/Cards/Images/Shotgun/CorruptedClipsizeForReloadShotgunMod.jpg": {
         "contentHash": "00_jjfU3Ur0JafmOUzR8GsJYA"
     },
@@ -3661,6 +3730,18 @@
     },
     "/Lotus/Interface/Cards/Images/Shotgun/WeaponShotgunFactionDamageMurmurs.jpg": {
         "contentHash": "00_0P1q4KQVaeaQbA0JTRfnrA"
+    },
+    "/Lotus/Interface/Cards/Images/Shotgun/WeaponShotgunWeakpointDamageMod.jpg": {
+        "contentHash": "00_1xRrC+rKg1fiDOScOO3pWg"
+    },
+    "/Lotus/Interface/Cards/Images/Shotgun/WeaponTauDamageMod.jpg": {
+        "contentHash": "00_15BPpcq5BBPQuHJtAKCP2g"
+    },
+    "/Lotus/Interface/Cards/Images/Shotgun/WeaponWeakpointMercyKillShotgunMod.jpg": {
+        "contentHash": "00_fmKpW+Q-BOTeE0IL1vGFoA"
+    },
+    "/Lotus/Interface/Cards/Images/Shotgun/WeaponWeakpointVoidStatusShotgunMod.jpg": {
+        "contentHash": "00_m6vUBYPD4470muGMcoyO7g"
     },
     "/Lotus/Interface/Cards/Images/Simaris/EnergyPickupGivesStrengthMod.jpg": {
         "contentHash": "00_T1pGX3W-Oq2dstIgmHrFxw"
@@ -4001,6 +4082,21 @@
     "/Lotus/Interface/Cards/Images/Zanukas/ZanukaPetTeslaShotPrecept.jpg": {
         "contentHash": "00_RbaO+9PfI4Dl1n6sniS0Zg"
     },
+    "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterA.png": {
+        "contentHash": "00_1FPbADNDMLqxCokEixD1OQ"
+    },
+    "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterB.png": {
+        "contentHash": "00_dbQDR7zeeS4+3m0M8qsl1w"
+    },
+    "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterC.png": {
+        "contentHash": "00_hXOUh+1FqwXGYw5csOUCsg"
+    },
+    "/Lotus/Interface/FragmentArtwork/GlaiveExcaliburMuralPoster.png": {
+        "contentHash": "00_GIAjTxH5fNGuTaYJoenO2A"
+    },
+    "/Lotus/Interface/FragmentArtwork/GlaiveUrielMuralPoster.png": {
+        "contentHash": "00_SWY5HPqvYH5FvQLbJtl4LQ"
+    },
     "/Lotus/Interface/FragmentArtwork/JavisExperimentsA.png": {
         "contentHash": "00_r+xAzKg4MW5cxIIKaIQZKQ"
     },
@@ -4057,6 +4153,15 @@
     },
     "/Lotus/Interface/FragmentArtwork/NokkoMushroomScrawlPosterG.png": {
         "contentHash": "00_jucFjNAPahw4zaY7Z29HrA"
+    },
+    "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterA.png": {
+        "contentHash": "00_Ig9CRLsEmUDTYAaQTdVyLw"
+    },
+    "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterB.png": {
+        "contentHash": "00_okOn28hLv9WsBQTxagyjyw"
+    },
+    "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterC.png": {
+        "contentHash": "00_IokmXwIK3QvBsl2zmwTIVA"
     },
     "/Lotus/Interface/Glyphs/Halloween2016A.png": {
         "contentHash": "00_AX0ashOxpzjs4Leo0x6FRQ",
@@ -4361,6 +4466,18 @@
     },
     "/Lotus/Interface/Icons/Abilities/BrokenFrameVoidRot.png": {
         "contentHash": "00_SwIoEGUuuRgmObW-pqBTGA"
+    },
+    "/Lotus/Interface/Icons/Abilities/BryskoBloodGambit.png": {
+        "contentHash": "00_RIaea5mFLufNqkAWph3LAA"
+    },
+    "/Lotus/Interface/Icons/Abilities/BryskoCorecracker.png": {
+        "contentHash": "00_Y71KXQQueSdHBbLLp-o4tQ"
+    },
+    "/Lotus/Interface/Icons/Abilities/BryskoDeadmansHand.png": {
+        "contentHash": "00_hQb9-bR2p27RRg3HJ2894A"
+    },
+    "/Lotus/Interface/Icons/Abilities/BryskoTakedown.png": {
+        "contentHash": "00_Ya+XKptEIlVoCz7ZI3hX-Q"
     },
     "/Lotus/Interface/Icons/Abilities/CalibanShockwave.png": {
         "contentHash": "00_lMoTTUL2+mzYlm9FLODnnA"
@@ -5549,6 +5666,45 @@
     },
     "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneProjectionSteelPathWarcrimesB.png": {
         "contentHash": "00_GF5MHuW9EvuC9o6rMdNvfw"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauA.png": {
+        "contentHash": "00_LzPnYEaFZOaQlrqVakg0BQ"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauB.png": {
+        "contentHash": "00_WPAbjbTBHPQMFAXHm8V6iQ"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauC.png": {
+        "contentHash": "00_Buuxqnbr2wEHG3NZFvrpIw"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauD.png": {
+        "contentHash": "00_N-7zptPlkeXZDNBE2HGzww"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauE.png": {
+        "contentHash": "00_aUTTjLgrbKk+NvOWq-OFPw"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauF.png": {
+        "contentHash": "00_V3LR31u44Qp3ZAB+gf5uPQ"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauG.png": {
+        "contentHash": "00_KcT1u5C6Su-FYwf3eSRSbA"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauH.png": {
+        "contentHash": "00_xRmA4IXmW0QAJVkM4Z42Zg"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauI.png": {
+        "contentHash": "00_N+nXhrwe-xL21nSdBBqgnA"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauJ.png": {
+        "contentHash": "00_nI5ekR-6Crvi0Yy17M1GAw"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauK.png": {
+        "contentHash": "00_oxvHDMv8n9usqa+10BIPEA"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauL.png": {
+        "contentHash": "00_PxADUTrP2I710tYHhtBtsQ"
+    },
+    "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauM.png": {
+        "contentHash": "00_-31BhYryE8lKVOW6RZltvg"
     },
     "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArmourOnOperatorMode.png": {
         "contentHash": "00_2MN8XD1P+l1xDy7hsfAXvg"
@@ -7157,6 +7313,18 @@
     "/Lotus/Interface/Icons/Player/BrokenframeAvatarDark.png": {
         "contentHash": "00_5l+zKyEDi-BZ-rxnE-9UUA",
         "forumName": "BrokenframeAvatarDark"
+    },
+    "/Lotus/Interface/Icons/Player/BryskoAltAvatarBright.png": {
+        "contentHash": "00_gQ1zO7Q+BL9PeKMMxopJww"
+    },
+    "/Lotus/Interface/Icons/Player/BryskoAltAvatarDark.png": {
+        "contentHash": "00_JME8fjqei6EG37rDfGCH1w"
+    },
+    "/Lotus/Interface/Icons/Player/BryskoAvatarBright.png": {
+        "contentHash": "00_RFNfb6R84e9iCMKLA8eA5Q"
+    },
+    "/Lotus/Interface/Icons/Player/BryskoAvatarDark.png": {
+        "contentHash": "00_bJh3agVXBjmFN8rMCLXH9w"
     },
     "/Lotus/Interface/Icons/Player/BuriedDebtsGlyph.png": {
         "contentHash": "00_06gVfpypLpiOH9QLX8SCDQ",
@@ -10895,6 +11063,9 @@
         "contentHash": "00_bME+mwb9v8Efg4Fm+N732A",
         "forumName": "KoumeiAvatarDark"
     },
+    "/Lotus/Interface/Icons/Player/KoumeiDeluxeAvatar.png": {
+        "contentHash": "00_45dkdgzfV2Bt5tOzv+199w"
+    },
     "/Lotus/Interface/Icons/Player/KoumeiDieGlyph.png": {
         "contentHash": "00_ESYJFMYPXUgysgJ119r7jg"
     },
@@ -10924,6 +11095,15 @@
     },
     "/Lotus/Interface/Icons/Player/KullervoDeluxeAvatar.png": {
         "contentHash": "00_bKCCilwJpRgwbEWm+maRlw"
+    },
+    "/Lotus/Interface/Icons/Player/KullervoPrimeAvatarBright.png": {
+        "contentHash": "00_gImHTuWQoq9Ydv1pKuCiJQ"
+    },
+    "/Lotus/Interface/Icons/Player/KullervoPrimeAvatarDark.png": {
+        "contentHash": "00_fn8PV0MD4oihHuBRVw1JGw"
+    },
+    "/Lotus/Interface/Icons/Player/LNY2027RamGlyph.png": {
+        "contentHash": "00_Pn70fqJSgkZrAuFWIBe0wA"
     },
     "/Lotus/Interface/Icons/Player/LavosAltAvatarBright.png": {
         "contentHash": "00_JDQCM3YjlElDjQqZHAMFtQ",
@@ -10963,6 +11143,12 @@
     "/Lotus/Interface/Icons/Player/LegendaryElofGlyph.png": {
         "contentHash": "00_02BNHvRqRLSTdRGcfEqbjQ",
         "forumName": "LegendaryElofGlyph"
+    },
+    "/Lotus/Interface/Icons/Player/LegendaryGlyphElof.png": {
+        "contentHash": "00_9eP8Caag0JyXXLvRzxfQbA"
+    },
+    "/Lotus/Interface/Icons/Player/LegendaryGlyphJqmac.png": {
+        "contentHash": "00_dfdCPbgGdyLyHBaUnjU9yA"
     },
     "/Lotus/Interface/Icons/Player/LegendaryOculoxGlyph.png": {
         "contentHash": "00_oabd3c9MJRECkENkkVgX4A"
@@ -12120,9 +12306,15 @@
         "contentHash": "00_zB3gd7KRaQ3djyDAgQJFEA",
         "forumName": "StarDaysCervulitePatGlyph"
     },
+    "/Lotus/Interface/Icons/Player/StarDaysJeldrinGlyph.png": {
+        "contentHash": "00_sK27fY2C8146mXnSdqpddQ"
+    },
     "/Lotus/Interface/Icons/Player/StarDaysKavat2023512.png": {
         "contentHash": "00_gRFMtQMDCTHg1oKRzCd1BA",
         "forumName": "StarDaysKavat2023512"
+    },
+    "/Lotus/Interface/Icons/Player/StarDaysLaryndeGlyph.png": {
+        "contentHash": "00_KAl7Ia-j48uYP+thX4v2nQ"
     },
     "/Lotus/Interface/Icons/Player/StarDaysLyonGlyph.png": {
         "contentHash": "00_GG03wuBivHEbwlHrPyQigw"
@@ -12140,6 +12332,9 @@
     "/Lotus/Interface/Icons/Player/StarDaysTicker2023512.png": {
         "contentHash": "00_ZqinfDH13Y8q6ckg78iTdQ",
         "forumName": "StarDaysTicker2023512"
+    },
+    "/Lotus/Interface/Icons/Player/StarDaysZoffGlyph.png": {
+        "contentHash": "00_9kRtRF0AR-JKkLzXm2dc1g"
     },
     "/Lotus/Interface/Icons/Player/StarfinderSocietyGlyph.png": {
         "contentHash": "00_ssP+rAvbs2fKuYGvDFz+Zg"
@@ -12364,6 +12559,21 @@
     },
     "/Lotus/Interface/Icons/Player/TennobaumAdisGlyph.png": {
         "contentHash": "00_EJ7MiQg9D9eZ8AqGPiRx5w"
+    },
+    "/Lotus/Interface/Icons/Player/TennobaumAlbrechtGlyph.png": {
+        "contentHash": "00_Z2Ue7oSH2i14UCHv9t9Q-w"
+    },
+    "/Lotus/Interface/Icons/Player/TennobaumBryskoGlyph.png": {
+        "contentHash": "00_pNp00fEDnh3+0rgFbK8egA"
+    },
+    "/Lotus/Interface/Icons/Player/TennobaumFormaGlyph.png": {
+        "contentHash": "00_nf6bnKckgLxqU7MRarDXwg"
+    },
+    "/Lotus/Interface/Icons/Player/TennobaumGiftGlyph.png": {
+        "contentHash": "00_qKcccOZswltWXmDhjhnmjQ"
+    },
+    "/Lotus/Interface/Icons/Player/TennobaumLaryndeGlyph.png": {
+        "contentHash": "00_PgETYdV5IFl0E-TgbKYfsw"
     },
     "/Lotus/Interface/Icons/Player/TennobaumLyonGlyph.png": {
         "contentHash": "00_5LAK+TSMGB5Prt3Bgd2XKg"
@@ -14092,6 +14302,12 @@
     "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BrawlerNoble.png": {
         "contentHash": "00_AUpzyEV+CA2VuxfRx66cLA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BryskoAgile.png": {
+        "contentHash": "00_u8k+NuYE1ZvJz382DzaxQw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BryskoNoble.png": {
+        "contentHash": "00_DAyvPqH17jr49TvqBirwfg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/AnimationSets/CalibanAgile.png": {
         "contentHash": "00_9FdJp1UG13ZCYShMWp55nQ"
     },
@@ -14674,6 +14890,96 @@
     "/Lotus/Interface/Icons/StoreIcons/Boosters/ResourceBoosterOrangeSilver.png": {
         "contentHash": "00_XYZF6rYKHRs7X3IPAniX6A"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirCollapsedUnderground.png": {
+        "contentHash": "00_Kuco03nRoG97HyeIQ1dKtw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirLavoPlayplace.png": {
+        "contentHash": "00_tIw9AC39-pLTYf+G44V+aA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirOrbitArcade.png": {
+        "contentHash": "00_OD-oaO91BbUdtGTuczs41A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirSummerTenements.png": {
+        "contentHash": "00_fUM3S8MBA-0MYLBp+DmsPw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirTechTitans.png": {
+        "contentHash": "00_S9ErL8EYW1sDINolpDISWQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiFallOldTown.png": {
+        "contentHash": "00_+BtBywSgx5V54BdTKWgxzQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiOrbitArcade.png": {
+        "contentHash": "00_MFKYJ-4KbLQN4T8BP8uRZQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiSummerTerrace.png": {
+        "contentHash": "00_BrOMOIyz1IYE67PLNq59Dg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiWinterHollvanianIntersection.png": {
+        "contentHash": "00_VEJ6592LgJuPqheYkccEBA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiWinterSolsticeSquare.png": {
+        "contentHash": "00_a-RE-JPa6daRCYNHWsO3Hg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianIntersection.png": {
+        "contentHash": "00_RE65luQa2rY4Qj-ChfxL8g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianTenements.png": {
+        "contentHash": "00_FSgUIaNELAj-Keesiuoh5g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianTerrace.png": {
+        "contentHash": "00_lXhdcSoiYi10m33+P1IAdA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurOrbitArcade.png": {
+        "contentHash": "00_5Hkls7kmlMJTJmeJtMOLVw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurRoundtable.png": {
+        "contentHash": "00_GLYb+QdrHSarANMux6ttYA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorFallOldTown.png": {
+        "contentHash": "00_EpzoH+h6EfeK7K9zFDzQvQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorLavoPlayplace.png": {
+        "contentHash": "00_pdUpB34Hls2sPa1V477HUQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorPLZG.png": {
+        "contentHash": "00_nh-q1qXZxkgmgmk5zSikUQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorRoundtable.png": {
+        "contentHash": "00_LTDVSMwjfB1+fF77-KSUeA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorSummerTerrace.png": {
+        "contentHash": "00_uQNfCJW1p6RWdsaX-wXhmA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieCollapsedUnderground.png": {
+        "contentHash": "00_4NtY5+IvOG1aQArZEC-xog"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieHollvaniaZoo.png": {
+        "contentHash": "00_JNLCi-H9NgltSMlnEm5j3Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieSolsticeSquare.png": {
+        "contentHash": "00_KRkHc-sGNc9hq0SguAv-HA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieSubwayJunction.png": {
+        "contentHash": "00_cgFmanOlVFyljdQfpsPBLw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieTenementsinSummer.png": {
+        "contentHash": "00_U5KbknfMSG7anBmi8lSlLQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyCentralMallSubway.png": {
+        "contentHash": "00_I9r-U5on8uIpNkv5D8agHQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyHistoricFallQuarter.png": {
+        "contentHash": "00_nkFFnTLUfpzavzGdiHjKrw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyHistoricSpringQuarter.png": {
+        "contentHash": "00_9qHHDilU7a+4MtbjzqmUQQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyRoundtable.png": {
+        "contentHash": "00_aSl0fu8mK7+KjpNz1YxT5A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincySummerTerrace.png": {
+        "contentHash": "00_EkSkPrLCrtM9Xij3LHvM3g"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Captura/1999/RJLasXStadiumBossArena.png": {
         "contentHash": "00_SwadTUk0mRImmjjhVU-FGA"
     },
@@ -15121,6 +15427,42 @@
     "/Lotus/Interface/Icons/StoreIcons/Captura/TWWMountainPeakHub.png": {
         "contentHash": "00_pgrjN8JkTBZsJuaLYp2jvQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaBoss.png": {
+        "contentHash": "00_+OR+OnVTtftJmkl6OIwmcQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaCannon.png": {
+        "contentHash": "00_7ml9owkmo0PJoVLTRIBiKQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaHub.png": {
+        "contentHash": "00_1ZlAvWpXjQQa3nRRPIm0dA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubCasino.png": {
+        "contentHash": "00_PrpK7SlSJ1Z49p3DLFaiKQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubDocks.png": {
+        "contentHash": "00_jX437haCLmoxLH+1hfgnkg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubJunkyard.png": {
+        "contentHash": "00_C0YxZ2Bm8X0lrHTXf4itHg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkCasino.png": {
+        "contentHash": "00_m5cTOLaKmSKT9nWy5TRMYw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkDocks.png": {
+        "contentHash": "00_2-WtEh4Cyuu+pcsw2rBRCw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkJunkyard.png": {
+        "contentHash": "00_boFdZaMJHFzUDoD6W1sEcw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultFiltration.png": {
+        "contentHash": "00_yZcpFQ3uc5MorwVJfrrzdg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultIncubation.png": {
+        "contentHash": "00_4IaPBv9Y+YY-MBp7LYPs5g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultNostalgia.png": {
+        "contentHash": "00_oQspBdfYaOCd3FjmywEdTA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonHarrowRedVeilTemple.png": {
         "contentHash": "00_Kq89dZ3GRf1d6kGzDfcyVg"
     },
@@ -15189,6 +15531,12 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileTauOldPeaceQuestFortTennadis.png": {
         "contentHash": "00_A7nxOUrrDTyUp+QWzUvfDw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/PeritaHMFlora.png": {
+        "contentHash": "00_NKr3xfpI6EmHMnXlbrSRZw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/QuestAlbrechtsHideaway.png": {
+        "contentHash": "00_FaXUbzPl+8EReZcN6+C0nA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Captura/TeacherCell.png": {
         "contentHash": "00_LhM0SMFmOFBS1Owzy0QyAw"
@@ -16564,6 +16912,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Companions/Sentinels/Types/WyrmPrime.png": {
         "contentHash": "00_Fy3JZGRokv3jiD2IGujAhg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Companions/Zanukas/BryskoHoundSkin.png": {
+        "contentHash": "00_vP6fmZlMx0RKXrtbfCsNKg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Companions/Zanukas/ZanukaPetBodyA.png": {
         "contentHash": "00_f+IhT1CaR5zG31rdcU497w"
     },
@@ -17143,6 +17494,15 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnAmphisLArmor.png": {
         "contentHash": "00_w+I445eLoIX3FAGGNvIUwQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourA.png": {
+        "contentHash": "00_7L14ueIKsO-NHKfZrmzPCg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourC.png": {
+        "contentHash": "00_AWuEbMiaaXl11zzaP6585g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourL.png": {
+        "contentHash": "00_Ox+Pr2WJ-4TfQH0HMQvqaQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnQueensArmorA.png": {
         "contentHash": "00_ftEbHIzrTp7qCFvanDBf5w"
     },
@@ -17298,6 +17658,24 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KishikamiArmorC.png": {
         "contentHash": "00_XR2H6erxZpbNxzFE0-JAWQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourA.png": {
+        "contentHash": "00_Iv-HxFmS5BqLl+e97cmJ9Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourC.png": {
+        "contentHash": "00_PD7Sd-0c0faQM1DH2PkG1A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourL.png": {
+        "contentHash": "00_eIkeXJmE0phmZjJvokVChQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourA.png": {
+        "contentHash": "00_LTlgODtZZUd6ohJmVTnv1w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourC.png": {
+        "contentHash": "00_JkyQ-Z9GqZMHUgJf54C7nw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourL.png": {
+        "contentHash": "00_LF8sJg-ylrgceTGoyjUt3g"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KuvaLichArmourABDeco.png": {
         "contentHash": "00_mdTYxrfBsQkFppNXSg5uaA"
@@ -17653,6 +18031,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SWZhiviraArmourA.png": {
         "contentHash": "00_Cd0ed3F5wcPlFxyU7WMjMA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SentBryskoShoulderCapeAArmor.png": {
+        "contentHash": "00_-cR-D0fOaEgzCovkrb08og"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SentEvoArmour1A.png": {
         "contentHash": "00_tg6nV5xYpaPjv210Y6XC7g"
     },
@@ -17788,6 +18169,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SummerSolsticeMaggorLArmorDeco.png": {
         "contentHash": "00_A9tknaSFkmbnBxXHugzAVw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SumpDaxBruteArmourA.png": {
+        "contentHash": "00_Z-9KlTeEtCFAT9CQxAeVIw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SundialArmourA.png": {
         "contentHash": "00_3imPk5kJpRlj1IhRN1J6uA"
     },
@@ -17868,6 +18252,15 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/TennoCon2022ArmorL.png": {
         "contentHash": "00_zFkSzwW+lEIcH0WEiO+f2g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackAArmor.png": {
+        "contentHash": "00_r094tcbxpl+l+8r2rGp9bg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackCArmor.png": {
+        "contentHash": "00_b1Xpz6G6W2cF5GaXsMPHmQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackLArmor.png": {
+        "contentHash": "00_ZISBkr9+vIrHoq67qeIu-g"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennocon2018Arm.png": {
         "contentHash": "00_SMVI31OKZh3dB04f-eLFHg"
@@ -18112,6 +18505,12 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/HildrynPrimeDefaultChestArmour.png": {
         "contentHash": "00_x91ScjRg9UpX4q1YQx0Qsw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/KullervoPrimeShoulderArmour.png": {
+        "contentHash": "00_EoWw7ekzV3rRIsAjzcRomQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/KullervoPrimeShoulderWristArmour.png": {
+        "contentHash": "00_H5GKW39x4Iy5QDZRPKSM-g"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/NekrosIrkallaAuxillaryArmor.png": {
         "contentHash": "00_UaF6mWbZT8gLft-bo+tPJQ"
     },
@@ -18126,6 +18525,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/SWOberonWendigoAmourA.png": {
         "contentHash": "00_RUUv61Iyy1F8RKVyzHq-Ag"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/SWShinwaVorunaArmor.png": {
+        "contentHash": "00_sdunTa2DHP9HWKgBcD0eRg"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/SWVorunaDemionnaArmor.png": {
         "contentHash": "00_Rlsm+jwN2AWl8f7lR-ndNA"
@@ -18205,6 +18607,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Emblems/Cny2026HorseEmblem.png": {
         "contentHash": "00_QzqNXzFXtlwRhw7GlJ7vrw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Emblems/Cny2027RamEmblem.png": {
+        "contentHash": "00_7FWsAw3yQPzyw76D341X4g"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Emblems/DogDays2024Emblem.png": {
         "contentHash": "00_qx2++KUZ7nAjaC6oVDpCpQ"
     },
@@ -18282,6 +18687,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/BloodEphemera.png": {
         "contentHash": "00_9C9UyExgbKhLVu0njRHmag"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/CGlaiveDaxDroneEphemera.png": {
+        "contentHash": "00_nj-h7YzpPoiH6h3ijaKrXQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/CalibanDeluxeEphemera.png": {
         "contentHash": "00_9Zlwd0hMJ8A21yGt+r1Ytw"
@@ -18468,6 +18876,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/LunarEphemera.png": {
         "contentHash": "00_fRwc-t6kV7QHHIN+spJ+5Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/LushEphemera.png": {
+        "contentHash": "00_GJ20Q6zxuXU4ycHZcEUuog"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/MapleEphemera.png": {
         "contentHash": "00_jin4ZvcPqYswgJG1G--2OA"
@@ -18667,6 +19078,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SWCenturioSigna.png": {
         "contentHash": "00_PIOBJxmRazY85T+o5YhRXw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SWCykronoxCrown.png": {
+        "contentHash": "00_KU7GT3cEvdLkZmnUtQ4oOg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SWGothicaCrown.png": {
         "contentHash": "00_Cw1Li2lRLxdCKtfLUGDUjA"
     },
@@ -18682,6 +19096,12 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SevagothPrimeCrown.png": {
         "contentHash": "00_M6LLPaJU2DdbWsW-VoXiPA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SumpDaxCrown.png": {
+        "contentHash": "00_rwoElPK3i1F-M1UBD3Mj+Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SumpKigahCrown.png": {
+        "contentHash": "00_RAvSTqOXqOe1tY+hogsJRA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/TnTempleSignaCrown.png": {
         "contentHash": "00_qoLLIqag-9KZQRy20n+XQA"
     },
@@ -18693,6 +19113,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/VoltDeluxeRaijinCrown.png": {
         "contentHash": "00_nL321e9HsheyY2soPHtk9g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/XmasMistletoeSignaCrown.png": {
+        "contentHash": "00_56F6Gv-+B4ASsBqSNqFI0w"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/AnimaAlt2Helmet.png": {
         "contentHash": "00_BHhHuP+MDdT-GCipCvA02w"
@@ -18786,6 +19209,15 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BrokenFrameHelmet.png": {
         "contentHash": "00_u0oJ08uOjylKbOiy0QlaLg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoAltHelmet.png": {
+        "contentHash": "00_9QqKno7Y3tk-Bm3v4Ebgxw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoChimeraHelmet.png": {
+        "contentHash": "00_9HWgKOS-bGL4bmUlD7cl5g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoHelmet.png": {
+        "contentHash": "00_DGz5lN7g8PhDa-kXWsx+3Q"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/CYRubedoRhinoHelmet.png": {
         "contentHash": "00_4VBxQvXqItLMXCSofmC79A"
@@ -19165,11 +19597,17 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KoumeiAltHelmet.png": {
         "contentHash": "00_0twxgUZROvajWA8PIaeZ1A"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KoumeiDeluxeHelmet.png": {
+        "contentHash": "00_3V3umWfw3AcjuLIiXmLMWQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KoumeiHelmet.png": {
         "contentHash": "00_XXK1GROQSAWsT8KEXvARHw"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KullervoDeluxeHelmet.png": {
         "contentHash": "00_BeY4Dsa-LZsm0L5T4eLLEA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KullervoPrimeHelmet.png": {
+        "contentHash": "00_mz0C3tW7hRNQsmJE-hKcZg"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/LNYDagathHelmet.png": {
         "contentHash": "00_FCKbahcmSVCbass+lbAaaA"
@@ -19948,6 +20386,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWNitasModaHelmet.png": {
         "contentHash": "00_ywhPhUX41VAiN-1So3WnuA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWNokkoMycosecHelmet.png": {
+        "contentHash": "00_vgNc3EvAidQQQDeg6booNw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWNovaCorpraHelmet.png": {
         "contentHash": "00_bwXwqWYt0fx6HaO+NkGi1Q"
     },
@@ -20133,6 +20574,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWSevagothEzrielReaperHelmet.png": {
         "contentHash": "00_c7LgDZP3aPjRthvVGHskuA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWShinwaVorunaHelmet.png": {
+        "contentHash": "00_dxei4TxvCJhZrhCG4C0sEg"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWSilicaHelmet.png": {
         "contentHash": "00_OYWW8RzSCGa2jCZNa8LdSA"
@@ -20737,11 +21181,29 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/RhinoDeluxeV2Wings.png": {
         "contentHash": "00_vZPZ8ERDSzrLx413P6qmsA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWShinwaVorunaLegAux.png": {
+        "contentHash": "00_8GFhPa4QS++TytPruvBlKw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWVorunaDemionnaLegAux.png": {
+        "contentHash": "00_29gWIdyvGwMz4qeXXjEAlw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWVorunaKuvaelLegAux.png": {
+        "contentHash": "00_D61Wb422HSHC+U-bl1kHPw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VaubanHeirloomAux.png": {
         "contentHash": "00_8nUublbk79tlW1otPj2PyA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VaubanHeirloomAuxSleeveless.png": {
         "contentHash": "00_DdHT84SZ5KwZbKAwJ5AnDQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaDeluxeLegAux.png": {
+        "contentHash": "00_w6xLlruRQNwuVc0hgSF6qQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaPrimeLegAux.png": {
+        "contentHash": "00_w62Ls8k2GbZ4PCqKJJrfNw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaVoidshellLegAux.png": {
+        "contentHash": "00_gfF0v3fEz62CQRwENSCfOA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/WF1999FrostAux.png": {
         "contentHash": "00_wh1vR2mInaIRslfdisTCkA"
@@ -20763,6 +21225,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/WF1999WispAuxHat.png": {
         "contentHash": "00_imnIjWtfIFxFzbKFr+nB7g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/WerewolfLegAux.png": {
+        "contentHash": "00_aDEUyu-A+8QXMMWCGC7-gw"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/MotorcycleSkins/MotorcycleColourShiftSkin.png": {
         "contentHash": "00_I4zkcg9etLksKQI7B9XNpw"
@@ -20877,6 +21342,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Sigils/Cny2026HorseSigil.png": {
         "contentHash": "00_ByRmyB9UE-GfTCKnzdOwXQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Sigils/Cny2027RamSigil.png": {
+        "contentHash": "00_S2cj5iXRzKnQ7EubKedgYQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Sigils/Cyte09Sigil.png": {
         "contentHash": "00_gsSNsWlfTsbqBW8Y-KsRDQ"
@@ -21514,8 +21982,14 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KiTeerStraed.png": {
         "contentHash": "00_eDewNnzYF5sC-FC2httxeQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KoumeiDeluxeSyandana.png": {
+        "contentHash": "00_8wdJEgBLhCwCKLRaVObyWA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KullervoDeluxeSyandana.png": {
         "contentHash": "00_HwMzrhf2iLNzV3A2e6xlvw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KullervoPrimeCape.png": {
+        "contentHash": "00_sEdLYoe-w8LGde5WE-hSDQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Kunshu.png": {
         "contentHash": "00_rUr95zUdkSkIy8iHcoRqzA"
@@ -21772,6 +22246,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SWScylla.png": {
         "contentHash": "00_ANHLGn5B4xTLSpAnx+vd2w"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SWShinwaSyandana.png": {
+        "contentHash": "00_8ZE+fhXLaun107pMlFmQIQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SWTsujinasa.png": {
         "contentHash": "00_8nuM2e-7q9WrT4s7HFesSA"
     },
@@ -21813,6 +22290,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Secura.png": {
         "contentHash": "00_2y5A5Ix6j+zqXt20HCP8Tw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SentBryskoShoulderCape.png": {
+        "contentHash": "00_MJurBqY+FAnqAMGJtdJimA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SentEvoA.png": {
         "contentHash": "00_B7Ot3bdYnivv8mMUjbb0ZA"
@@ -21922,6 +22402,18 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SummerSolsticeCenturia.png": {
         "contentHash": "00_qhMLFUsSc1bJQ+5z-G1Dgw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxDoubleWarbanner.png": {
+        "contentHash": "00_ikIDpYplNz+FsiryLwJ1BA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxShawlSyandana.png": {
+        "contentHash": "00_xsC3oWmqlOSXEPxNP5BDvQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxSquareCape.png": {
+        "contentHash": "00_xw-nEozJf5eRJYf+L8AeJA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxTwoTailsCape.png": {
+        "contentHash": "00_h+vf4oE1WT3hPJeMATSfXg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Suparna.png": {
         "contentHash": "00_vmHZnZXAc-zfAmiZUTr08g"
     },
@@ -21951,6 +22443,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Telos.png": {
         "contentHash": "00_TI0qdNHF4pfLvS4jH7r9mg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Tennobaum2026DexNouchali.png": {
+        "contentHash": "00_wqX2a2soyIcdtKE7wyoOgA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Tennocon2016.png": {
         "contentHash": "00_b4KNHtFYDAhD57pIK8GQFQ"
@@ -22342,6 +22837,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/BaruukSWZamariu.png": {
         "contentHash": "00_JyjjocdHNMgm6hCIKkHCig"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/BryskoChimeraSkin.png": {
+        "contentHash": "00_34trHCVcIMOqhSf6wSstPg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/CalibanDeluxeSkin.png": {
         "contentHash": "00_Wi43oL0rGy5qW95W0+EO0g"
     },
@@ -22686,6 +23184,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KhoraSWOiran.png": {
         "contentHash": "00_vL4tQH8rpfHN9jsrD6r32A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KoumeiDeluxeSkin.png": {
+        "contentHash": "00_6X2GI+K-U7arDP4hhal7iw"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KullervoDeluxeSkin.png": {
         "contentHash": "00_cMYlzWdaruUb+kU3elxxTw"
@@ -23091,6 +23592,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/SWSevagothEzrielSkin.png": {
         "contentHash": "00_GA7HlWvGBn+EyVMl5sHzCg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/SWShinwaVorunaSkin.png": {
+        "contentHash": "00_ujTi5ZVr4O6C2iytGvA-8Q"
     },
     "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/SWStyanaxAresSkin.png": {
         "contentHash": "00_1NqbXLG+E1NWf3j2bc45RQ"
@@ -23716,6 +24220,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Emblems/SurvivalEventHolo.png": {
         "contentHash": "00_eSDQlhIO87uYOdscJuR1qA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Emblems/TauEmblem.png": {
+        "contentHash": "00_06eX8HU0MwzZ7-La3sqXVQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Emblems/TenYearAnniversaryBadge.png": {
         "contentHash": "00_vzJDdkRPugwhZCyaTkm7rA"
     },
@@ -23808,6 +24315,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Emotes/ClanEmote.png": {
         "contentHash": "00_9uuo8TKtcdAfVy8zGU5jcw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Emotes/CoinFlipEmote.png": {
+        "contentHash": "00_KrxVeKfLAAxQ+PSnE8BpXQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Emotes/CryForYouEmote.png": {
         "contentHash": "00_Z0MbJo6XPsr4Yx67dV-MZg"
@@ -24025,6 +24535,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Emotes/Gemini/GeminiAshEmote.png": {
         "contentHash": "00_sRMIiOhdk1YKITcYZ2yTdw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Emotes/Gemini/GeminiBryskoEmotes.png": {
+        "contentHash": "00_PZtNEqbfu9JCOxA4DWKBlg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Emotes/Gemini/GeminiCyteEmote.png": {
         "contentHash": "00_-mGE1jIrOkrf8sifVnKsqQ"
     },
@@ -24183,6 +24696,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Emotes/YearOfTheRabbitEmote.png": {
         "contentHash": "00_r0fSpM2hvTrhs2gu8rz5oA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Emotes/YearOfTheRamEmote.png": {
+        "contentHash": "00_mui2dCW115AExVlZpnlnIg"
     },
     "/Lotus/Interface/Icons/StoreIcons/Emotes/YearOfTheSnakeEmote.png": {
         "contentHash": "00_9lC-N+mRvL5Rf36KM5qcew"
@@ -25336,6 +25852,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Horse/BodySkins/ErsatzHorseSkinDefault.png": {
         "contentHash": "00_zHqL2Codn3Qw-3byOYkEyg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Horse/BodySkins/SumpOrokinHorseBodySkin.png": {
+        "contentHash": "00_G-6inHLDiGzAfPuEV-Vwew"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Helmets/ErsatzHorseHelmetA.png": {
         "contentHash": "00_-88UBrQ-0UtHKs9tBi9vog"
     },
@@ -25351,6 +25870,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Horse/Helmets/GaussDeluxeHorseHelmet.png": {
         "contentHash": "00_L3ep9F0jO+XZUP+-DSMtEA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Horse/Helmets/SumpDaxHorseHelmet.png": {
+        "contentHash": "00_0pnh7A4QDgYGHgTljIXxLw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Saddles/ErsatzHorseSaddleA.png": {
         "contentHash": "00_19FL2zSFeg-dfimJa2+hxw"
     },
@@ -25362,6 +25884,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Saddles/GaussDeluxeHorseSaddle.png": {
         "contentHash": "00_-algJ9DV0AoYCdgN-7EzwA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Horse/Saddles/SumpDaxHorseSaddle.png": {
+        "contentHash": "00_UOTrDPncGFuTS8R-AQ4KdA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Tails/DagathDeluxeLNYHorseTail.png": {
         "contentHash": "00_X6i8aQV2X22MSZqFeDqxug"
@@ -25389,6 +25914,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Tails/GaussDeluxeHorseTail.png": {
         "contentHash": "00_yUQSdvGdwFf6Sowz+b3+Ig"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Horse/Tails/SumpDaxHorseTail.png": {
+        "contentHash": "00_+6hynt0BK4zUgBrtpm47og"
     },
     "/Lotus/Interface/Icons/StoreIcons/Horse/Wings/ErsatzHorseWingsA.png": {
         "contentHash": "00_hwlMZUX8yNC9-LPUiritbw"
@@ -26818,6 +27346,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtAdultO.png": {
         "contentHash": "00_tZO9bpE67chb3SQIpiCHTw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtAdultOperatorCatulast.png": {
+        "contentHash": "00_S4M28PSAscQLnkJEmTuVwQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtAdultPrimeB.png": {
         "contentHash": "00_Zs7t2Ne6wQcVh1U+T4mD9Q"
     },
@@ -26841,6 +27372,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtLasrianB.png": {
         "contentHash": "00_EN5j4lupK7vIHZXudoyZ2g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtOperatorCatulast.png": {
+        "contentHash": "00_mpBqgRlrAIZk7MTI1eSrxw"
     },
     "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SuitNSkirt.png": {
         "contentHash": "00_sTBNuTIQLrplfUW4+aevFg"
@@ -27642,6 +28176,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Operator/Cosmetics/Hair/HairP.png": {
         "contentHash": "00_U7iRZR7KCVpBvydchKl3Jw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Operator/Cosmetics/Hair/HairRaverA.png": {
+        "contentHash": "00_oApAuBATZKV+kvXL0x-RQQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Operator/Cosmetics/Hair/HairUOneBraid.png": {
         "contentHash": "00_gUlqmknPxzKoiy1wsEMP6A"
@@ -29095,6 +29632,9 @@
     "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Skins/LisetGarudaGemini.png": {
         "contentHash": "00_OFVacULnRBwE1jhys8LH8A"
     },
+    "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Skins/LisetGrineerShipPrimeSkin.png": {
+        "contentHash": "00_4c4r94uVPypvaH5fd6odmw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Skins/LisetHellkite.png": {
         "contentHash": "00_ZQZt6RIl1-+PAcVoaLcNJw"
     },
@@ -29295,6 +29835,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Tarot/TarotCardAtlas.png": {
         "contentHash": "00_3BKuqC5eOy73-ZHKHYuFrQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Tarot/TarotCardBrysko.png": {
+        "contentHash": "00_O2-QVf3-E2g5Keeq4cGM8g"
     },
     "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Tarot/TarotCardCaliban.png": {
         "contentHash": "00_mkiacdW2wJVUIfpA+cS+SQ"
@@ -29499,6 +30042,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Primes/KhoraPrime.png": {
         "contentHash": "00_T4r3aedAVDEbgx8Zjz1YKg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Primes/KullervoPrime.png": {
+        "contentHash": "00_Cyj+3EgSYtiSFiJbWv+Q4w"
     },
     "/Lotus/Interface/Icons/StoreIcons/Primes/LavosPrime.png": {
         "contentHash": "00_KVj3X11yKZfeddkWwhWoLg"
@@ -30232,6 +30778,69 @@
     "/Lotus/Interface/Icons/StoreIcons/Resources/Tau/TwelveResourceUncommonItem.png": {
         "contentHash": "00_Db4emHVmfDXiI1AQt4xsfg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxChips.png": {
+        "contentHash": "00_AdScbG0yD+CNkuYMpdEaJA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagAce.png": {
+        "contentHash": "00_Vv0jzLwv2qcYZdpUQw5gsA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJack.png": {
+        "contentHash": "00_Urb9hdgc0XMw8GOcjcaNqw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJoker.png": {
+        "contentHash": "00_szI5uvEpWkyA3CYahJGfzQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagKing.png": {
+        "contentHash": "00_fNNseQMH4SzhKuk-okisLQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagQueen.png": {
+        "contentHash": "00_KnUkDZHJG2LJrBDsV-yqXA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceChimericDistillate.png": {
+        "contentHash": "00_gv+i2tcMGSDod96LC3zp5A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceHiveDrownedCore.png": {
+        "contentHash": "00_bI6ZMJUxiCzJ1vmiO9kVuA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceHydraulysticFluid.png": {
+        "contentHash": "00_t4pO0SaM7F5jXMCO1O5sJQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceLastbloomSignet.png": {
+        "contentHash": "00_0JR3BRHVJQbLnYJQaEiWBQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceSentientVitalizer.png": {
+        "contentHash": "00_Vczd-nQCNSLWsJE1uJGbsg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceUniversalAmniotika.png": {
+        "contentHash": "00_E1MICMdvlx4sRNM96ItcHw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/BaseBugIcon.png": {
+        "contentHash": "00_qj23v1Z9z1zfr3aDKmD+Tg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Carrier.png": {
+        "contentHash": "00_DqcZ-CUwcjLvLX8T1cHHCg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Coprophage.png": {
+        "contentHash": "00_mxYQXy4XtuxPIm158ELX0Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Detrivore.png": {
+        "contentHash": "00_mBhi4xCE1pAxPwgOzzLtew"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Empress.png": {
+        "contentHash": "00_KBSyGhQVgZd4yV4BLiQYjA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Hunter.png": {
+        "contentHash": "00_fGxs0kNoNa7B2PNxpXk7-Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Soldier.png": {
+        "contentHash": "00_VtEhaYmUHcHnbOBehBYz0A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauPerita/TauPeritaResourceRare.png": {
+        "contentHash": "00_gTJ4iGD88pSNPAwfV02APg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Resources/TauPerita/TauPeritaResourceUncommon.png": {
+        "contentHash": "00_JwAbmldqbjPtvBFZcLoxsA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Resources/Venus/FungusHeart.png": {
         "contentHash": "00_cwFWPfsap1wv2K4GzbWBUw"
     },
@@ -30415,6 +31024,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadBombastine.png": {
         "contentHash": "00_BHSt6hMFXY2WBryl3Wo1aw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadBrysko.png": {
+        "contentHash": "00_Eq9gNB8tgOwqjjMgf3o1nA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadCCTeamAHeavy.png": {
         "contentHash": "00_MljMHh02FPFyvrX3+IEsFg"
     },
@@ -30474,6 +31086,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadChromaPrime.png": {
         "contentHash": "00_sMx4K4Vr-HXFKefY41zpaQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadCitrinePrime.png": {
+        "contentHash": "00_yMceOxQpR8LYuzG0ZYNhrg"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadClem.png": {
         "contentHash": "00_9-Tn3FpDXscqmp8v7QhvlQ"
@@ -30631,6 +31246,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadGrineerNightwatchMarine.png": {
         "contentHash": "00_UY8XVspLXd2Q9alcTsqGlg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadGyrePrime.png": {
+        "contentHash": "00_gfi3LxP45cp05ReLpC4YgA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadHarrow.png": {
         "contentHash": "00_gnxYrUnd1d0Db+Evirs4dA"
     },
@@ -30699,6 +31317,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadKhoraPrime.png": {
         "contentHash": "00_sjrUPGHFnqHDGPfG3GVyYA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadKullervoPrime.png": {
+        "contentHash": "00_Vzfb+kR1dq4vC6k1dFtUVA"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadLavosPrime.png": {
         "contentHash": "00_SsnxIcosJMapE0UfvwsS1w"
@@ -30841,6 +31462,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadStalker.png": {
         "contentHash": "00_Lt0TEEtEXL+Tt+tOmv-STg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadStyanaxPrime.png": {
+        "contentHash": "00_OKL4oUcvP9GA78zUSjFxfQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadTNWKahl.png": {
         "contentHash": "00_Kpu9IKI-5VLv1fUYDlc2yA"
     },
@@ -30849,6 +31473,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadTNWVeso.png": {
         "contentHash": "00_OwnH-Wq4Ogx9Q84R1c-0dg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadTauAlbrecht.png": {
+        "contentHash": "00_imhpARAgkdISuhxt2JSllg"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadTauGrineerLancer.png": {
         "contentHash": "00_xku7gmhWT-X446tvQDiJDQ"
@@ -30894,6 +31521,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadVor.png": {
         "contentHash": "00_rI+COp8krVGfT6UEUFnUrA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadVorunaPrime.png": {
+        "contentHash": "00_weJEJ2ZY5tySQmh1RWh9ag"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadWispPrime.png": {
         "contentHash": "00_L0OhzNVR1a0B-s7bmP5A-g"
@@ -31375,6 +32005,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/JadeMemorialShipDeco.png": {
         "contentHash": "00_60u3nqUkdxvU3Jog-fcZjw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/JadeShadowsDinnerSetting.png": {
+        "contentHash": "00_vqHz12ZkEjlFtlfdwlXPnQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/KavatBust.png": {
         "contentHash": "00_W6bWsASGmcAeVQHR+-Z4OQ"
     },
@@ -31413,6 +32046,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/KuvaMetaBallOrnament.png": {
         "contentHash": "00_vaVUnrfaUuVBX5MHIwpOYA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/LaikaStatue.png": {
+        "contentHash": "00_WOuNzUIsj7yVS5hVtLz+hQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/LavosDeviceDeco.png": {
         "contentHash": "00_FYaCeSn5Kl-njxWgiPoYTA"
@@ -31618,6 +32254,51 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/NoraWolfDeco.png": {
         "contentHash": "00_CtgXlOMyFHcMUh-MpZiSYw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxGoblet.png": {
+        "contentHash": "00_aBabJtwh10rzY0tz1emhJQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksA.png": {
+        "contentHash": "00_t9ZCl5vNZX1DmIMfMpd03w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksB.png": {
+        "contentHash": "00_zUfxMNHsjNnzJMJSQJ9lTA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksC.png": {
+        "contentHash": "00_SM7B2D+2pBQMvnsP1QLvxw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabNecracoil.png": {
+        "contentHash": "00_YV-IDEvqEuDWFGRZxty9pg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomBookF.png": {
+        "contentHash": "00_NQyEj4SQS4Zx4E7T6indpw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomBookK.png": {
+        "contentHash": "00_jQ92Epdputa-o9imY61FaQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomPictureB.png": {
+        "contentHash": "00_X6gYAbc91U-yo3rnmtb91g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxNapkin.png": {
+        "contentHash": "00_iR6nYBsVUDsF76Eo3zwW4A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxPot.png": {
+        "contentHash": "00_87FeBi3ZMR5DeESp0lFERw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxPotLid.png": {
+        "contentHash": "00_jRSzF7Pdf9C-NtYbf01K+Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxFishChunkB.png": {
+        "contentHash": "00_hENT2msNAkiSxivstB8AmQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkA.png": {
+        "contentHash": "00_KLh6+bh4tiqybgT7yTSYmw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkC.png": {
+        "contentHash": "00_l4y3ui3AgqnkzuuPEc9k3w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkD.png": {
+        "contentHash": "00_8wef83JXmthOiJLAaUW68A"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OldLocker.png": {
         "contentHash": "00_3e0Fz9jS2lGueqFET7dPiQ"
     },
@@ -31639,6 +32320,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OrnamentSteelMeridian.png": {
         "contentHash": "00_-7KklTCEFqEkGX0tSGBEmg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OroMoonIntact.png": {
+        "contentHash": "00_ykea92bClqkWCgk9mfVuEw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OroOperatorSwitch.png": {
         "contentHash": "00_yVdDP4i7MFJv-1ugyV1Tfw"
     },
@@ -31659,6 +32343,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OstBlubberPileB.png": {
         "contentHash": "00_uU4t8lkP3GzsYKlNQ57OfQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OstFruitCNew.png": {
+        "contentHash": "00_pIE9JxghMvPqTt6rDcH3RQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OstHaulingBalloonD.png": {
         "contentHash": "00_Tn7szEmYE-GQS7B8f1th6Q"
@@ -31704,6 +32391,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Plushy2022QTCC.png": {
         "contentHash": "00_5gbEX+jymE4XTOXmbZ-WQg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/PlushyAdis.png": {
+        "contentHash": "00_nD7HjFuYmjTLyqc03KP4Vw"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/PlushyAmir.png": {
         "contentHash": "00_qRjut-2RWKemLI2W6-qgbg"
@@ -31972,6 +32662,15 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/OrnamentRelic.png": {
         "contentHash": "00_ek94zdf93LSj2C1wbbTyqw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoAceCard.png": {
+        "contentHash": "00_H7x7g7LuVtKcTzplLgQUgw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoFlower.png": {
+        "contentHash": "00_SPHsn2WTbo4jf8mpSTmf7w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoPokerChip.png": {
+        "contentHash": "00_Weq8wMaFooasGmwGHXFkDQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ShadowgrapherEaselDeco.png": {
         "contentHash": "00_eiHctD71LCvmKc4QHx-9lg"
     },
@@ -32001,6 +32700,12 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TAExRocketShipTennoBaumToyDeco.png": {
         "contentHash": "00_3dg098GKVUOULW7EpHhQAw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/BaroKiTeerXenofloraPedestal.png": {
+        "contentHash": "00_gxQnM5MZ2DyxHjLN5r5Nug"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/BryskoHatDeco.png": {
+        "contentHash": "00_ONCcHVL-xVAqnICxOv0YwA"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/LisetPropSomaticBearerFlowerPostQuestItem.png": {
         "contentHash": "00_bBuMUM2HMCsW41jblk4e1Q"
@@ -32032,6 +32737,9 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/OrokinProbA.png": {
         "contentHash": "00_-0jWeambplvP013QYMTwWQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/PortauTableDeco.png": {
+        "contentHash": "00_NEPkPWMu98zciNZkRIMbaQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/STMxGrnMedicalStretcherA.png": {
         "contentHash": "00_kmQ-1gbhcQy0iOjyv4VoYQ"
     },
@@ -32061,6 +32769,195 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/STMxSntTrooperEffigyB.png": {
         "contentHash": "00_sNe4A7ZFg5PIxJDGl3Np3Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/SlotMachineDeco.png": {
+        "contentHash": "00_1HrGbEV8G5iVOv1QiPrfxQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/AlbrechtsChair.png": {
+        "contentHash": "00_wHsetEZSZIPDltYMlYEC7w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/AlbrechtsDesk.png": {
+        "contentHash": "00_r5dhwc5lSlTjTLhtp98D0A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoBarA.png": {
+        "contentHash": "00_eTnVlNAsrrr+ckhkAUGfIg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoBedA.png": {
+        "contentHash": "00_6bg5oUhBULYQkWDLPRMozg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkFernA.png": {
+        "contentHash": "00_gmVr9FCQbXaxXxSZX4AERQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkPalmA.png": {
+        "contentHash": "00_NaIkNwTqcca-gdroiSBT7g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkPalmB.png": {
+        "contentHash": "00_jS2ZAZcs8fKNNOdcSy5H4Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantA.png": {
+        "contentHash": "00_IwMe11BPlsMYR+uTajiODg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantB.png": {
+        "contentHash": "00_FsLnErjndDnRgR906ty3wQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantC.png": {
+        "contentHash": "00_MqRyWcFwJl4Y1detW2Xugw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantD.png": {
+        "contentHash": "00_8BZNQfzZ4S354uqkifO-2g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantE.png": {
+        "contentHash": "00_RM6GOYEsccopUWU2cE3bNQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientCageLarge.png": {
+        "contentHash": "00_u3R7uHD3Pzr6Gw0qpmGijg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientCageSmall.png": {
+        "contentHash": "00_G+84-i8isP1x7DnPI8Gt3g"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugCrate.png": {
+        "contentHash": "00_GCF5KEKxOgy97n6DQ9Da0w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrn.png": {
+        "contentHash": "00_9tyh8xsauVr2Wf6FzaZlYQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrnEmpty.png": {
+        "contentHash": "00_J4c264LRCMESeZrBfhIQnA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrnOpen.png": {
+        "contentHash": "00_z9DTuHI-80GhBx47Vijq-w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientFinalSafeClosed.png": {
+        "contentHash": "00_U0mx9ZYzomuOWxp14LsWdw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandCasinoA.png": {
+        "contentHash": "00_KdvXgsQYaJVdz7uq1sBCAg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandDocksA.png": {
+        "contentHash": "00_a-c2uB3ISHHiTUluVjZzdA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandJunkyardA.png": {
+        "contentHash": "00_HxlkKOEdJsxaAuaUbgkiLQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewspaperSingleA.png": {
+        "contentHash": "00_1jdFuzHuxhisQqTSRiEkpw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewspaperStackA.png": {
+        "contentHash": "00_1altyL8zezd65MMsFO4wFA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceBloom.png": {
+        "contentHash": "00_cfVJZRGKTRfP21P1Xb6r-A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceCore.png": {
+        "contentHash": "00_Bsf9ZuV8AKH+eIde1ib11Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceMoon.png": {
+        "contentHash": "00_RvRmRpEP5YyU615nqEbmkA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceSun.png": {
+        "contentHash": "00_EF9JMssa9mrvpPWEzkMHTw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackBloom.png": {
+        "contentHash": "00_Kv57v9tcJuT0Ro0IerbXCw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackCore.png": {
+        "contentHash": "00_5rr1a09yT-BKCOHrcX6ucA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackMoon.png": {
+        "contentHash": "00_2KvLJpYCdW7LsHKE7Iy1Og"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackSun.png": {
+        "contentHash": "00_3W+rd87nRNdhetg0mc0bBw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJoker.png": {
+        "contentHash": "00_no9aWd15x4mfEoWiYAPxrA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingBloom.png": {
+        "contentHash": "00_M-Dh0Gia-hL98xnssV7wBQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingCore.png": {
+        "contentHash": "00_lWjnuslHshLH9eqorAIXCA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingMoon.png": {
+        "contentHash": "00_0Y8JPyVWe9pZbA2DUTK5WQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingSun.png": {
+        "contentHash": "00_UkFRg-W3wbMGO1ag7DFJ9Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenBloom.png": {
+        "contentHash": "00_66k277jPglEoXCr1BwSNPA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenCore.png": {
+        "contentHash": "00_grXSdcMgXUOrNpjr-jvPQg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenMoon.png": {
+        "contentHash": "00_k6S7ZhLvB0fVMGuAaF0ZCw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenSun.png": {
+        "contentHash": "00_dlc-pnN9CVsXJ1JK84ve4Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChip.png": {
+        "contentHash": "00_4mNPUf4qMeR7ceXWJ66bCA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommon.png": {
+        "contentHash": "00_sRADCvNmIf0UgIUosYO3zQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileA.png": {
+        "contentHash": "00_bjy5s+hjmpwEnoTFqqMtQw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileB.png": {
+        "contentHash": "00_rPceJruJzmtrHDJCzT5tTg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileC.png": {
+        "contentHash": "00_zXPyvpl3u9Jen4FdNCNNVQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileD.png": {
+        "contentHash": "00_1uolqMegR2chxsKKdUZ3cw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolen.png": {
+        "contentHash": "00_0NOpyl2MbuPHz8CtTadrGw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileA.png": {
+        "contentHash": "00_rxksCoLuYmlG6X2c068WBA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileB.png": {
+        "contentHash": "00_9CQ9vDCIAR0c0ohvOAhAEg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileC.png": {
+        "contentHash": "00_fPo4hy8pakiQ+Lq0qWMdFg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileD.png": {
+        "contentHash": "00_j2svOYbL4j8lbZP2L8xrKA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileA.png": {
+        "contentHash": "00_Xi8VsP1UT1VROOHjK5FeDg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileB.png": {
+        "contentHash": "00_relySqCVNNIdawNOpfMkEw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileC.png": {
+        "contentHash": "00_k6PvicSNfTv1L8PTmZp7cA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileD.png": {
+        "contentHash": "00_xlSMlWD3SiMEe7qhO+2RxQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolen.png": {
+        "contentHash": "00_SImpRGFUMHVvLB6YcTEsZg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileA.png": {
+        "contentHash": "00_mrNMAQwHR0TrzsKGJX54Gg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileB.png": {
+        "contentHash": "00_YgcUHVz7MrpTXu7r2ZxoTQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileC.png": {
+        "contentHash": "00_A5uCfEeQ2fBe65zEDYcj7A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileD.png": {
+        "contentHash": "00_t6+0vT7DQ3XgSEIQMv0FgQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/SecurityBypass.png": {
+        "contentHash": "00_mQ1WyqYWFcCQpaSQtVnWBg"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TeaSet.png": {
         "contentHash": "00_IshYYCpzmZPConjTagYSvQ"
@@ -32764,6 +33661,12 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityDuviriPortrait.png": {
         "contentHash": "00_-NIbjLNFPtq5Z07J2cSBLA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityFornaxDrownersPoster.png": {
+        "contentHash": "00_7rwT5AXgu9CgxFyRhou7DA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityKullervoPrimeStyanaxPrimeDisplay.png": {
+        "contentHash": "00_W2haWChSaen1ZDgfje0MZg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityLyonDisplay.png": {
         "contentHash": "00_qwKR+RgZ1NsHMWIVmuA9Ew"
     },
@@ -32772,6 +33675,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityRoatheDisplay.png": {
         "contentHash": "00_3Ezw6G3ihHBIXDI-jf8dZg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityTauPremiumDisplay.png": {
+        "contentHash": "00_WLUClpPDR55N3I0F2bSVcw"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityVanguardDisplay.png": {
         "contentHash": "00_84+6rxg0IAgmw-1OEAPk8A"
@@ -32920,6 +33826,15 @@
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2026SquareFrame.png": {
         "contentHash": "00_S2mIJpgHMdKBiG6TvZouKA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027BlackRainFrame.png": {
+        "contentHash": "00_1t6zDj0wW88gJpGYNyUfGg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027CircleFrame.png": {
+        "contentHash": "00_PCXku19fOmtu5dB1ZpaM+Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027EyeFrame.png": {
+        "contentHash": "00_00n6aheXdjY5rEt85b0Jjg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StickerPictureFrameA.png": {
         "contentHash": "00_eAXRMd32zWyVScSWmVNoeg"
     },
@@ -33039,6 +33954,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Drones/LisetPropCleaningDroneTwitch.png": {
         "contentHash": "00_laJ8T8ZlhdbukgToHag6Mg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Drones/LisetPropMafiaBloomDrone.png": {
+        "contentHash": "00_8Q6zthiSqGrHSHyY2WxBeQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/FishTrophy/CutholTrophy.png": {
         "contentHash": "00_02xvZuE-zgloi5wJ4vHviw"
@@ -33183,6 +34101,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/MasteryTrophy/Rank36Trophy.png": {
         "contentHash": "00_styFyIl93OolOAyjIbfKOQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/MasteryTrophy/Rank37Trophy.png": {
+        "contentHash": "00_KD4BuAELCFWqAxT3GNJeTw"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/MiscTrophy/DojoGhostTrophy.png": {
         "contentHash": "00_pMBjB4vSo3pR7kjybY9eCA"
@@ -33495,6 +34416,15 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/LoidPortrait.png": {
         "contentHash": "00_l0GMA4-octyDxxFbarn3Cg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueFivePoster.png": {
+        "contentHash": "00_kwHoPiOT7e9aeQ5rCx+yzQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueSevenPoster.png": {
+        "contentHash": "00_YYANVF9RSihk7j5zOcT5ng"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueTwoPoster.png": {
+        "contentHash": "00_L-Vzn+Z+eoCjRPZCR1wrMQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NokkoPosterA.png": {
         "contentHash": "00_-PF21vySUDplnQp1deOTSw"
@@ -34324,6 +35254,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Warframes/BrokenFrame.png": {
         "contentHash": "00_FqwcoYz5PuvfDjkFRLff8A"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Warframes/Brysko.png": {
+        "contentHash": "00_ZUcUs0mAIzS3v9iyfK2AhA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Warframes/Caliban.png": {
         "contentHash": "00_ijJ0vkmagmyRpo+fEiE6Mg"
     },
@@ -34618,6 +35551,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/ExaltedWeapons/BerskerMelee.png": {
         "contentHash": "00_2n2yf6JIsBTRzsfm21PdAA"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/ExaltedWeapons/BryskoRevolver.png": {
+        "contentHash": "00_J5usGZ3oqdDr53gw9sfSvA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/ExaltedWeapons/ChoirEruptWeapon.png": {
         "contentHash": "00_OJjWxIp5zw2tTm7vnGu9Pw"
     },
@@ -34785,6 +35721,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/HeavyWeapons/Skins/QorvexDeluxeArchgunSkin.png": {
         "contentHash": "00_+vaaPhAxKMX102WOCAYS4Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/HeavyWeapons/Skins/SumpDaxArchgunSkin.png": {
+        "contentHash": "00_WzRhO3Z4JIWFtgE2Qg3ocA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/HeavyWeapons/TnConcreteArchgun.png": {
         "contentHash": "00_CfT+RDMV-ZFPvJZ-stQvMg"
@@ -35242,6 +36181,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/KhoraDeluxeWhipBladeSkin.png": {
         "contentHash": "00_Fbw1hbDDdRL5rrYUufTong"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/KoumeiDeluxeNaginataSkin.png": {
+        "contentHash": "00_4b7Ne7Xhe8cOloMsVMZ52Q"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/KoumeiWarfanSkin.png": {
         "contentHash": "00_HKCHo8u+vJgM2Nbrs-0wJg"
     },
@@ -35413,6 +36355,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SWIBallasSwordSkin.png": {
         "contentHash": "00_fzbDOpvDrOuDbSbidMX3OQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SWIgnakkHeavyBladeSkin.png": {
+        "contentHash": "00_ZB-nuHOkPUOvuu6ROBAsAw"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SWImpaktoFistsSkin.png": {
         "contentHash": "00_kEVa98Lxk-8-j2XGsbdkdg"
     },
@@ -35521,6 +36466,18 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/StyanaxDeluxeSpearSkin.png": {
         "contentHash": "00_wp0A3wHgElSmsyl1HtWm9w"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxHammerSkin.png": {
+        "contentHash": "00_Vev34GalGC6HOex2Mrq6OA"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxKatanaSkin.png": {
+        "contentHash": "00_DKz41aIdnYLi-OM2XyNr7A"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxMageStaffSkin.png": {
+        "contentHash": "00_G0lpfrOa47gfWuLGuHpdCw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxTeshinGlaiveSkin.png": {
+        "contentHash": "00_U-r19Pu990vmm-KT-uFyEA"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SwordAndShieldDanausSkin.png": {
         "contentHash": "00_IOgF8sATNVYmPjdDllxKhA"
     },
@@ -35541,6 +36498,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/TekeluRedeemerSkin.png": {
         "contentHash": "00_M7O8wOSZi+LHPjzZRi8zhg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/Tennobaum2026Furax.png": {
+        "contentHash": "00_2n3aIUk2YI-2PjuQdiiPwA"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/TennobaumBrokenWar.png": {
         "contentHash": "00_wFRs+i85aFXX56ELKgoBcQ"
@@ -36157,6 +37117,12 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/SecuraLecta.png": {
         "contentHash": "00_T+uDGO2ni-7pngpFGulEHg"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/SentEntBryskoFistWeapon.png": {
+        "contentHash": "00_DoV4oK4WKo0qWY+-xUhU2Q"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/SentEntTonfaWeapon.png": {
+        "contentHash": "00_s4Bnn-3hp2cYfQqnHxUC3Q"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/SentJointedScytheWeapon.png": {
         "contentHash": "00_y3CpZn-Gx4mP+n6Cjg4Srw"
     },
@@ -36252,6 +37218,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/VenkaPrime.png": {
         "contentHash": "00_h4f2Bbo2STVE4A73AnA2eQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/VitricaPrime.png": {
+        "contentHash": "00_lkwW+pPLUfExhEBM0bihqw"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Weapons/Volnus.png": {
         "contentHash": "00_lN4bI-i5m-EMGL9n5nyR0g"
@@ -36871,6 +37840,12 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SummerIgnisSkin.png": {
         "contentHash": "00_0ig3KL4SWXRNVR0wAOkrUQ"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SumpDaxBowSkin.png": {
+        "contentHash": "00_28kXuILnZmcz4Vs25VMwbw"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SumpDaxLeverRifleSkin.png": {
+        "contentHash": "00_j7boWf2TaGQZdusMj380YQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SupraShockCamo.png": {
         "contentHash": "00_NSlg1lia26MZ46LGiNywkw"
     },
@@ -36885,6 +37860,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/TekeluStradavarSkin.png": {
         "contentHash": "00_a3PDkZidodSkUYglmgddqQ"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/Tennobaum2026ThornbakSkin.png": {
+        "contentHash": "00_b+t2H5HESlMTPpggSfSbWQ"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/TennobaumBoltor.png": {
         "contentHash": "00_DVnlFVVxsQOPDZnSHGCf+w"
@@ -37318,6 +38296,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/RaktaCernos.png": {
         "contentHash": "00_510AzCJoGq7dQXxEwVGe+g"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/RautaPrime.png": {
+        "contentHash": "00_irecrzmutXugYOLDS8YxwQ"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/Rubico.png": {
         "contentHash": "00_p5XOrVBgDHNb7OlQ8pN88A"
     },
@@ -37338,6 +38319,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/SecuraPenta.png": {
         "contentHash": "00_--kbpEYeuWkf6yjFLKqE8w"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/SentBryskoShotgun.png": {
+        "contentHash": "00_b51JCa2z6G0XGVYCRWDR8Q"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Weapons/SentRifleNewWarGun.png": {
         "contentHash": "00_45mR925FcDGAnDMvBrJjGQ"
@@ -37927,6 +38911,9 @@
     "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/StubbaTowsun.png": {
         "contentHash": "00_1Hrlnv+75KcImMDCjKJHPw"
     },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/SumpDaxKunaiSkin.png": {
+        "contentHash": "00_rh9hyO4hhOJfthU4uiGvtg"
+    },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/TekeluAkmagnusSkin.png": {
         "contentHash": "00_tZSXrVvBdSXSYPBlMyAsbA"
     },
@@ -37941,6 +38928,9 @@
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/TekeluVastoSkin.png": {
         "contentHash": "00_OJ5uhjN4T19W1r7uEjR5cg"
+    },
+    "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/Tennobaum2026KompressaSkin.png": {
+        "contentHash": "00_uCVOCGrot2pCfptc6TPrgg"
     },
     "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/TennobaumCantare.png": {
         "contentHash": "00_uU1vHf2Ntuc2MpOgDb3a6w"
@@ -38548,6 +39538,21 @@
     "/Lotus/Interface/Icons/StoreIcons/ZarimanApartment/Sounds/TreacherousMarsh.png": {
         "contentHash": "00_bO3CXzTp1ja8tfz+jkbZYw"
     },
+    "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel1.png": {
+        "contentHash": "00_0VTj9zLz6Vmxj4ux-SwOtA"
+    },
+    "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel2.png": {
+        "contentHash": "00_2hj+34b07Tymq9m53o2zuA"
+    },
+    "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel3.png": {
+        "contentHash": "00_zXTONBOIc+qH0PPXH2338w"
+    },
+    "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel4.png": {
+        "contentHash": "00_nKWfRamn+orwLaT7c6jtaQ"
+    },
+    "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel5.png": {
+        "contentHash": "00_7ZyNTG6ZT2fqQvqivM5q5A"
+    },
     "/Lotus/Interface/Icons/Syndicates/FactionHexLevel1.png": {
         "contentHash": "00_XHYXFFjXkYFYEYNmZ7S3tw"
     },
@@ -39153,6 +40158,9 @@
     },
     "/Lotus/Interface/Quests/TauPrequelQuestKeyChain.png": {
         "contentHash": "00_wedwtSXFec6OJk--ulmC1w"
+    },
+    "/Lotus/Interface/Quests/TauQuestKeyChain.png": {
+        "contentHash": "00_6h0nIRyombyQz1f7f-2hGA"
     },
     "/Lotus/Interface/Quests/TauboundKeyChain.png": {
         "contentHash": "00_jImcX5tGZ4KSADMMsf32Lw"

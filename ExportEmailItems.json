@@ -124,6 +124,32 @@
             "highPriority": true
         }
     },
+    "/Lotus/Types/Items/EmailItems/BryskoKissEmailItem": {
+        "sendOnlyOnce": false,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/BryskoName",
+            "title": "/Lotus/Language/TauMafia/BryskoName",
+            "body": "/Lotus/Language/1999/ArthurKissMessage",
+            "attachments": [],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Player/TennobaumBryskoGlyph.png",
+            "highPriority": true,
+            "customData": "Brysko",
+            "cinematic": "/Lotus/Levels/TauFornax/HubCasinoRomanceCineOptimized.level"
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/CatulastInboxEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauHighMoon/HubCatulastName",
+            "title": "/Lotus/Language/TauHighMoon/PeritaIntroInboxSubject",
+            "body": "/Lotus/Language/TauHighMoon/PeritaIntroInboxBody",
+            "attachments": [],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/CatulastPortrait.png",
+            "transmission": "/Lotus/Sounds/Dialog/Perita/Catulast/DPeritaInbox0010Catulast"
+        }
+    },
     "/Lotus/Types/Items/EmailItems/ClearedFiveLoopsEmailItem": {
         "sendOnlyOnce": true,
         "message": {
@@ -137,6 +163,19 @@
             "countedAttachments": [],
             "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
             "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/CompleteDetectiveEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/BryskoName",
+            "title": "/Lotus/Language/TauMafia/DetectiveInboxMessageCompleteTitle",
+            "body": "/Lotus/Language/TauMafia/DetectiveInboxMessageCompleteBody",
+            "attachments": [
+                "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperSingleA"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Brysko.png"
         }
     },
     "/Lotus/Types/Items/EmailItems/ConcreteBPEmailItem": {
@@ -176,6 +215,18 @@
             "countedAttachments": [],
             "icon": "/Lotus/Interface/Icons/Npcs/Drusus.png",
             "transmission": "/Lotus/Sounds/Dialog/EntratiDisruption/DInboxMessage0890DruLev",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/DetectiveModeIntroEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/BryskoName",
+            "title": "/Lotus/Language/TauMafia/DetectiveModeIntroTitle",
+            "body": "/Lotus/Language/TauMafia/DetectiveModeIntroBody",
+            "attachments": [],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Brysko.png",
             "highPriority": true
         }
     },
@@ -230,6 +281,19 @@
             "cinematic": "/Lotus/Levels/1999/PlayerHomeBalconyCinematics.level"
         }
     },
+    "/Lotus/Types/Items/EmailItems/FirstBlockEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/MantanimaxName",
+            "title": "/Lotus/Language/TauMafia/DetectiveInboxMessageMantanimaxTitle",
+            "body": "/Lotus/Language/TauMafia/DetectiveInboxMessageMantanimaxBody",
+            "attachments": [
+                "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue7Poster"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Mantanimax.png"
+        }
+    },
     "/Lotus/Types/Items/EmailItems/FiveFatesEmailItem": {
         "sendOnlyOnce": true,
         "message": {
@@ -253,6 +317,453 @@
             "countedAttachments": [],
             "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
             "transmission": "/Lotus/Sounds/Dialog/FablesAndFrontiers/OopsAllEximus/DFFAmirInbox0150Amir",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HaulerDebtEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/IkkilystName",
+            "title": "/Lotus/Language/TauMafia/DetectiveInboxMessageIkkilystTitle",
+            "body": "/Lotus/Language/TauMafia/DetectiveInboxMessageIkkilystBody",
+            "attachments": [
+                "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue2Poster"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Ikkilyst.png"
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAmirCollapsedUndergroundEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerJabirName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AmirCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirCollapsedUnderground"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAmirLavoPlayplaceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerJabirName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AmirCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirLavoPlayplace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAmirOrbitArcadeEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerJabirName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AmirCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirOrbitArcade"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAmirSummerTenementsEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerJabirName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AmirCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirSummerTenements"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAmirTechTitansEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerJabirName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AmirCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirTechTitans"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/AmirPortrait.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAoiFallOldTownEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerAoiName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AoiCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiFallOldTown"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Aoi.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAoiOrbitArcadeEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerAoiName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AoiCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiOrbitArcade"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Aoi.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAoiSummerTerraceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerAoiName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AoiCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiSummerTerrace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Aoi.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAoiWinterHollvanianIntersectionEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerAoiName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AoiCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterHollvanianIntersection"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Aoi.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateAoiWinterSolsticeSquareEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerAoiName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/AoiCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterSolsticeSquare"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Aoi.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateArthurHollvanianIntersectionEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/ArthurCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianIntersection"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Arthur.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateArthurHollvanianTenementsEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/ArthurCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTenements"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Arthur.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateArthurHollvanianTerraceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/ArthurCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTerrace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Arthur.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateArthurOrbitArcadeEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/ArthurCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurOrbitArcade"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Arthur.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateArthurRoundtableEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/ArthurCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurRoundtable"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Arthur.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateEleanorFallOldTownEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerEleanorName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/EleanorCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorFallOldTown"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Eleanor.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateEleanorLavoPlayplaceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerEleanorName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/EleanorCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorLavoPlayplace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Eleanor.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateEleanorPLZGEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerEleanorName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/EleanorCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorPLZG"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Eleanor.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateEleanorRoundtableEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerEleanorName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/EleanorCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorRoundtable"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Eleanor.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateEleanorSummerTerraceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerEleanorName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/EleanorCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorSummerTerrace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Eleanor.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateLettieCollapsedUndergroundEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerLettieName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/LettieCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieCollapsedUnderground"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Lettie.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateLettieHollvaniaZooEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerLettieName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/LettieCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieHollvaniaZoo"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Lettie.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateLettieSolsticeSquareEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerLettieName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/LettieCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSolsticeSquare"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Lettie.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateLettieSubwayJunctionEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerLettieName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/LettieCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSubwayJunction"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Lettie.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateLettieTenementsinSummerEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerLettieName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/LettieCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieTenementsinSummer"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Lettie.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateQuincyCentralMallSubwayEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerQuincyName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/QuincyCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyCentralMallSubway"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Quincy.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateQuincyHistoricFallQuarterEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerQuincyName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/QuincyCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricFallQuarter"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Quincy.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateQuincyHistoricSpringQuarterEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerQuincyName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/QuincyCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricSpringQuarter"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Quincy.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateQuincyRoundtableEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerQuincyName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/QuincyCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyRoundtable"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Quincy.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HexDateQuincySummerTerraceEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerQuincyName",
+            "title": "/Lotus/Language/1999/HexDateCapturaTitle",
+            "body": "/Lotus/Language/1999/QuincyCapturaMessage",
+            "attachments": [
+                "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincySummerTerrace"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Hex/Quincy.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/HighMoonHubEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauHighMoon/HubNaresshName",
+            "title": "/Lotus/Language/TauHighMoon/EmailHubSubject",
+            "body": "/Lotus/Language/TauHighMoon/EmailHubBody",
+            "attachments": [
+                "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/NaresshPortrait.png",
             "highPriority": true
         }
     },
@@ -293,6 +804,75 @@
             "icon": "/Lotus/Interface/Icons/Npcs/Grineer/Fortress/WormQueen.png",
             "highPriority": true,
             "cinematic": "/Lotus/Levels/Cinematics/KuvaLichReveal.level"
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/LandmarkCasinoFornaxEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/LandmarkCasinoInboxSender",
+            "title": "/Lotus/Language/TauMafia/LandmarkCasinoInboxSubject",
+            "body": "/Lotus/Language/TauMafia/LandmarkCasinoInboxMsg",
+            "attachments": [
+                "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkCasino"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Fonties.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/LandmarkDocksFornaxEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/LandmarkDocksInboxSender",
+            "title": "/Lotus/Language/TauMafia/LandmarkDocksInboxSubject",
+            "body": "/Lotus/Language/TauMafia/LandmarkDocksInboxMsg",
+            "attachments": [
+                "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkDocks"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Fonties.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/LandmarkJunkyardFornaxEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/LandmarkJunkyardInboxSender",
+            "title": "/Lotus/Language/TauMafia/LandmarkJunkyardInboxSubject",
+            "body": "/Lotus/Language/TauMafia/LandmarkJunkyardInboxMsg",
+            "attachments": [
+                "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkJunkyard"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Fonties.png",
+            "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/LaryndeKissEmailItem": {
+        "sendOnlyOnce": false,
+        "message": {
+            "sender": "/Lotus/Language/1999/MessengerArthurName",
+            "title": "/Lotus/Language/1999/ArthurKissTitle",
+            "body": "/Lotus/Language/1999/ArthurKissMessage",
+            "attachments": [],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Player/StarDaysLaryndeGlyph.png",
+            "highPriority": true,
+            "customData": "Larynde",
+            "cinematic": "/Lotus/Levels/TauFornax/HubCasinoRomanceCineOptimized.level"
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/LastbloomScandalEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/TauMafia/BellaChromeName",
+            "title": "/Lotus/Language/TauMafia/DetectiveInboxMessageLaryndeTitle",
+            "body": "/Lotus/Language/TauMafia/DetectiveInboxMessageLaryndeBody",
+            "attachments": [
+                "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue5Poster"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Larynde.png"
         }
     },
     "/Lotus/Types/Items/EmailItems/LettieKissEmailItem": {
@@ -728,6 +1308,20 @@
             "icon": "/Lotus/Interface/Icons/Npcs/EntratiLab/Fibonacci.png",
             "transmission": "/Lotus/Sounds/Dialog/EntratiLabQuest/FullQuest/DQuestComp1280Fib",
             "highPriority": true
+        }
+    },
+    "/Lotus/Types/Items/EmailItems/WarWithinPersonalQuartersEmailItem": {
+        "sendOnlyOnce": true,
+        "message": {
+            "sender": "/Lotus/Language/Bosses/Ordis",
+            "title": "/Lotus/Language/PersonalQuarters/BlueprintMailTitle",
+            "body": "/Lotus/Language/PersonalQuarters/BlueprintMailBody",
+            "attachments": [
+                "/Lotus/Types/Items/ShipFeatureItems/PersonalQuartersFeatureBlueprint"
+            ],
+            "countedAttachments": [],
+            "icon": "/Lotus/Interface/Icons/Npcs/Ordis.png",
+            "transmission": "/Lotus/Sounds/Dialog/PersonalQuarters/DPQuarterAnnounce0010Ordis"
         }
     },
     "/Lotus/Types/Items/EmailItems/WITWEmailItem": {

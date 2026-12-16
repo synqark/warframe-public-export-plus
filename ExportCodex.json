@@ -3145,6 +3145,71 @@
             "name": "/Lotus/Language/Fragments/TheAwakeningSongName",
             "song": "/Lotus/Music/LisetJukebox/TheAwakening.wav",
             "reqScans": 0
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentA": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentA",
+            "song": "/Lotus/Music/LisetJukebox/IronHand.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentB": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentB",
+            "song": "/Lotus/Music/LisetJukebox/Dream.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentC": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentC",
+            "song": "/Lotus/Music/LisetJukebox/TwoBulletsInTheChamber.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentD": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentD",
+            "song": "/Lotus/Music/LisetJukebox/ViewFromTheTop.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentE": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentE",
+            "song": "/Lotus/Music/LisetJukebox/LullabyOfTheHunra.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentF": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentF",
+            "song": "/Lotus/Music/LisetJukebox/JokersWild.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentG": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentG",
+            "song": "/Lotus/Music/LisetJukebox/Nobody.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentH": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentH",
+            "song": "/Lotus/Music/LisetJukebox/Lifeline.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentI": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentI",
+            "song": "/Lotus/Music/LisetJukebox/TheCharm.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentJ": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentJ",
+            "song": "/Lotus/Music/LisetJukebox/HypnoticMinds.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentK": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentK",
+            "song": "/Lotus/Music/LisetJukebox/TheHunt.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentL": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentL",
+            "song": "/Lotus/Music/LisetJukebox/TheGreatKIM.wav",
+            "reqScans": 1
+        },
+        "/Lotus/Types/Lore/Fragments/MusicFragments/TauSongFragmentM": {
+            "name": "/Lotus/Language/Fragments/TauSongFragmentM",
+            "song": "/Lotus/Music/LisetJukebox/Sump.wav",
+            "reqScans": 1
         }
     },
     "fighterFrames": {

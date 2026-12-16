@@ -1391,12 +1391,11 @@
     },
     "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardSynthesizedItem": {
         "name": "/Lotus/Language/EidolonPlains/SentientShardSynthesized",
-        "description": "",
+        "description": "/Lotus/Language/EidolonPlains/SentientShardSynthesizedDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Objects/Eidolon/SentientShardSynthetic.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardBaseItem",
         "productCategory": "MiscItems",
-        "longDescription": "/Lotus/Language/EidolonPlains/SentientShardSynthesizedDesc",
         "excludeFromMarket": true
     },
     "/Lotus/Types/Gameplay/Eidolon/Resources/BirdOfPreyPartItem": {
@@ -2294,6 +2293,227 @@
             "count": 775,
             "gain": 0.3
         }
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagAceName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagAceDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagAce.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase": {
+        "name": "",
+        "description": "",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericComponent.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/SyndicateDogTags/AutoSharedDogTag",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagJackName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagJackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJack.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagJokerName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagJokerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJoker.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagKingName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagKingDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagKing.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagQueenName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagQueenDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagQueen.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceChimericDistillateName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceChimericDistillateDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceChimericDistillate.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceChipsName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceChipsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxChips.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceHiveDrownedCoreName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceHiveDrownedCoreDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceHiveDrownedCore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceHydraulysticFluidName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceHydraulysticFluidDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceHydraulysticFluid.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true,
+        "pickupQuantity": {
+            "minValue": 1,
+            "maxValue": 2
+        }
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceLastbloomSignetName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceLastbloomSignetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceLastbloomSignet.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true,
+        "pickupQuantity": {
+            "minValue": 2,
+            "maxValue": 3
+        }
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceSentientVitalizerName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceSentientVitalizerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceSentientVitalizer.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true,
+        "pickupQuantity": {
+            "minValue": 2,
+            "maxValue": 4
+        }
+    },
+    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxResourceUniversalAmniotikaName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxResourceUniversalAmniotikaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceUniversalAmniotika.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true,
+        "pickupQuantity": {
+            "minValue": 1,
+            "maxValue": 2
+        }
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionA": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionAName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Carrier.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionB": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionBName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Coprophage.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionAName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/BaseBugIcon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexSyndicateDogTag",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionC": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionCName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Detrivore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionD": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionDName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Empress.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionE": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionEName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionEDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Hunter.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionF": {
+        "name": "/Lotus/Language/TauHighMoon/SyndicateMedallionFName",
+        "description": "/Lotus/Language/TauHighMoon/SyndicateMedallionFDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauHighMoon/Pbugs-Icons-Soldier.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceRare": {
+        "name": "/Lotus/Language/TauMafia/TauPeritaResourceRareName",
+        "description": "/Lotus/Language/TauMafia/TauPeritaResourceRareDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauPerita/TauPeritaResourceRare.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon": {
+        "name": "/Lotus/Language/TauMafia/TauPeritaResourceUncommonName",
+        "description": "/Lotus/Language/TauMafia/TauPeritaResourceUncommonDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauPerita/TauPeritaResourceUncommon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
     },
     "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidCamperItem": {
         "name": "/Lotus/Language/SolarisVenus/ArachnoidPowerCoreCamper",
@@ -7522,6 +7742,246 @@
         "excludeFromCodex": true,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirCollapsedUnderground": {
+        "name": "/Lotus/Language/CapturaScenes/DateAmirCollapsedUnderground",
+        "description": "/Lotus/Language/CapturaScenes/DateAmirCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirCollapsedUnderground.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirLavoPlayplace": {
+        "name": "/Lotus/Language/CapturaScenes/DateAmirLavoPlayplace",
+        "description": "/Lotus/Language/CapturaScenes/DateAmirCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirLavoPlayplace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirOrbitArcade": {
+        "name": "/Lotus/Language/CapturaScenes/DateAmirOrbitArcade",
+        "description": "/Lotus/Language/CapturaScenes/DateAmirCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirOrbitArcade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirSummerTenements": {
+        "name": "/Lotus/Language/CapturaScenes/DateAmirSummerTenements",
+        "description": "/Lotus/Language/CapturaScenes/DateAmirCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirSummerTenements.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirTechTitans": {
+        "name": "/Lotus/Language/CapturaScenes/DateAmirTechTitans",
+        "description": "/Lotus/Language/CapturaScenes/DateAmirCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAmirTechTitans.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiFallOldTown": {
+        "name": "/Lotus/Language/CapturaScenes/DateAoiFallOldTown",
+        "description": "/Lotus/Language/CapturaScenes/DateAoiCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiFallOldTown.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiOrbitArcade": {
+        "name": "/Lotus/Language/CapturaScenes/DateAoiOrbitArcade",
+        "description": "/Lotus/Language/CapturaScenes/DateAoiCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiOrbitArcade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiSummerTerrace": {
+        "name": "/Lotus/Language/CapturaScenes/DateAoiSummerTerrace",
+        "description": "/Lotus/Language/CapturaScenes/DateAoiCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiSummerTerrace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterHollvanianIntersection": {
+        "name": "/Lotus/Language/CapturaScenes/DateAoiWinterHollvanianIntersection",
+        "description": "/Lotus/Language/CapturaScenes/DateAoiCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiWinterHollvanianIntersection.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterSolsticeSquare": {
+        "name": "/Lotus/Language/CapturaScenes/DateAoiWinterSolsticeSquare",
+        "description": "/Lotus/Language/CapturaScenes/DateAoiCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateAoiWinterSolsticeSquare.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianIntersection": {
+        "name": "/Lotus/Language/CapturaScenes/DateArthurHollvanianIntersection",
+        "description": "/Lotus/Language/CapturaScenes/DateArthurCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianIntersection.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTenements": {
+        "name": "/Lotus/Language/CapturaScenes/DateArthurHollvanianTenements",
+        "description": "/Lotus/Language/CapturaScenes/DateArthurCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianTenements.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTerrace": {
+        "name": "/Lotus/Language/CapturaScenes/DateArthurHollvanianTerrace",
+        "description": "/Lotus/Language/CapturaScenes/DateArthurCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurHollvanianTerrace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurOrbitArcade": {
+        "name": "/Lotus/Language/CapturaScenes/DateArthurOrbitArcade",
+        "description": "/Lotus/Language/CapturaScenes/DateArthurCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurOrbitArcade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurRoundtable": {
+        "name": "/Lotus/Language/CapturaScenes/DateArthurRoundtable",
+        "description": "/Lotus/Language/CapturaScenes/DateArthurCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateArthurRoundtable.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorFallOldTown": {
+        "name": "/Lotus/Language/CapturaScenes/DateEleanorFallOldTown",
+        "description": "/Lotus/Language/CapturaScenes/DateEleanorCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorFallOldTown.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorLavoPlayplace": {
+        "name": "/Lotus/Language/CapturaScenes/DateEleanorLavoPlayplace",
+        "description": "/Lotus/Language/CapturaScenes/DateEleanorCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorLavoPlayplace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorPLZG": {
+        "name": "/Lotus/Language/CapturaScenes/DateEleanorPLZG",
+        "description": "/Lotus/Language/CapturaScenes/DateEleanorCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorPLZG.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorRoundtable": {
+        "name": "/Lotus/Language/CapturaScenes/DateEleanorRoundtable",
+        "description": "/Lotus/Language/CapturaScenes/DateEleanorCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorRoundtable.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorSummerTerrace": {
+        "name": "/Lotus/Language/CapturaScenes/DateEleanorSummerTerrace",
+        "description": "/Lotus/Language/CapturaScenes/DateEleanorCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateEleanorSummerTerrace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieCollapsedUnderground": {
+        "name": "/Lotus/Language/CapturaScenes/DateLettieCollapsedUnderground",
+        "description": "/Lotus/Language/CapturaScenes/DateLettieCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieCollapsedUnderground.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieHollvaniaZoo": {
+        "name": "/Lotus/Language/CapturaScenes/DateLettieHollvaniaZoo",
+        "description": "/Lotus/Language/CapturaScenes/DateLettieCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieHollvaniaZoo.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSolsticeSquare": {
+        "name": "/Lotus/Language/CapturaScenes/DateLettieSolsticeSquare",
+        "description": "/Lotus/Language/CapturaScenes/DateLettieCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieSolsticeSquare.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSubwayJunction": {
+        "name": "/Lotus/Language/CapturaScenes/DateLettieSubwayJunction",
+        "description": "/Lotus/Language/CapturaScenes/DateLettieCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieSubwayJunction.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieTenementsinSummer": {
+        "name": "/Lotus/Language/CapturaScenes/DateLettieTenementsinSummer",
+        "description": "/Lotus/Language/CapturaScenes/DateLettieCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateLettieTenementsinSummer.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyCentralMallSubway": {
+        "name": "/Lotus/Language/CapturaScenes/DateQuincyCentralMallSubway",
+        "description": "/Lotus/Language/CapturaScenes/DateQuincyCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyCentralMallSubway.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricFallQuarter": {
+        "name": "/Lotus/Language/CapturaScenes/DateQuincyHistoricFallQuarter",
+        "description": "/Lotus/Language/CapturaScenes/DateQuincyCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyHistoricFallQuarter.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricSpringQuarter": {
+        "name": "/Lotus/Language/CapturaScenes/DateQuincyHistoricSpringQuarter",
+        "description": "/Lotus/Language/CapturaScenes/DateQuincyCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyHistoricSpringQuarter.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyRoundtable": {
+        "name": "/Lotus/Language/CapturaScenes/DateQuincyRoundtable",
+        "description": "/Lotus/Language/CapturaScenes/DateQuincyCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincyRoundtable.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincySummerTerrace": {
+        "name": "/Lotus/Language/CapturaScenes/DateQuincySummerTerrace",
+        "description": "/Lotus/Language/CapturaScenes/DateQuincyCapturaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/1999/Dates/PhotoboothTileDateQuincySummerTerrace.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
+        "productCategory": "MiscItems"
+    },
     "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/AckAndBruntIncarnonUnlocker": {
         "name": "/Lotus/Language/Weapons/AckAndBruntIncarnonUnlockerName",
         "description": "/Lotus/Language/Weapons/AckAndBruntIncarnonUnlockerDesc",
@@ -9227,7 +9687,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonHarrowRedVeilTemple": {
         "name": "/Lotus/Language/CapturaScenes/DateLyonHarrowsTemple",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateLyonCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonHarrowRedVeilTemple.png",
         "codexSecret": true,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9235,7 +9695,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonLuasPrey": {
         "name": "/Lotus/Language/CapturaScenes/DateLyonLuaCirculus",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateLyonCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonLuasPrey.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9243,7 +9703,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonUmbraShrine": {
         "name": "/Lotus/Language/CapturaScenes/DateLyonUmbraShrine",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateLyonCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonUmbraShrine.png",
         "codexSecret": true,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9251,7 +9711,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonWraithQuestVallaGlariosArena": {
         "name": "/Lotus/Language/CapturaScenes/DateLyonColdBelow",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateLyonCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonWraithQuestVallaGlariosArena.png",
         "codexSecret": true,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9259,7 +9719,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonZarParkHub": {
         "name": "/Lotus/Language/CapturaScenes/DateLyonZarimanCrystalith",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateLyonCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateLyonZarParkHub.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9267,7 +9727,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieCapRoomNarrow": {
         "name": "/Lotus/Language/CapturaScenes/DateMarieSanctumBureau",
-        "description": "/Lotus/Language/CapturaScenes/DateMarieSanctumBureauDesc",
+        "description": "/Lotus/Language/CapturaScenes/DateMarieCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateMarieCapRoomNarrow.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9275,7 +9735,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieCetusTown": {
         "name": "/Lotus/Language/CapturaScenes/DateMarieCetusScene",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateMarieCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateMarieCetusTown.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9283,7 +9743,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieDrifterCamp": {
         "name": "/Lotus/Language/CapturaScenes/DateMarieDrifterCamp",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateMarieCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateMarieDrifterCamp.png",
         "codexSecret": true,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9291,7 +9751,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieDuviriIsleSignatureAmphitheatre": {
         "name": "/Lotus/Language/CapturaScenes/DateMarieAmpitheater",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateMarieCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateMarieDuviriIsleSignatureAmphitheatre.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9299,7 +9759,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieVentKids": {
         "name": "/Lotus/Language/CapturaScenes/DateMarieClubhouse",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateMarieCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateMarieVentKids.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9307,7 +9767,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheDerelictHub": {
         "name": "/Lotus/Language/CapturaScenes/DateRoatheOrokinDerelict",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateRoatheCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateRoatheDerelictHub.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9315,7 +9775,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheDuviriThroneRoom": {
         "name": "/Lotus/Language/CapturaScenes/DateRoatheThroneRoom",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateRoatheCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateRoatheDuviriThroneRoom.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9323,7 +9783,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheSentientConTallJunctionOne": {
         "name": "/Lotus/Language/CapturaScenes/DateRoatheSentientBalcony",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateRoatheCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateRoatheSentientConTallJunctionOne.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9331,7 +9791,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheUmbraChamber": {
         "name": "/Lotus/Language/CapturaScenes/DateRoatheLuaContainment",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateRoatheCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateRoatheUmbraChamber.png",
         "codexSecret": true,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -9339,7 +9799,7 @@
     },
     "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheZarParkA": {
         "name": "/Lotus/Language/CapturaScenes/DateRoathePark",
-        "description": "",
+        "description": "/Lotus/Language/CapturaScenes/DateRoatheCapturaDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/OldPeace/PhotoboothTileDateRoatheZarParkA.png",
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate",
@@ -10370,7 +10830,11 @@
         "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem",
         "productCategory": "MiscItems",
         "platinumCost": 30,
-        "excludeFromMarket": true
+        "excludeFromMarket": true,
+        "pickupQuantity": {
+            "minValue": 15,
+            "maxValue": 25
+        }
     },
     "/Lotus/Types/Items/MiscItems/Rubedo": {
         "name": "/Lotus/Language/Items/Rubedo",
@@ -11166,6 +11630,118 @@
         "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseQuestReqQuest",
         "productCategory": "MiscItems",
         "excludeFromCodex": true
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubCasino": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauHubCasino",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubCasino.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubDocks": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauHubDocks",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubDocks.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubJunkyard": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauHubJunkyard",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HubJunkyard.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkCasino": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauLandmarkCasino",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkCasino.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkDocks": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauLandmarkDocks",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkDocks.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkJunkyard": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauLandmarkJunkyard",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/LandmarkJunkyard.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultFiltration": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauObjSpyVaultFiltration",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultFiltration.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultIncubation": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauObjSpyVaultIncubation",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultIncubation.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultNostalgia": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothTauObjSpyVaultNostalgia",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/ObjSpyVaultNostalgia.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileQuestAlbrechtsHideaway": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothQuestAlbrechtsHideawayName",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/QuestAlbrechtsHideaway.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaBoss": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothHMPeritaBoss",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaBoss.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaCannon": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothHMPeritaCannon",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaCannon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaHub": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothHMPeritaHub",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/HMPeritaHub.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
+    },
+    "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothPeritaHMFlora": {
+        "name": "/Lotus/Language/CapturaScenes/PhotoboothHMPeritaFlora",
+        "description": "/Lotus/Language/CapturaScenes/PhotoboothTileDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Captura/Tau/PeritaHMFlora.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+        "productCategory": "MiscItems"
     },
     "/Lotus/Types/Items/PhotoBooth/TauOldPeace/PhotoboothTileTauOldPeaceCathedral1799ProtoframeRoom": {
         "name": "/Lotus/Language/CapturaScenes/PhotoboothTauOldPeaceCathedral1799ProtoframeRoom",
@@ -13256,6 +13832,54 @@
         "dojoCapacityCost": 50,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxGoblet": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxGobletName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxGobletDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxGoblet.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxGoblet",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksA": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabBooksAName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabBooksADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabBooksA",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksB": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabBooksBName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabBooksBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabBooksB",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksC": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabBooksCName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabBooksCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabBooksC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabBooksC",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabChairA": {
         "name": "/Lotus/Language/EntratiLab/EntratiGeneral/ORKxLabChairA",
         "description": "/Lotus/Language/EntratiLab/EntratiGeneral/ORKxLabChairADesc",
@@ -13399,6 +14023,18 @@
         "dojoCapacityCost": 5,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabNecracoil": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabNecracoilName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabNecracoilDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabNecracoil.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabNecracoil",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabOttoman": {
         "name": "/Lotus/Language/EntratiLab/EntratiGeneral/ORKxLabOttoman",
         "description": "/Lotus/Language/EntratiLab/EntratiGeneral/ORKxLabOttomanDesc",
@@ -13408,6 +14044,42 @@
         "productCategory": "ShipDecorations",
         "excludeFromCodex": true,
         "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabOttoman",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookF": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomBookFName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomBookFDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomBookF.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabProtoRoomBookF",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookK": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomBookKName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomBookKDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomBookK.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabProtoRoomBookK",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomPictureB": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomPictureBName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxLabProtoRoomPictureBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxLabProtoRoomPictureB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxLabProtoRoomPictureB",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "excludeFromMarket": true
@@ -13436,6 +14108,42 @@
         "capacityCost": 50,
         "dojoCapacityCost": 50,
         "platinumCost": 100
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxNapkin": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxNapkinName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxNapkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxNapkin.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxNapkin",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPot": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxPotName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxPotDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxPot.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxPot",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPotLid": {
+        "name": "/Lotus/Language/ShipDecorations/ORKxPotLidName",
+        "description": "/Lotus/Language/ShipDecorations/ORKxPotLidDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/ORKxPotLid.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/ORKxPotLid",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/EntratiLabs/PagemasterOwl": {
         "name": "/Lotus/Language/ShipDecorations/PagemasterOwlDecoName",
@@ -14125,6 +14833,19 @@
         "platinumCost": 40,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/JadeShadows/JadeShadowsDinnerSetting": {
+        "name": "/Lotus/Language/ShipDecorations/JadeShadowsDinnerSettingName",
+        "description": "/Lotus/Language/ShipDecorations/JadeShadowsDinnerSettingDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/JadeShadowsDinnerSetting.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OrokinEntrati/Entrati/JadeShadowsDinnerSetting",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 40,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/JadeShadows/LisetPropCalibanDeluxeGhosts": {
         "name": "/Lotus/Language/ShipDecorations/CalibanDeluxeGhostsName",
         "description": "/Lotus/Language/ShipDecorations/CalibanDeluxeGhostsDesc",
@@ -14688,6 +15409,19 @@
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
         "deco": "/Lotus/Objects/Tenno/Props/Ships/RankSculptures/Rank36TrophyDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/MasteryTrophies/Rank37Trophy": {
+        "name": "/Lotus/Language/ShipDecorations/Rank37TrophyName",
+        "description": "/Lotus/Language/ShipDecorations/Rank37TrophyDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/MasteryTrophy/Rank37Trophy.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/RankSculptures/Rank37TrophyDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 35,
@@ -16724,6 +17458,19 @@
         "dojoCapacityCost": 5,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/Plushies/PlushyAdis": {
+        "name": "/Lotus/Language/ShipDecorations/PlushyAdisName",
+        "description": "/Lotus/Language/ShipDecorations/PlushyAdisDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/PlushyAdis.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Plushies/PlushyAdisDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/Plushies/PlushyAmir": {
         "name": "/Lotus/Language/ShipDecorations/PlushyAmirName",
         "description": "/Lotus/Language/ShipDecorations/PlushyAmirDesc",
@@ -18044,7 +18791,6 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
-        "excludeFromCodex": true,
         "deco": "/Lotus/Interface/FragmentArtwork/Movember2026MasterMustacheFrameDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
@@ -18058,7 +18804,6 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
-        "excludeFromCodex": true,
         "deco": "/Lotus/Interface/FragmentArtwork/Movember2026ShopkeepMustacheFrameDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
@@ -18072,7 +18817,6 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
-        "excludeFromCodex": true,
         "deco": "/Lotus/Interface/FragmentArtwork/Movember2026TuskerMustacheFrameDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
@@ -18191,6 +18935,87 @@
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
         "deco": "/Lotus/Interface/FragmentArtwork/StarDays2026SquareFrameDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027BlackRainPictureFrame": {
+        "name": "/Lotus/Language/ShipDecorations/StarDays2027BlackRainPictureFrameName",
+        "description": "/Lotus/Language/ShipDecorations/StarDays2027BlackRainPictureFrameDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027BlackRainFrame.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/StarDays2027BlackRainFrameDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027CirclePictureFrame": {
+        "name": "/Lotus/Language/ShipDecorations/StarDays2027CirclePictureFrameName",
+        "description": "/Lotus/Language/ShipDecorations/StarDays2027CirclePictureFrameDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027CircleFrame.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/StarDays2027CircleFrameDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027EyePictureFrame": {
+        "name": "/Lotus/Language/ShipDecorations/StarDays2027EyePictureFrameName",
+        "description": "/Lotus/Language/ShipDecorations/StarDays2027EyePictureFrameDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/StarDays2027EyeFrame.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/StarDays2027EyeFrameDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoAceCard": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoAceCardName",
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoAceCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoAceCard.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Festivities/Christmas/Tennobaum2026OrnamentXenoAceCardDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoFlower": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoFlowerName",
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoFlowerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoFlower.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Festivities/Christmas/Tennobaum2026OrnamentXenoFlowerDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoPokerChip": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoPokerChipName",
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026OrnamentXenoPokerChipDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Seasonal/Tennobaum2026OrnamentXenoPokerChip.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Festivities/Christmas/Tennobaum2026OrnamentXenoPokerChipDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 20,
@@ -18670,6 +19495,57 @@
         "platinumCost": 15,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/Tau/CommunityFornaxDrownersPoster": {
+        "name": "/Lotus/Language/ShipDecorations/CommunityFornaxDrownersPosterName",
+        "description": "/Lotus/Language/ShipDecorations/CommunityFornaxDrownersPosterDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityFornaxDrownersPoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Interface/FragmentArtwork/CommunityFornaxDrownersPosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Tau/CommunityTauPremiumPortrait": {
+        "name": "/Lotus/Language/ShipDecorations/CommunityTauPremiumDisplayName",
+        "description": "/Lotus/Language/ShipDecorations/CommunityTauPremiumDisplayDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityTauPremiumDisplay.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/Tau/CommunityTauPremiumPortraitBase",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 30,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBaroKiTeerXenofloraPedestal": {
+        "name": "/Lotus/Language/ShipDecorations/LisetPropBaroKiTeerXenofloraPedestalName",
+        "description": "/Lotus/Language/ShipDecorations/LisetPropBaroKiTeerXenofloraPedestalDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/BaroKiTeerXenofloraPedestal.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/Tau/LisetPropBaroKiTeerXenofloraPedestal",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBryskoHat": {
+        "name": "/Lotus/Language/ShipDecorations/LisetPropBryskoHatName",
+        "description": "/Lotus/Language/ShipDecorations/LisetPropBryskoHatDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/BryskoHatDeco.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/Tau/LisetPropBryskoHatDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35
+    },
     "/Lotus/Types/Items/ShipDecos/Tau/LisetPropMetalLotus1mPatch": {
         "name": "/Lotus/Language/ShipDecorations/LisetPropMetalLotus1mPatchName",
         "description": "/Lotus/Language/ShipDecorations/LisetPropMetalLotus1mPatchDesc",
@@ -18927,6 +19803,813 @@
         "dojoCapacityCost": 0,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauPortauTable": {
+        "name": "/Lotus/Language/ShipDecorations/LisetPropTauPortauTableName",
+        "description": "/Lotus/Language/ShipDecorations/LisetPropTauPortauTableDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/PortauTableDeco.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/Tau/LisetPropTauPortauTableStaticDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 100
+    },
+    "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauSlotMachine": {
+        "name": "/Lotus/Language/ShipDecorations/LisetPropTauSlotMachineName",
+        "description": "/Lotus/Language/ShipDecorations/LisetPropTauSlotMachineDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/Tau/SlotMachineDeco.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/Tau/LisetPropTauSlotMachineDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 40
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsChair": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoAlbrechtsChairName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoAlbrechtsChairDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/AlbrechtsChair.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/AlbrechtsChairDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsDesk": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoAlbrechtsDeskName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoAlbrechtsDeskDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/AlbrechtsDesk.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/AlbrechtsDeskDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBarA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoBarAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoBarADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoBarA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoBarADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBedA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoBedAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoBedADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoBedA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoBedADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkFernA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkFernAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkFernADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkFernA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoLandmarkFernPlanterADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkPalmAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkPalmADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkPalmA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoLandmarkPalmPlanterADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmB": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkPalmBName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoLandmarkPalmBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoLandmarkPalmB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoLandmarkPalmPlanterBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoPlanterADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantB": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantBName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoPlanterBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantC": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantCName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoPlanterCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantD": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantDName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoPlanterDDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantE": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantEName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoCasinoPlantEDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/CasinoPlantE.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/CasinoPlanterEDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandCasinoA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoNewsStandCasinoAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoNewsStandCasinoADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandCasinoA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/NewsStandCasinoADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandDocksA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoNewsStandDocksAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoNewsStandDocksADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandDocksA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/NewsStandDocksADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandJunkyardA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoNewsStandJunkyardAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoNewsStandJunkyardADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewsStandJunkyardA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/NewsStandJunkyardADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue2Poster": {
+        "name": "/Lotus/Language/TauMafia/NewspaperClueTwoPosterName",
+        "description": "/Lotus/Language/TauMafia/NewspaperClueTwoPosterDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueSevenPoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Interface/FragmentArtwork/NewspaperClue2PosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue5Poster": {
+        "name": "/Lotus/Language/TauMafia/NewspaperClueFivePosterName",
+        "description": "/Lotus/Language/TauMafia/NewspaperClueFivePosterDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueFivePoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Interface/FragmentArtwork/NewspaperClue5PosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue7Poster": {
+        "name": "/Lotus/Language/TauMafia/NewspaperClueSevenPosterName",
+        "description": "/Lotus/Language/TauMafia/NewspaperClueSevenPosterDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Posters/NewspaperClueTwoPoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Interface/FragmentArtwork/NewspaperClue7PosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperSingleA": {
+        "name": "/Lotus/Language/TauMafia/NewspaperSingleAShipDecoName",
+        "description": "/Lotus/Language/TauMafia/NewspaperSingleAShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewspaperSingleA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/NewspaperSingleADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperStackA": {
+        "name": "/Lotus/Language/TauMafia/NewspaperStackAShipDecoName",
+        "description": "/Lotus/Language/TauMafia/NewspaperStackAShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/NewspaperStackA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/NewspaperStackADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceBloom": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardAceBloomName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceBloom.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardAceBloomDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceCore": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardAceCoreName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceCore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardAceCoreDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceMoon": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardAceMoonName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceMoon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardAceMoonDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceSun": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardAceSunName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardAceSun.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardAceSunDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackBloom": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardJackBloomName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackBloom.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardJackBloomDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackCore": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardJackCoreName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackCore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardJackCoreDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackMoon": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardJackMoonName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackMoon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardJackMoonDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackSun": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardJackSunName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJackSun.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardJackSunDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJoker": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardJokerName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardJoker.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardJokerDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingBloom": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardKingBloomName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingBloom.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardKingBloomDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingCore": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardKingCoreName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingCore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardKingCoreDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingMoon": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardKingMoonName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingMoon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardKingMoonDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingSun": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardKingSunName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardKingSun.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardKingSunDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenBloom": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardQueenBloomName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenBloom.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardQueenBloomDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenCore": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardQueenCoreName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenCore.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardQueenCoreDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenMoon": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardQueenMoonName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenMoon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardQueenMoonDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenSun": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPlayingCardQueenSunName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPlayingCardDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PlayingCardQueenSun.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PlayingCardQueenSunDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChip": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChip.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommon": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonPileADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileB": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileBName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonPileBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileC": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileCName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonPileCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileD": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileDName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonPileDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonPileD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonPileDDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolen": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolen.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonStolenDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonStolenPileADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileB": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileBName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonStolenPileBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileC": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileCName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonStolenPileCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileD": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileDName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipCommonStolenPileDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipCommonStolenPileD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipCommonStolenPileDDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileA": {
+        "name": "/Lotus/Language/TauMafia/PortauPokerChipPileAShipDecoName",
+        "description": "/Lotus/Language/TauMafia/PortauPokerChipPileAShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipPileADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileB": {
+        "name": "/Lotus/Language/TauMafia/PortauPokerChipPileBShipDecoName",
+        "description": "/Lotus/Language/TauMafia/PortauPokerChipPileBShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipPileBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileC": {
+        "name": "/Lotus/Language/TauMafia/PortauPokerChipPileCShipDecoName",
+        "description": "/Lotus/Language/TauMafia/PortauPokerChipPileCShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipPileCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileD": {
+        "name": "/Lotus/Language/TauMafia/PortauPokerChipPileDShipDecoName",
+        "description": "/Lotus/Language/TauMafia/PortauPokerChipPileDShipDecoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipPileD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipPileDDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolen": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolen.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipStolenDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileA": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileAName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipStolenPileADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileB": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileBName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipStolenPileBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileC": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileCName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipStolenPileCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileD": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileDName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoPortauPokerChipStolenPileDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/PortauPokerChipStolenPileD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/PortauPokerChipStolenPileDDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SecurityBypass": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSecurityBypassName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSecurityBypassDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/SecurityBypass.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SecurityBypassDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageLarge": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientCageLargeName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientCageLargeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientCageLarge.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientCageLargeDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageSmall": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientCageSmallName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientCageSmallDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientCageSmall.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientCageSmallDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugCrate": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientDrugCrateName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientDrugCrateDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugCrate.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientDrugCrateDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrn": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrn.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientDrugUrnDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnEmpty": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnEmptyName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnEmptyDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrnEmpty.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientDrugUrnEmptyDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnOpen": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnOpenName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientDrugUrnOpenDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientDrugUrnOpen.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientDrugUrnOpenDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauFornax/SentientFinalSafeClosed": {
+        "name": "/Lotus/Language/TauMafia/LisetDecoSentientFinalSafeClosedName",
+        "description": "/Lotus/Language/TauMafia/LisetDecoSentientFinalSafeClosedDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/TauFornax/LisetDecoSentientFinalSafeClosed.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/TauFornax/SentientFinalSafeClosedDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/Venus/ClemTennobaumDisplay": {
         "name": "/Lotus/Language/ShipDecorations/ClemTennobaumDisplayName",
         "description": "/Lotus/Language/ShipDecorations/ClemTennobaumDisplayDesc",
@@ -19035,6 +20718,18 @@
         "parentName": "/Lotus/Types/Items/ShipDecos/BaseFishTrophy",
         "productCategory": "ShipDecorations",
         "deco": "/Lotus/Objects/Tenno/Props/Ships/TrophyBootCrewman",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/Venus/OroMoonIntact": {
+        "name": "/Lotus/Language/ShipDecorations/OroMoonIntactName",
+        "description": "/Lotus/Language/ShipDecorations/OroMoonIntactDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OroMoonIntact.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/BaseFishTrophy",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OrokinPlaceables/OroMoonIntact",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "excludeFromMarket": true
@@ -22258,6 +23953,19 @@
         "dojoCapacityCost": 5,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/BryskoBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleHeadBryskoName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleHeadBryskoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadBrysko.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadBrysko",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/CCTeamAHeavyBobbleHead": {
         "name": "/Lotus/Language/ShipDecorations/BobbleheadCCTeamAHeavyName",
         "description": "/Lotus/Language/ShipDecorations/BobbleheadCCTeamAHeavyDesc",
@@ -22673,6 +24381,61 @@
         "platinumCost": 35,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/CitrinePrimeBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleheadCitrinePrimeName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleheadCitrinePrimeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadCitrinePrime.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadCitrinePrime",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterA": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveScrawlAName",
+        "description": "/Lotus/Language/TauHighMoon/GlaiveScrawlADesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterB": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveScrawlBName",
+        "description": "/Lotus/Language/TauHighMoon/GlaiveScrawlBDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterC": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveScrawlCName",
+        "description": "/Lotus/Language/TauHighMoon/GlaiveScrawlCDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/CleavingGlaiveScrawlPosterCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/ClemBobbleHead": {
         "name": "/Lotus/Language/ShipDecorations/BobbleheadClemName",
         "description": "/Lotus/Language/ShipDecorations/BobbleheadClemDesc",
@@ -22711,6 +24474,19 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 30,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/CommunityKullervoPrimeStyanaxPrimeDisplay": {
+        "name": "/Lotus/Language/ShipDecorations/CommunityKullervoPrimeStyanaxPrimeDisplayName",
+        "description": "/Lotus/Language/ShipDecorations/CommunityKullervoPrimeStyanaxPrimeDisplayDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Displays/CommunityKullervoPrimeStyanaxPrimeDisplay.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ChildDrawingBase",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Interface/FragmentArtwork/CommunityKullervoPrimeStyanaxPrimeDisplayDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 20,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/CommunityLyonDisplay": {
@@ -23895,6 +25671,34 @@
         "platinumCost": 35,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/ShipDecos/GlaiveExcaliburMuralPoster": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveExcalName",
+        "description": "/Lotus/Language/TauHighMoon/GlaiveExcalDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/GlaiveExcaliburMuralPoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/GlaiveExcaliburMuralPosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/GlaiveUrielMuralPoster": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveUrielName",
+        "description": "/Lotus/Language/TauHighMoon/GlaiveUrielDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/GlaiveUrielMuralPoster.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/GlaiveUrielMuralPosterDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/GlassmakerBobbleHead": {
         "name": "/Lotus/Language/ShipDecorations/BobbleHeadGlassmakerName",
         "description": "/Lotus/Language/ShipDecorations/BobbleHeadGlassmakerDesc",
@@ -24187,6 +25991,19 @@
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
         "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadGrineerNightwatchMarine",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/GyrePrimeBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleHeadGyrePrimeName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleHeadGyrePrimeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadGyrePrime.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadGyrePrime",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 35,
@@ -24942,6 +26759,19 @@
         "dojoCapacityCost": 5,
         "platinumCost": 35
     },
+    "/Lotus/Types/Items/ShipDecos/KullervoPrimeBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleheadKullervoPrimeName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleheadKullervoPrimeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadKullervoPrime.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadKullervoPrime",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/KuvaMetaBallOrnament": {
         "name": "/Lotus/Language/ShipDecorations/KuvaMetaBallOrnamentName",
         "description": "/Lotus/Language/ShipDecorations/KuvaMetaBallOrnamentDesc",
@@ -24954,6 +26784,19 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 35
+    },
+    "/Lotus/Types/Items/ShipDecos/LaikaStatue": {
+        "name": "/Lotus/Language/ShipDecorations/LaikaStatueName",
+        "description": "/Lotus/Language/ShipDecorations/LaikaStatueDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/LaikaStatue.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LaikaStatue",
+        "capacityCost": 5,
+        "dojoCapacityCost": 20,
+        "platinumCost": 35,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/LavosDeviceDeco": {
         "name": "/Lotus/Language/ShipDecorations/LavosDeviceShipDecoName",
@@ -25679,6 +27522,18 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 60
+    },
+    "/Lotus/Types/Items/ShipDecos/LisetPropMafiaBloomDrone": {
+        "name": "/Lotus/Language/ShipDecorations/LisetPropMafiaBloomDroneName",
+        "description": "/Lotus/Language/ShipDecorations/LisetPropMafiaBloomDroneDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Drones/LisetPropMafiaBloomDrone.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/LandCraftPlayerProps/LisetPropMafiaBloomDroneDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 100
     },
     "/Lotus/Types/Items/ShipDecos/LisetPropMandolin": {
         "name": "/Lotus/Language/ShipDecorations/LisetPropMandolinName",
@@ -26500,7 +28355,6 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/ShipDecos/ChildDrawingBase",
         "productCategory": "ShipDecorations",
-        "excludeFromCodex": true,
         "deco": "/Lotus/Interface/FragmentArtwork/Movember2026SiriusOrionDisplayDeco",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
@@ -27103,6 +28957,71 @@
         "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
         "productCategory": "ShipDecorations",
         "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadNyxPrime",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/OSTFruitCNew": {
+        "name": "/Lotus/Language/ShipDecorations/OstFruitCNewName",
+        "description": "/Lotus/Language/ShipDecorations/OstFruitCNewDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OstFruitCNew.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OstronPlaceables/OSTFruitCNew",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/OSTxFishChunkB": {
+        "name": "/Lotus/Language/ShipDecorations/OSTxFishChunkBName",
+        "description": "/Lotus/Language/ShipDecorations/OSTxFishChunkBDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxFishChunkB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OstronPlaceables/OSTxFishChunkB",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkA": {
+        "name": "/Lotus/Language/ShipDecorations/OSTxMeatChunkAName",
+        "description": "/Lotus/Language/ShipDecorations/OSTxMeatChunkADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OstronPlaceables/OSTxMeatChunkA",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkC": {
+        "name": "/Lotus/Language/ShipDecorations/OSTxMeatChunkCName",
+        "description": "/Lotus/Language/ShipDecorations/OSTxMeatChunkCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OstronPlaceables/OSTxMeatChunkC",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkD": {
+        "name": "/Lotus/Language/ShipDecorations/OSTxMeatChunkDName",
+        "description": "/Lotus/Language/ShipDecorations/OSTxMeatChunkDDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Decorations/OSTxMeatChunkD.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/OstronPlaceables/OSTxMeatChunkD",
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 35,
@@ -28067,6 +29986,19 @@
         "dojoCapacityCost": 5,
         "platinumCost": 40
     },
+    "/Lotus/Types/Items/ShipDecos/StyanaxPrimeBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleheadStyanaxPrimeName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleheadStyanaxPrimeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadStyanaxPrime.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadStyanaxPrime",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Items/ShipDecos/SummerGameFestPoster": {
         "name": "/Lotus/Language/ShipDecorations/SummerGameFestPosterName",
         "description": "/Lotus/Language/ShipDecorations/SummerGameFestPosterDesc",
@@ -28079,6 +30011,48 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterA": {
+        "name": "/Lotus/Language/TauHighMoon/SumpScrawlAName",
+        "description": "/Lotus/Language/TauHighMoon/SumpScrawlADesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterA.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterADeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterB": {
+        "name": "/Lotus/Language/TauHighMoon/SumpScrawlBName",
+        "description": "/Lotus/Language/TauHighMoon/SumpScrawlBDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterB.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterBDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterC": {
+        "name": "/Lotus/Language/TauHighMoon/SumpScrawlCName",
+        "description": "/Lotus/Language/TauHighMoon/SumpScrawlCDesc",
+        "icon": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterC.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "excludeFromCodex": true,
+        "deco": "/Lotus/Interface/FragmentArtwork/SumpScrawlPosterCDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/TNWKahlBobbleHead": {
@@ -28226,6 +30200,20 @@
         "dojoCapacityCost": 5,
         "platinumCost": 15,
         "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TarotCardBrysko": {
+        "name": "/Lotus/Language/Tarot/TarotCardBryskoName",
+        "description": "/Lotus/Language/Tarot/TarotCardBryskoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Tarot/TarotCardBrysko.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Festivities/TarotCards/TarotCardBryskoCardDeco",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 15,
+        "excludeFromMarket": true,
+        "oneTimePurchasable": true
     },
     "/Lotus/Types/Items/ShipDecos/TarotCardCaliban": {
         "name": "/Lotus/Language/Tarot/TarotCardCalibanName",
@@ -28830,6 +30818,19 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Items/ShipDecos/TauAlbrechtBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleheadTauAlbrechtName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleheadTauAlbrechtDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadTauAlbrecht.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadTauAlbrecht",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/TauGrineerLancerBobbleHead": {
@@ -30080,6 +32081,19 @@
         "capacityCost": 5,
         "dojoCapacityCost": 5,
         "platinumCost": 35
+    },
+    "/Lotus/Types/Items/ShipDecos/VorunaPrimeBobbleHead": {
+        "name": "/Lotus/Language/ShipDecorations/BobbleheadVorunaPrimeName",
+        "description": "/Lotus/Language/ShipDecorations/BobbleheadVorunaPrimeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/ShipDecos/Bobbleheads/BobbleheadVorunaPrime.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+        "productCategory": "ShipDecorations",
+        "deco": "/Lotus/Objects/Tenno/Props/Ships/BobbleheadVorunaPrime",
+        "capacityCost": 5,
+        "dojoCapacityCost": 5,
+        "platinumCost": 35,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/Items/ShipDecos/WispPrimeBobbleHead": {
         "name": "/Lotus/Language/ShipDecorations/BobbleHeadWispPrimeName",
@@ -31742,6 +33756,17 @@
         "excludeFromMarket": true,
         "oneTimePurchasable": true
     },
+    "/Lotus/Types/Items/SongItems/NightwaveFablesSongByteSizeItem": {
+        "name": "/Lotus/Language/Fragments/NightwaveFablesSongByteSizeName",
+        "description": "/Lotus/Language/Fragments/NightwaveFablesSongByteSizeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/SongItem/FablesSongItemStoreIcon.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Game/SongItem",
+        "productCategory": "MiscItems",
+        "showInInventory": false,
+        "excludeFromMarket": true,
+        "oneTimePurchasable": true
+    },
     "/Lotus/Types/Items/SongItems/NightwaveFablesSongItem": {
         "name": "/Lotus/Language/Fragments/NightwaveFablesSongName",
         "description": "/Lotus/Language/Fragments/NightwaveFablesSongDesc",
@@ -32902,6 +34927,36 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/ShipComponentItem",
         "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent": {
+        "name": "/Lotus/Language/CraftingComponents/BryskoChassisName",
+        "description": "/Lotus/Language/CraftingComponents/BryskoChassisDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframeChassis.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent": {
+        "name": "/Lotus/Language/CraftingComponents/BryskoHelmetName",
+        "description": "/Lotus/Language/CraftingComponents/BryskoHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframeHelmet.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent": {
+        "name": "/Lotus/Language/CraftingComponents/BryskoSystemsName",
+        "description": "/Lotus/Language/CraftingComponents/BryskoSystemsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframeSystem.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Recipes/WarframeRecipes/AnimaChassisComponent": {
@@ -34360,6 +36415,36 @@
         "codexSecret": false,
         "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
         "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisComponent": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeChassisName",
+        "description": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeChassisDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframePrimeChassis.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 45,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetComponent": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeHelmetName",
+        "description": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframePrimeHelmet.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 100,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsComponent": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeSystemsName",
+        "description": "/Lotus/Language/Primes/CraftingComponent_KullervoPrimeSystemsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWarframePrimeSystem.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 45,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Recipes/WarframeRecipes/LOKIChassisComponent": {
@@ -39832,6 +41917,36 @@
         "primeSellingPrice": 15,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeBarrel": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_RautaPrimeBarrel",
+        "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunPrimeBarrel.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 15,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeReceiver": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_RautaPrimeReceiver",
+        "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunPrimeReceiver.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 100,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeStock": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_RautaPrimeStock",
+        "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunPrimeStock.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 45,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeBlade": {
         "name": "/Lotus/Language/Primes/CraftingComponent_RedeemerPrimeBlade",
         "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
@@ -39977,6 +42092,70 @@
         "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
         "productCategory": "MiscItems",
         "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunBarrel": {
+        "name": "/Lotus/Language/CraftingComponents/SentBryskoShotgunBarrelName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunBarrel.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunReceiver": {
+        "name": "/Lotus/Language/CraftingComponents/SentBryskoShotgunReceiverName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunReceiver.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunStock": {
+        "name": "/Lotus/Language/CraftingComponents/SentBryskoShotgunStockName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericGunStock.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet": {
+        "name": "/Lotus/Language/CraftingComponents/SentEntBryskoFistLeftGauntletName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponBlade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet": {
+        "name": "/Lotus/Language/CraftingComponents/SentEntBryskoFistRightGauntletName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponBlade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaBlade": {
+        "name": "/Lotus/Language/CraftingComponents/SentEntTonfaBladeName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponBlade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaHandle": {
+        "name": "/Lotus/Language/CraftingComponents/SentEntTonfaHandleName",
+        "description": "/Lotus/Language/CraftingComponents/NonPrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponHilt.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
         "excludeFromMarket": true
     },
     "/Lotus/Types/Recipes/Weapons/WeaponParts/ShadePrimeCarapace": {
@@ -40974,6 +43153,26 @@
         "productCategory": "MiscItems",
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_VitricaPrimeBlade",
+        "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponPrimeBlade.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 45,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle": {
+        "name": "/Lotus/Language/Primes/CraftingComponent_VitricaPrimeHandle",
+        "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/CraftingComponents/GenericWeaponPrimeHilt.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "primeSellingPrice": 100,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Weapons/WeaponParts/VolnusPrimeHandle": {
         "name": "/Lotus/Language/Primes/CraftingComponent_VolnusPrimeHandle",
         "description": "/Lotus/Language/CraftingComponents/PrimeWeaponCraftingComponentDesc",
@@ -41183,6 +43382,16 @@
         "productCategory": "MiscItems",
         "excludeFromCodex": true,
         "platinumCost": 1,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/TauFornax/Quest/OneMillionChipsItem": {
+        "name": "/Lotus/Language/TauMafia/OneMillionChipsItem",
+        "description": "",
+        "icon": "/Lotus/Interface/Icons/Store/GenericComponent.png",
+        "codexSecret": false,
+        "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+        "productCategory": "MiscItems",
+        "excludeFromCodex": true,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Focus/AttackLens": {

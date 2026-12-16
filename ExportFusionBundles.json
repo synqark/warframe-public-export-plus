@@ -197,6 +197,12 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/Currency/EndoIconRenderLarge.png",
         "fusionPoints": 50000
     },
+    "/Lotus/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle": {
+        "name": "/Lotus/Language/Items/FusionBundle",
+        "description": "/Lotus/Language/Items/FusionPartDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Currency/EndoIconRenderLarge.png",
+        "fusionPoints": 5000
+    },
     "/Lotus/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle": {
         "name": "/Lotus/Language/Items/FusionBundle",
         "description": "/Lotus/Language/Items/FusionPartDesc",

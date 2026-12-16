@@ -1245,7 +1245,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAO",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeDGold": {
         "category": "S20",
@@ -1255,7 +1256,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAO",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeDPlatinum": {
         "category": "S20",
@@ -1265,7 +1267,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAO",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeDBronze": {
         "category": "S20",
@@ -1275,7 +1278,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAO",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeCSilver": {
         "category": "C11",
@@ -2100,7 +2104,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultBGold": {
         "category": "N14",
@@ -2109,7 +2115,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultBPlatinum": {
         "category": "N14",
@@ -2118,7 +2126,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultBBronze": {
         "category": "N14",
@@ -2127,7 +2137,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultASilver": {
         "category": "B10",
@@ -2136,7 +2148,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultAGold": {
         "category": "B10",
@@ -2145,7 +2159,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultAPlatinum": {
         "category": "B10",
@@ -2154,7 +2170,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultABronze": {
         "category": "B10",
@@ -2163,7 +2181,45 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionScindoPrimeASilver": {
+        "category": "S22",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/ScindoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionScindoPrimeAGold": {
+        "category": "S22",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/ScindoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionScindoPrimeAPlatinum": {
+        "category": "S22",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/ScindoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionScindoPrimeABronze": {
+        "category": "S22",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/ScindoPBA"
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionSarynValkyrVaultBSilver": {
         "category": "S5",
@@ -2744,7 +2800,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionProteaIvaraVaultAGold": {
         "category": "A23",
@@ -2753,7 +2811,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionProteaIvaraVaultAPlatinum": {
         "category": "A23",
@@ -2762,7 +2822,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionProteaIvaraVaultABronze": {
         "category": "A23",
@@ -2771,7 +2833,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultF",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionPSilver": {
         "category": "A2",
@@ -3200,6 +3264,42 @@
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/NyxValkyrRailjackD",
         "introducedAt": 1616167114
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeASilver": {
+        "category": "N26",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NyxPNA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeAGold": {
+        "category": "N26",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NyxPNA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeAPlatinum": {
+        "category": "N26",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NyxPNA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeABronze": {
+        "category": "N26",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NyxPNA"
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionNovaTrinityVaultASilver": {
         "category": "S7",
@@ -4516,6 +4616,186 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/LavosPAM",
         "introducedAt": 1739376172,
         "vaultedAt": 1775660482
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeESilver": {
+        "category": "K14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAQ"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEGold": {
+        "category": "K14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAQ"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEPlatinum": {
+        "category": "K14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAQ"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEBronze": {
+        "category": "K14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAQ"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDSilver": {
+        "category": "A25",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAP"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDGold": {
+        "category": "A25",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAP"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDPlatinum": {
+        "category": "A25",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAP"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDBronze": {
+        "category": "A25",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAP"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCSilver": {
+        "category": "A24",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAO"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCGold": {
+        "category": "A24",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAO"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCPlatinum": {
+        "category": "A24",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAO"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCBronze": {
+        "category": "A24",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAO"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBSilver": {
+        "category": "C14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAN"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBGold": {
+        "category": "C14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAN"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBPlatinum": {
+        "category": "C14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAN"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBBronze": {
+        "category": "C14",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAN"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeASilver": {
+        "category": "K13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAM"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeAGold": {
+        "category": "K13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAM"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeAPlatinum": {
+        "category": "K13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAM"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeABronze": {
+        "category": "K13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAM"
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionKhoraPrimeFSilver": {
         "category": "S12",
@@ -6197,7 +6477,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAQ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionGyrePrimeBGold": {
         "category": "T13",
@@ -6207,7 +6488,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAQ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionGyrePrimeBPlatinum": {
         "category": "T13",
@@ -6217,7 +6499,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAQ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionGyrePrimeBBronze": {
         "category": "T13",
@@ -6227,7 +6510,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAQ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionGyrePrimeASilver": {
         "category": "A20",
@@ -7153,6 +7437,42 @@
         "introducedAt": 1467987168,
         "vaultedAt": 1496167910
     },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionFrostPrimeASilver": {
+        "category": "F6",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/FrostPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionFrostPrimeAGold": {
+        "category": "F6",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/FrostPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionFrostPrimeAPlatinum": {
+        "category": "F6",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/FrostPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionFrostPrimeABronze": {
+        "category": "F6",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/FrostPBA"
+    },
     "/Lotus/Types/Game/Projections/T4VoidProjectionFrostMagVaultASilver": {
         "category": "D4",
         "era": "Axi",
@@ -7556,7 +7876,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP",
+        "introducedAt": 1792695857
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCGold": {
         "category": "C13",
@@ -7565,7 +7886,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP",
+        "introducedAt": 1792695857
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCPlatinum": {
         "category": "C13",
@@ -7574,7 +7896,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP",
+        "introducedAt": 1792695857
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCBronze": {
         "category": "C13",
@@ -7583,7 +7906,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAP",
+        "introducedAt": 1792695857
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeBSilver": {
         "category": "C12",
@@ -7592,7 +7916,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeBGold": {
         "category": "C12",
@@ -7601,7 +7926,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeBPlatinum": {
         "category": "C12",
@@ -7610,7 +7936,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeBBronze": {
         "category": "C12",
@@ -7619,7 +7946,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAO",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeASilver": {
         "category": "S21",
@@ -7628,7 +7956,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeAGold": {
         "category": "S21",
@@ -7637,7 +7966,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeAPlatinum": {
         "category": "S21",
@@ -7646,7 +7976,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeABronze": {
         "category": "S21",
@@ -7655,7 +7986,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAN",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionChromaZephyrVaultASilver": {
         "category": "G5",
@@ -8052,6 +8384,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/OrokinExterminateRewardsD",
         "introducedAt": 1467987168,
         "vaultedAt": 1471974958
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionBoarPrimeASilver": {
+        "category": "B13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoarPSA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionBoarPrimeAGold": {
+        "category": "B13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoarPSA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionBoarPrimeAPlatinum": {
+        "category": "B13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoarPSA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionBoarPrimeABronze": {
+        "category": "B13",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoarPSA"
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionBaruukPrimeDSilver": {
         "category": "N10",
@@ -8752,6 +9120,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/AlertRelicSarynC",
         "introducedAt": 1550244312,
         "vaultedAt": 1550244312
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionAkjagaraPrimeASilver": {
+        "category": "A27",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AkjagaraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionAkjagaraPrimeAGold": {
+        "category": "A27",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AkjagaraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionAkjagaraPrimeAPlatinum": {
+        "category": "A27",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AkjagaraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T4VoidProjectionAkjagaraPrimeABronze": {
+        "category": "A27",
+        "era": "Axi",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicAxiD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AkjagaraPBA"
     },
     "/Lotus/Types/Game/Projections/T4VoidProjectionASilver": {
         "category": "S1",
@@ -10693,7 +11097,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAR",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeFGold": {
         "category": "V12",
@@ -10703,7 +11108,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAR",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeFPlatinum": {
         "category": "V12",
@@ -10713,7 +11119,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAR",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeFBronze": {
         "category": "V12",
@@ -10723,7 +11130,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAR",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeESilver": {
         "category": "C9",
@@ -10733,7 +11141,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAN",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeEGold": {
         "category": "C9",
@@ -10743,7 +11152,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAN",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeEPlatinum": {
         "category": "C9",
@@ -10753,7 +11163,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAN",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeEBronze": {
         "category": "C9",
@@ -10763,7 +11174,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAN",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeDSilver": {
         "category": "Y1",
@@ -10773,7 +11185,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAM",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeDGold": {
         "category": "Y1",
@@ -10783,7 +11196,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAM",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeDPlatinum": {
         "category": "Y1",
@@ -10793,7 +11207,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAM",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeDBronze": {
         "category": "Y1",
@@ -10803,7 +11218,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAM",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeCSilver": {
         "category": "T11",
@@ -10813,7 +11229,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAL",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeCGold": {
         "category": "T11",
@@ -10823,7 +11240,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAL",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeCPlatinum": {
         "category": "T11",
@@ -10833,7 +11251,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAL",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeCBronze": {
         "category": "T11",
@@ -10843,7 +11262,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAL",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeBSilver": {
         "category": "A16",
@@ -10893,7 +11313,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAJ",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeAGold": {
         "category": "C8",
@@ -10903,7 +11324,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAJ",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeAPlatinum": {
         "category": "C8",
@@ -10913,7 +11335,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAJ",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeABronze": {
         "category": "C8",
@@ -10923,7 +11346,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAJ",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothPrimeFSilver": {
         "category": "P7",
@@ -11196,7 +11620,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultBGold": {
         "category": "H5",
@@ -11205,7 +11631,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultBPlatinum": {
         "category": "H5",
@@ -11214,7 +11642,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultBBronze": {
         "category": "H5",
@@ -11223,7 +11653,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultASilver": {
         "category": "N25",
@@ -11232,7 +11664,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultAGold": {
         "category": "N25",
@@ -11241,7 +11675,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultAPlatinum": {
         "category": "N25",
@@ -11250,7 +11686,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultABronze": {
         "category": "N25",
@@ -11259,7 +11697,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionSarynValkyrVaultASilver": {
         "category": "S13",
@@ -11348,6 +11788,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/BansheePAG",
         "introducedAt": 1488321889,
         "vaultedAt": 1496167910
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRhinoPrimeASilver": {
+        "category": "R8",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RhinoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRhinoPrimeAGold": {
+        "category": "R8",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RhinoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRhinoPrimeAPlatinum": {
+        "category": "R8",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RhinoPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRhinoPrimeABronze": {
+        "category": "R8",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RhinoPBA"
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionRhinoNyxVaultASilver": {
         "category": "R1",
@@ -11480,6 +11956,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/RevenantBaruukVaultD",
         "introducedAt": 1748017403,
         "vaultedAt": 1748017403
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRedeemerPrimeASilver": {
+        "category": "R7",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RedeemerPHA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRedeemerPrimeAGold": {
+        "category": "R7",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RedeemerPHA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRedeemerPrimeAPlatinum": {
+        "category": "R7",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RedeemerPHA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionRedeemerPrimeABronze": {
+        "category": "R7",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/RedeemerPHA"
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionRSilver": {
         "category": "T1",
@@ -11752,7 +12264,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultBGold": {
         "category": "O4",
@@ -11761,7 +12275,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultBPlatinum": {
         "category": "O4",
@@ -11770,7 +12286,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultBBronze": {
         "category": "O4",
@@ -11779,7 +12297,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultE",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultASilver": {
         "category": "P11",
@@ -11788,7 +12308,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultAGold": {
         "category": "P11",
@@ -11797,7 +12319,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultAPlatinum": {
         "category": "P11",
@@ -11806,7 +12330,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionProteaIvaraVaultABronze": {
         "category": "P11",
@@ -11815,7 +12341,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultD",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionOctaviaPrimeESilver": {
         "category": "N15",
@@ -13353,6 +13881,42 @@
         "introducedAt": 1556647163,
         "vaultedAt": 1562443899
     },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionLokiPrimeASilver": {
+        "category": "L9",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/LokiPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionLokiPrimeAGold": {
+        "category": "L9",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/LokiPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionLokiPrimeAPlatinum": {
+        "category": "L9",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/LokiPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionLokiPrimeABronze": {
+        "category": "L9",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/LokiPSA"
+    },
     "/Lotus/Types/Game/Projections/T3VoidProjectionLimboTrinityVaultASilver": {
         "category": "D4",
         "era": "Neo",
@@ -13748,6 +14312,114 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/LavosPAI",
         "introducedAt": 1739376172,
         "vaultedAt": 1775660482
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCSilver": {
+        "category": "A17",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAL"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCGold": {
+        "category": "A17",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAL"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCPlatinum": {
+        "category": "A17",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAL"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCBronze": {
+        "category": "A17",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAL"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBSilver": {
+        "category": "R6",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAK"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBGold": {
+        "category": "R6",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAK"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBPlatinum": {
+        "category": "R6",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAK"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBBronze": {
+        "category": "R6",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAK"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeASilver": {
+        "category": "C12",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAJ"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeAGold": {
+        "category": "C12",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAJ"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeAPlatinum": {
+        "category": "C12",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAJ"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeABronze": {
+        "category": "C12",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAJ"
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionKhoraPrimeDSilver": {
         "category": "S15",
@@ -16341,6 +17013,42 @@
         "introducedAt": 1467987168,
         "vaultedAt": 1471974958
     },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionDakraPrimeASilver": {
+        "category": "D11",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/DakraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionDakraPrimeAGold": {
+        "category": "D11",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/DakraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionDakraPrimeAPlatinum": {
+        "category": "D11",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/DakraPBA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionDakraPrimeABronze": {
+        "category": "D11",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/DakraPBA"
+    },
     "/Lotus/Types/Game/Projections/T3VoidProjectionDSilver": {
         "category": "N2",
         "era": "Neo",
@@ -16392,7 +17100,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeEGold": {
         "category": "Y2",
@@ -16401,7 +17110,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeEPlatinum": {
         "category": "Y2",
@@ -16410,7 +17120,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeEBronze": {
         "category": "Y2",
@@ -16419,7 +17130,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAM",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDSilver": {
         "category": "C11",
@@ -16428,7 +17140,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDGold": {
         "category": "C11",
@@ -16437,7 +17150,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDPlatinum": {
         "category": "C11",
@@ -16446,7 +17160,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDBronze": {
         "category": "C11",
@@ -16455,7 +17170,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAL",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCSilver": {
         "category": "V13",
@@ -16464,7 +17180,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCGold": {
         "category": "V13",
@@ -16473,7 +17190,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCPlatinum": {
         "category": "V13",
@@ -16482,7 +17200,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCBronze": {
         "category": "V13",
@@ -16491,7 +17210,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAK",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeBSilver": {
         "category": "K10",
@@ -16500,7 +17220,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeBGold": {
         "category": "K10",
@@ -16509,7 +17230,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeBPlatinum": {
         "category": "K10",
@@ -16518,7 +17240,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeBBronze": {
         "category": "K10",
@@ -16527,7 +17250,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAJ",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeASilver": {
         "category": "C10",
@@ -16536,7 +17260,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeAGold": {
         "category": "C10",
@@ -16545,7 +17270,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeAPlatinum": {
         "category": "C10",
@@ -16554,7 +17280,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeABronze": {
         "category": "C10",
@@ -16563,7 +17290,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAI",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionChromaZephyrVaultBSilver": {
         "category": "Z8",
@@ -17400,6 +18128,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/AshVaubanVaultD",
         "introducedAt": 1574189881,
         "vaultedAt": 1581447528
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionAshPrimeASilver": {
+        "category": "A26",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AshPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionAshPrimeAGold": {
+        "category": "A26",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AshPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionAshPrimeAPlatinum": {
+        "category": "A26",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AshPSA"
+    },
+    "/Lotus/Types/Game/Projections/T3VoidProjectionAshPrimeABronze": {
+        "category": "A26",
+        "era": "Neo",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicNeoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/AshPSA"
     },
     "/Lotus/Types/Game/Projections/T3VoidProjectionAlertSarynPrimeSilver": {
         "category": "S10",
@@ -18553,7 +19317,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAF",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeDGold": {
         "category": "V15",
@@ -18563,7 +19328,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAF",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeDPlatinum": {
         "category": "V15",
@@ -18573,7 +19339,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAF",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeDBronze": {
         "category": "V15",
@@ -18583,7 +19350,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAF",
-        "introducedAt": 1775660482
+        "introducedAt": 1775660482,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeCSilver": {
         "category": "D8",
@@ -18712,6 +19480,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/VorunaPAC",
         "introducedAt": 1775660482,
         "vaultedAt": 1781708746
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionVoltPrimeASilver": {
+        "category": "V19",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VoltPNA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionVoltPrimeAGold": {
+        "category": "V19",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VoltPNA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionVoltPrimeAPlatinum": {
+        "category": "V19",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VoltPNA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionVoltPrimeABronze": {
+        "category": "V19",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VoltPNA"
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionVSilver": {
         "category": "S5",
@@ -19113,7 +19917,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAH",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeCGold": {
         "category": "K8",
@@ -19123,7 +19928,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAH",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeCPlatinum": {
         "category": "K8",
@@ -19133,7 +19939,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAH",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeCBronze": {
         "category": "K8",
@@ -19143,7 +19950,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAH",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeBSilver": {
         "category": "Y2",
@@ -19193,7 +20001,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAF",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeAGold": {
         "category": "L5",
@@ -19203,7 +20012,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAF",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeAPlatinum": {
         "category": "L5",
@@ -19213,7 +20023,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAF",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionStyanaxPrimeABronze": {
         "category": "L5",
@@ -19223,7 +20034,80 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAF",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSomaPrimeASilver": {
+        "category": "S23",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SomaPSA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSomaPrimeAGold": {
+        "category": "S23",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SomaPSA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSomaPrimeAPlatinum": {
+        "category": "S23",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SomaPSA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSomaPrimeABronze": {
+        "category": "S23",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SomaPSA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSicarusPrimeASilver": {
+        "category": "S24",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SicarusPRA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSicarusPrimeAGold": {
+        "category": "S24",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SicarusPRA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSicarusPrimeAPlatinum": {
+        "category": "S24",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SicarusPRA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionSicarusPrimeABronze": {
+        "category": "S24",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/SicarusPRA"
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionSevagothPrimeDSilver": {
         "category": "F5",
@@ -19408,7 +20292,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionSevagothHydroidVaultAGold": {
         "category": "E8",
@@ -19417,7 +20303,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionSevagothHydroidVaultAPlatinum": {
         "category": "E8",
@@ -19426,7 +20314,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionSevagothHydroidVaultABronze": {
         "category": "E8",
@@ -19435,7 +20325,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionSarynValkyrVaultASilver": {
         "category": "N8",
@@ -20060,7 +20952,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultBGold": {
         "category": "V16",
@@ -20069,7 +20963,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultBPlatinum": {
         "category": "V16",
@@ -20078,7 +20974,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultBBronze": {
         "category": "V16",
@@ -20087,7 +20985,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultC",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultASilver": {
         "category": "I3",
@@ -20096,7 +20996,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultAGold": {
         "category": "I3",
@@ -20105,7 +21007,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultAPlatinum": {
         "category": "I3",
@@ -20114,7 +21018,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionProteaIvaraVaultABronze": {
         "category": "I3",
@@ -20123,7 +21029,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultB",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionOctaviaPrimeCSilver": {
         "category": "T4",
@@ -21660,6 +22568,186 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/LavosPAE",
         "introducedAt": 1739376172,
         "vaultedAt": 1765382829
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeESilver": {
+        "category": "V21",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAR"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEGold": {
+        "category": "V21",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAR"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEPlatinum": {
+        "category": "V21",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAR"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEBronze": {
+        "category": "V21",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAR"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDSilver": {
+        "category": "V18",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAI"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDGold": {
+        "category": "V18",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAI"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDPlatinum": {
+        "category": "V18",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAI"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDBronze": {
+        "category": "V18",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAI"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCSilver": {
+        "category": "D10",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAH"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCGold": {
+        "category": "D10",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAH"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCPlatinum": {
+        "category": "D10",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAH"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCBronze": {
+        "category": "D10",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAH"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBSilver": {
+        "category": "S16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAG"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBGold": {
+        "category": "S16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAG"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBPlatinum": {
+        "category": "S16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAG"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBBronze": {
+        "category": "S16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAG"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeASilver": {
+        "category": "V20",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAF"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeAGold": {
+        "category": "V20",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAF"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeAPlatinum": {
+        "category": "V20",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAF"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeABronze": {
+        "category": "V20",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAF"
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionKhoraPrimeESilver": {
         "category": "O5",
@@ -23209,7 +24297,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAJ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionGyrePrimeFGold": {
         "category": "X1",
@@ -23219,7 +24308,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAJ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionGyrePrimeFPlatinum": {
         "category": "X1",
@@ -23229,7 +24319,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAJ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionGyrePrimeFBronze": {
         "category": "X1",
@@ -23239,7 +24330,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/GyrePAJ",
-        "introducedAt": 1765382829
+        "introducedAt": 1765382829,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionGyrePrimeESilver": {
         "category": "A9",
@@ -24645,6 +25737,42 @@
         "introducedAt": 1721484450,
         "vaultedAt": 1721484450
     },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeASilver": {
+        "category": "E9",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/EmberPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeAGold": {
+        "category": "E9",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/EmberPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeAPlatinum": {
+        "category": "E9",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/EmberPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeABronze": {
+        "category": "E9",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/EmberPBA"
+    },
     "/Lotus/Types/Game/Projections/T2VoidProjectionELFVaultBSilver": {
         "category": "F3",
         "era": "Meso",
@@ -24828,7 +25956,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeDGold": {
         "category": "K9",
@@ -24837,7 +25966,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeDPlatinum": {
         "category": "K9",
@@ -24846,7 +25976,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeDBronze": {
         "category": "K9",
@@ -24855,7 +25986,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAH",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCSilver": {
         "category": "D9",
@@ -24864,7 +25996,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCGold": {
         "category": "D9",
@@ -24873,7 +26006,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCPlatinum": {
         "category": "D9",
@@ -24882,7 +26016,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCBronze": {
         "category": "D9",
@@ -24891,7 +26026,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAG",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBSilver": {
         "category": "V17",
@@ -24900,7 +26036,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBGold": {
         "category": "V17",
@@ -24909,7 +26046,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBPlatinum": {
         "category": "V17",
@@ -24918,7 +26056,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBBronze": {
         "category": "V17",
@@ -24927,7 +26066,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAF",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeASilver": {
         "category": "C11",
@@ -24936,7 +26076,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeAGold": {
         "category": "C11",
@@ -24945,7 +26086,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeAPlatinum": {
         "category": "C11",
@@ -24954,7 +26096,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeABronze": {
         "category": "C11",
@@ -24963,7 +26106,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAE",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionChromaZephyrVaultASilver": {
         "category": "R4",
@@ -25185,6 +26329,42 @@
         "introducedAt": 1537898231,
         "vaultedAt": 1554227965
     },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionCarrierPrimeASilver": {
+        "category": "C16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/CarrierPCA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionCarrierPrimeAGold": {
+        "category": "C16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/CarrierPCA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionCarrierPrimeAPlatinum": {
+        "category": "C16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/CarrierPCA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionCarrierPrimeABronze": {
+        "category": "C16",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/CarrierPCA"
+    },
     "/Lotus/Types/Game/Projections/T2VoidProjectionCalibanPrimeDSilver": {
         "category": "G9",
         "era": "Meso",
@@ -25404,6 +26584,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/OrokinExterminateRewardsB",
         "introducedAt": 1467987168,
         "vaultedAt": 1471974958
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionBoltorPrimeASilver": {
+        "category": "B14",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoltorPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionBoltorPrimeAGold": {
+        "category": "B14",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoltorPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionBoltorPrimeAPlatinum": {
+        "category": "B14",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoltorPBA"
+    },
+    "/Lotus/Types/Game/Projections/T2VoidProjectionBoltorPrimeABronze": {
+        "category": "B14",
+        "era": "Meso",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicMesoD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/BoltorPBA"
     },
     "/Lotus/Types/Game/Projections/T2VoidProjectionBaruukPrimeCSilver": {
         "category": "K5",
@@ -27033,6 +28249,42 @@
         "introducedAt": 1775660482,
         "vaultedAt": 1781708746
     },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionVectisPrimeASilver": {
+        "category": "V20",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VectisPRA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionVectisPrimeAGold": {
+        "category": "V20",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VectisPRA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionVectisPrimeAPlatinum": {
+        "category": "V20",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VectisPRA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionVectisPrimeABronze": {
+        "category": "V20",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/VectisPRA"
+    },
     "/Lotus/Types/Game/Projections/T1VoidProjectionVSilver": {
         "category": "S6",
         "era": "Lith",
@@ -27389,7 +28641,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAD",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeDGold": {
         "category": "T14",
@@ -27399,7 +28652,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAD",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeDPlatinum": {
         "category": "T14",
@@ -27409,7 +28663,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAD",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeDBronze": {
         "category": "T14",
@@ -27419,7 +28674,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAD",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeCSilver": {
         "category": "V11",
@@ -27469,7 +28725,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAB",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeBGold": {
         "category": "A12",
@@ -27479,7 +28736,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAB",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeBPlatinum": {
         "category": "A12",
@@ -27489,7 +28747,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAB",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeBBronze": {
         "category": "A12",
@@ -27499,7 +28758,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAB",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeASilver": {
         "category": "Q3",
@@ -27509,7 +28769,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAA",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeAGold": {
         "category": "Q3",
@@ -27519,7 +28780,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAA",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeAPlatinum": {
         "category": "Q3",
@@ -27529,7 +28791,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAA",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeABronze": {
         "category": "Q3",
@@ -27539,7 +28802,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/StyanaxPAA",
-        "introducedAt": 1781708746
+        "introducedAt": 1781708746,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionSevagothPrimeESilver": {
         "category": "G12",
@@ -27768,7 +29032,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionSevagothHydroidVaultAGold": {
         "category": "S20",
@@ -27777,7 +29043,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionSevagothHydroidVaultAPlatinum": {
         "category": "S20",
@@ -27786,7 +29054,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionSevagothHydroidVaultABronze": {
         "category": "S20",
@@ -27795,7 +29065,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/SevagothHydroidVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionSarynValkyrVaultBSilver": {
         "category": "C5",
@@ -28464,7 +29736,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionProteaIvaraVaultAGold": {
         "category": "B12",
@@ -28473,7 +29747,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionProteaIvaraVaultAPlatinum": {
         "category": "B12",
@@ -28482,7 +29758,9 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionProteaIvaraVaultABronze": {
         "category": "B12",
@@ -28491,7 +29769,45 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/ProteaIvaraVaultA",
+        "introducedAt": 1790175780,
+        "vaultedAt": 1790175780
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionOdonataPrimeASilver": {
+        "category": "O8",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/OdonataPWA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionOdonataPrimeAGold": {
+        "category": "O8",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/OdonataPWA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionOdonataPrimeAPlatinum": {
+        "category": "O8",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/OdonataPWA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionOdonataPrimeABronze": {
+        "category": "O8",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/OdonataPWA"
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionOctaviaPrimeESilver": {
         "category": "I1",
@@ -28928,6 +30244,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/NovaTrinityVaultA",
         "introducedAt": 1590516849,
         "vaultedAt": 1601403133
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionNovaPrimeASilver": {
+        "category": "N27",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NovaPCA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionNovaPrimeAGold": {
+        "category": "N27",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NovaPCA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionNovaPrimeAPlatinum": {
+        "category": "N27",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NovaPCA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionNovaPrimeABronze": {
+        "category": "N27",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/NovaPCA"
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionNidusSarynVaultASilver": {
         "category": "S17",
@@ -29677,6 +31029,42 @@
         "introducedAt": 1513105059,
         "vaultedAt": 1537898231
     },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMesaPrimeESilver": {
+        "category": "M12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MesaPNA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMesaPrimeEGold": {
+        "category": "M12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MesaPNA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMesaPrimeEPlatinum": {
+        "category": "M12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MesaPNA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMesaPrimeEBronze": {
+        "category": "M12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MesaPNA"
+    },
     "/Lotus/Types/Game/Projections/T1VoidProjectionMesaPrimeDSilver": {
         "category": "K2",
         "era": "Lith",
@@ -30028,6 +31416,42 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/MesaHydroidVaultA",
         "introducedAt": 1637089126,
         "vaultedAt": 1637089126
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMagPrimeASilver": {
+        "category": "M11",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MagPBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMagPrimeAGold": {
+        "category": "M11",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MagPBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMagPrimeAPlatinum": {
+        "category": "M11",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MagPBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionMagPrimeABronze": {
+        "category": "M11",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/MagPBA"
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionMagNovaVaultASilver": {
         "category": "M2",
@@ -30644,6 +32068,186 @@
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/NekrosPAM",
         "introducedAt": 1471974958,
         "vaultedAt": 1479841015
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeESilver": {
+        "category": "R6",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAE"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEGold": {
+        "category": "R6",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAE"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEPlatinum": {
+        "category": "R6",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAE"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEBronze": {
+        "category": "R6",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAE"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDSilver": {
+        "category": "V12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAD"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDGold": {
+        "category": "V12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAD"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDPlatinum": {
+        "category": "V12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAD"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDBronze": {
+        "category": "V12",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAD"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCSilver": {
+        "category": "G15",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAC"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCGold": {
+        "category": "G15",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAC"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCPlatinum": {
+        "category": "G15",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAC"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCBronze": {
+        "category": "G15",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAC"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBSilver": {
+        "category": "P10",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAB"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBGold": {
+        "category": "P10",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAB"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBPlatinum": {
+        "category": "P10",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAB"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBBronze": {
+        "category": "P10",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAB"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeASilver": {
+        "category": "A14",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeAGold": {
+        "category": "A14",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeAPlatinum": {
+        "category": "A14",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeABronze": {
+        "category": "A14",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/KullervoPAA"
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionKhoraPrimeASilver": {
         "category": "K9",
@@ -32225,6 +33829,42 @@
         "introducedAt": 1697641101,
         "vaultedAt": 1705507212
     },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionGlaivePrimeASilver": {
+        "category": "G16",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithA.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_SILVER",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/GlaivePBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionGlaivePrimeAGold": {
+        "category": "G16",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithB.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_GOLD",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/GlaivePBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionGlaivePrimeAPlatinum": {
+        "category": "G16",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithC.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_PLATINUM",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/GlaivePBA"
+    },
+    "/Lotus/Types/Game/Projections/T1VoidProjectionGlaivePrimeABronze": {
+        "category": "G16",
+        "era": "Lith",
+        "icon": "/Lotus/Interface/Icons/Relics/RelicLithD.png",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/ProjectionDescription",
+        "quality": "VPQ_BRONZE",
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/HMTauRelics/GlaivePBA"
+    },
     "/Lotus/Types/Game/Projections/T1VoidProjectionGaussPrimeFSilver": {
         "category": "G10",
         "era": "Lith",
@@ -33464,7 +35104,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDGold": {
         "category": "C15",
@@ -33473,7 +35114,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDPlatinum": {
         "category": "C15",
@@ -33482,7 +35124,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDBronze": {
         "category": "C15",
@@ -33491,7 +35134,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAD",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeCSilver": {
         "category": "S19",
@@ -33500,7 +35144,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeCGold": {
         "category": "S19",
@@ -33509,7 +35154,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeCPlatinum": {
         "category": "S19",
@@ -33518,7 +35164,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeCBronze": {
         "category": "S19",
@@ -33527,7 +35174,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAC",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBSilver": {
         "category": "L8",
@@ -33536,7 +35184,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBGold": {
         "category": "L8",
@@ -33545,7 +35194,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBPlatinum": {
         "category": "L8",
@@ -33554,7 +35204,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBBronze": {
         "category": "L8",
@@ -33563,7 +35214,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAB",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeASilver": {
         "category": "A13",
@@ -33572,7 +35224,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeAGold": {
         "category": "A13",
@@ -33581,7 +35234,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeAPlatinum": {
         "category": "A13",
@@ -33590,7 +35244,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeABronze": {
         "category": "A13",
@@ -33599,7 +35254,8 @@
         "codexSecret": false,
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
-        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA"
+        "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CitrinePAA",
+        "introducedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionChromaZephyrVaultBSilver": {
         "category": "T6",
@@ -33873,7 +35529,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_SILVER",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CalibanPAF",
-        "introducedAt": 1756220687
+        "introducedAt": 1756220687,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCalibanPrimeFGold": {
         "category": "K12",
@@ -33883,7 +35540,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_GOLD",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CalibanPAF",
-        "introducedAt": 1756220687
+        "introducedAt": 1756220687,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCalibanPrimeFPlatinum": {
         "category": "K12",
@@ -33893,7 +35551,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_PLATINUM",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CalibanPAF",
-        "introducedAt": 1756220687
+        "introducedAt": 1756220687,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCalibanPrimeFBronze": {
         "category": "K12",
@@ -33903,7 +35562,8 @@
         "description": "/Lotus/Language/Items/ProjectionDescription",
         "quality": "VPQ_BRONZE",
         "rewardManifest": "/Lotus/Types/Game/MissionDecks/VoidKeyMissionRewards/CalibanPAF",
-        "introducedAt": 1756220687
+        "introducedAt": 1756220687,
+        "vaultedAt": 1790175780
     },
     "/Lotus/Types/Game/Projections/T1VoidProjectionCalibanPrimeESilver": {
         "category": "A10",

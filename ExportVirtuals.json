@@ -1,4 +1,8 @@
 {
+    "/Lotus/Powersuits/Brysko/BryskoRevolverBase": {
+        "parentName": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "name": "/Lotus/Language/TauMafia/BryskoRevolverAbilityName"
+    },
     "/Lotus/Powersuits/Choir/ChoirEruptWeaponBase": {
         "parentName": "/Lotus/Weapons/Tenno/Pistol/LotusPistol"
     },
@@ -344,6 +348,14 @@
         "parentName": "/Lotus/Weapons/Tenno/LotusBulletWeapon",
         "name": "/Lotus/Language/Items/OperatorVoidBeam"
     },
+    "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgun": {
+        "parentName": "/Lotus/Weapons/Tenno/Shotgun/LotusStandardShotgun",
+        "name": "/Lotus/Language/TauMafia/BryskoShotgunName"
+    },
+    "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeapon": {
+        "parentName": "/Lotus/Weapons/Tenno/Melee/LotusFist",
+        "name": "/Lotus/Language/Weapons/SentEntBryskoFistWeaponName"
+    },
     "/Lotus/Weapons/SolarisUnited/LotusGunBarrel": {
         "parentName": "/Lotus/Types/Weapon/LotusGunBarrel"
     },
@@ -375,7 +387,7 @@
         "name": "/Lotus/Language/Items/ArchwingMelee"
     },
     "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun": {
-        "parentName": "/Lotus/Types/Game/LotusWeapon",
+        "parentName": "/Lotus/Weapons/Tenno/LotusBulletWeapon",
         "name": "/Lotus/Language/Items/ArchwingGun"
     },
     "/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBow": {

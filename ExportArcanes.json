@@ -304,6 +304,76 @@
         "fusionLimit": 5,
         "distillPointValue": 28
     },
+    "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageReductionWhileExalted": {
+        "name": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauL.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "20"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "30"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "40"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "50"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "60"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/DamageReductionWhileExaltedDesc",
+                    "sub": {
+                        "DAMAGE_REDUCTION": "70"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 20
+    },
     "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime": {
         "name": "/Lotus/Language/Upgrades/DamageResistanceStacksOverTime",
         "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneProjectionCE.png",
@@ -1669,6 +1739,100 @@
         ],
         "fusionLimit": 5,
         "distillPointValue": 21
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ShieldBreakWeakpointKills": {
+        "name": "/Lotus/Language/Arcanes/ShieldBreakWeakpointKillsName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauB.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+8"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+16"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+24"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+32"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+40"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                            "sub": {
+                                "val": "+48"
+                            }
+                        }
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 20
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ShieldMaxForAbilityStrength": {
         "name": "/Lotus/Language/Arcanes/ShieldMaxForAbilityStrengthName",
@@ -3113,6 +3277,88 @@
         "fusionLimit": 3,
         "distillPointValue": 24
     },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnAbilityBlast": {
+        "name": "/Lotus/Language/Arcanes/CompanionDamageOnAbilityBlastName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauK.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "50",
+                        "DURATION": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "100",
+                        "DURATION": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "150",
+                        "DURATION": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "200",
+                        "DURATION": "5"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "250",
+                        "DURATION": "5"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CompanionDamageOnAbilityBlastDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityBlastConditionDesc",
+                        "VAL": "300",
+                        "DURATION": "5"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 18
+    },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact": {
         "name": "/Lotus/Language/Arcanes/CompanionDamageOnResidualContact",
         "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/TheoremInfection.png",
@@ -3200,6 +3446,70 @@
         ],
         "fusionLimit": 5,
         "distillPointValue": 24
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ConsumeOGtoIncreaseDamage": {
+        "name": "/Lotus/Language/Arcanes/ConsumeOGtoIncreaseDamageName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauD.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "3",
+                        "CONV": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "6",
+                        "CONV": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "9",
+                        "CONV": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "12",
+                        "CONV": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "15",
+                        "CONV": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+                    "sub": {
+                        "VAL": "18",
+                        "CONV": "200"
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 12
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast": {
         "name": "/Lotus/Language/Arcanes/CorrosiveMeleePerAbilityCastName",
@@ -3452,6 +3762,106 @@
         ],
         "fusionLimit": 5,
         "distillPointValue": 24
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DamageOGWhileInvisIncreaseCrit": {
+        "name": "/Lotus/Language/Arcanes/IncreaseCritChanceOnDamagingOGWhileInvisName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauH.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+50"
+                            }
+                        },
+                        "DURATION": "4"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+100"
+                            }
+                        },
+                        "DURATION": "8"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+150"
+                            }
+                        },
+                        "DURATION": "12"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+200"
+                            }
+                        },
+                        "DURATION": "16"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+250"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/IncreaseCritChanceOnDamagingOGWhileInvisDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnPlayerInvisibleConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/CriticalChance",
+                            "sub": {
+                                "val": "+300"
+                            }
+                        },
+                        "DURATION": "24"
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 18
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock": {
         "name": "/Lotus/Language/Arcanes/DuplicateStatusName",
@@ -4546,6 +4956,112 @@
         ],
         "fusionLimit": 5,
         "distillPointValue": 20
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnAbilitySlash": {
+        "name": "/Lotus/Language/Arcanes/HealthRegenOnAbilitySlashName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauE.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+2"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+4"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+6"
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+8"
+                            }
+                        }
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+10"
+                            }
+                        }
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                            "sub": {
+                                "val": "+12"
+                            }
+                        }
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 18
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot": {
         "name": "/Lotus/Language/Items/HealthRegenOnHeadshotName",
@@ -5939,6 +6455,118 @@
         "fusionLimit": 5,
         "distillPointValue": 24
     },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnColdVulnerabilityAndDamage": {
+        "name": "/Lotus/Language/Arcanes/OnColdVulnerabilityAndDamageName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauC.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+10"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+20"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+30"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+40"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+50"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnAbilityColdConditionDesc",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Upgrades/OnColdVulnerabilityAndDamageDesc",
+                            "sub": {
+                                "val": "+60"
+                            }
+                        },
+                        "DURATION": "7"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 18
+    },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OperatorHeavyMeleeDamageOnTransference": {
         "name": "/Lotus/Language/Arcanes/OperatorHeavyMeleeDamageOnTransference",
         "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneProjectionCQ.png",
@@ -6253,6 +6881,196 @@
         ],
         "fusionLimit": 5,
         "distillPointValue": 84
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PickupOrbDmgBuff": {
+        "name": "/Lotus/Language/Arcanes/PickupOrbDmgBuffName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauI.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+4"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+4"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+8"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+8"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+12"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+12"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+16"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+16"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+20"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+20"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+24"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+                        "BONUS": {
+                            "tag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                            "sub": {
+                                "val": "+24"
+                            }
+                        },
+                        "DURATION": "20"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 20
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PowerStrengthOnKill": {
         "name": "/Lotus/Language/Arcanes/PowerStrengthOnKill",
@@ -7472,6 +8290,76 @@
         "fusionLimit": 5,
         "distillPointValue": 24
     },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RandomProcsOnCombo": {
+        "name": "/Lotus/Language/Arcanes/RandomProcsOnComboName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauF.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "2",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "3",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "4",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "5",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "6",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+                    "sub": {
+                        "CHANCE": "15",
+                        "PROCS": "7",
+                        "MAXCOMBOMULT": "5"
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 12
+    },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits": {
         "name": "/Lotus/Language/Arcanes/ReplayLightCritHitsName",
         "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneProjectionCW.png",
@@ -8429,6 +9317,112 @@
         ],
         "fusionLimit": 3,
         "distillPointValue": 36
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunCrossBuff": {
+        "name": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyOrWeakpoint",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauJ.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "8",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "8",
+                        "VALUE": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "7",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "7",
+                        "VALUE": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "6",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "6",
+                        "VALUE": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "5",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "5",
+                        "VALUE": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "4",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "4",
+                        "VALUE": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffBodyDesc",
+                    "sub": {
+                        "THRESHOLD": "3",
+                        "VALUE": "200"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+                    "sub": {
+                        "THRESHOLD": "3",
+                        "VALUE": "200"
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 12
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill": {
         "name": "/Lotus/Language/Arcanes/ShotgunMultishotAndReloadSpeedOnCloseKill",
@@ -9699,8 +10693,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/DamageReductionOnVoidMode": {
         "name": "/Lotus/Language/Arcanes/DamageReductionOnVoidMode",
@@ -9811,8 +10804,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn": {
         "name": "/Lotus/Language/Arcanes/HealOnTransferenceIn",
@@ -9911,8 +10903,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceOut": {
         "name": "/Lotus/Language/Arcanes/HealOnTransferenceOut",
@@ -10005,8 +10996,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash": {
         "name": "/Lotus/Language/Arcanes/HealOnVoidDash",
@@ -10099,8 +11089,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 18
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidMode": {
         "name": "/Lotus/Language/Arcanes/HealOnVoidMode",
@@ -10199,8 +11188,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 18
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthOnOperatorMode": {
         "name": "/Lotus/Language/Arcanes/HealthOnOperatorMode",
@@ -10293,8 +11281,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill": {
         "name": "/Lotus/Language/Arcanes/HealthRegenAndArmorOnMeleeKill",
@@ -10547,8 +11534,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast": {
         "name": "/Lotus/Language/Arcanes/HeatResistOnBlast",
@@ -10641,8 +11627,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HoverboardSpeedOnTransferenceIn": {
         "name": "/Lotus/Language/Arcanes/HoverboardSpeedOnTransferenceIn",
@@ -10741,8 +11726,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ImmunityFallDamageOnVoidDash": {
         "name": "/Lotus/Language/Arcanes/ImmunityFallDamageOnVoidDash",
@@ -10841,8 +11825,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 18
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath": {
         "name": "/Lotus/Language/Arcanes/NoPenaltyOnDeath",
@@ -10935,8 +11918,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 18
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ProcResistOnBlast": {
         "name": "/Lotus/Language/Arcanes/ProcResistOnBlast",
@@ -11029,8 +12011,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn": {
         "name": "/Lotus/Language/Arcanes/PullOnTransferenceIn",
@@ -11123,8 +12104,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ReverseOnDash": {
         "name": "/Lotus/Language/Arcanes/ReverseOnDash",
@@ -11229,8 +12209,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast": {
         "name": "/Lotus/Language/Arcanes/RobotStunOnBlast",
@@ -11335,8 +12314,7 @@
             ]
         ],
         "rarity": "COMMON",
-        "fusionLimit": 5,
-        "distillPointValue": 12
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash": {
         "name": "/Lotus/Language/Arcanes/SpeedOnVoidDash",
@@ -11435,8 +12413,7 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 18
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/TetherMineOnDash": {
         "name": "/Lotus/Language/Arcanes/TetherMineOnDash",
@@ -11541,8 +12518,76 @@
                 }
             ]
         ],
-        "fusionLimit": 5,
-        "distillPointValue": 24
+        "fusionLimit": 5
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/VoidSlingDamageImpact": {
+        "name": "/Lotus/Language/Arcanes/VoidSlingDamageImpactName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauM.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "1",
+                        "RANGE": "15"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "2",
+                        "RANGE": "15"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "3",
+                        "RANGE": "15"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "4",
+                        "RANGE": "15"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "5",
+                        "RANGE": "15"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/VoidSlingDamageImpactDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnVoidDashCondition_Description",
+                        "DAMAGE": "6",
+                        "RANGE": "15"
+                    }
+                }
+            ]
+        ],
+        "fusionLimit": 5
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityDurationOnCast": {
         "name": "/Lotus/Language/Arcanes/AbilityDurationOnCastName",
@@ -12150,6 +13195,76 @@
         "fusionLimit": 5,
         "distillPointValue": 24
     },
+    "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvertHealthIntoEnergy": {
+        "name": "/Lotus/Language/Arcanes/ConvertHealthIntoEnergyName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauG.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "1"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "2"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "3"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "4"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "5"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+                    "sub": {
+                        "VAL": "6"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 12
+    },
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/DamageReductionDuringRevive": {
         "name": "/Lotus/Language/Items/DamageReductionDuringReviveName",
         "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneProjectionAR.png",
@@ -12342,6 +13457,88 @@
         ],
         "fusionLimit": 3,
         "distillPointValue": 36
+    },
+    "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyPickupIncreaseMaxEnergy": {
+        "name": "/Lotus/Language/Arcanes/EnergyPickupIncreaseMaxEnergyName",
+        "icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauA.png",
+        "codexSecret": true,
+        "rarity": "RARE",
+        "levelStats": [
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "2",
+                        "CAPACITY": "100"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "4",
+                        "CAPACITY": "200"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "6",
+                        "CAPACITY": "300"
+                    }
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "8",
+                        "CAPACITY": "400"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "10",
+                        "CAPACITY": "500"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ],
+            [
+                {
+                    "tag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+                    "sub": {
+                        "CONDITION": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+                        "VAL": "12",
+                        "CAPACITY": "600"
+                    }
+                },
+                {
+                    "tag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                    "sub": {}
+                }
+            ]
+        ],
+        "fusionLimit": 5,
+        "distillPointValue": 20
     },
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc": {
         "name": "/Lotus/Language/Upgrades/ExtraProcOnProc",

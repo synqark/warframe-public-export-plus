@@ -36544,6 +36544,1378 @@
             ],
             "capacityCost": 1
         },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnCannonTrackEndCapA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnCannonTrackEndCapA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackEndCapAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackEndCapADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnCannonTrackEndCapA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnCannonTrackStr16mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnCannonTrackStr16mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackStr16mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackStr16mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnCannonTrackStr16mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnCannonTrackTrussA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnCannonTrackTrussA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackTrussAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnCannonTrackTrussADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnCannonTrackTrussA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnLandingPadA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnLandingPadA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnLandingPadA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnLandingPadALegsA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnLandingPadALegsA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadALegsAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadALegsADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnLandingPadALegsA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Morphic",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnLandingPadARampA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnLandingPadARampA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadARampAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnLandingPadARampADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnLandingPadARampA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnMakvossCannonBarrelB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnMakvossCannonBarrelB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnMakvossCannonBarrelBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnMakvossCannonBarrelBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnMakvossCannonBarrelB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnMakvossCannonBaseB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnMakvossCannonBaseB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnMakvossCannonBaseBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnMakvossCannonBaseBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnMakvossCannonBaseB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchPanel8mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchPanel8mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchPanel8mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchPanel8mB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchPanel8mB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchPanel8mB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchPanel8mC": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchPanel8mC",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mCName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanel8mCDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchPanel8mC.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchPanelNettingB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchPanelNettingB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanelNettingBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchPanelNettingBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchPanelNettingB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchSupportA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchSupportA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchSupportAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchSupportADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchSupportA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchArchSupportB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchArchSupportB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchSupportBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchArchSupportBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchArchSupportB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchFrameTriangleA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchFrameTriangleA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchFrameTriangleA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchFrameTriangleB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchFrameTriangleB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchFrameTriangleB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchFrameTriangleBNetting": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchFrameTriangleBNetting",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleBNettingName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchFrameTriangleBNettingDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchFrameTriangleBNetting.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchPillBoxA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchPillBoxA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchPillBoxA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchPillBoxADoorASolid": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchPillBoxADoorASolid",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchPillBoxADoorASolid.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchPillBoxADoorASolidLeft": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchPillBoxADoorASolidLeft",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidLeftName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidLeftDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchPillBoxADoorASolidLeft.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchPillBoxADoorASolidRight": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchPillBoxADoorASolidRight",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidRightName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillBoxADoorASolidRightDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchPillBoxADoorASolidRight.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchPillarA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchPillarA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillarAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchPillarADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchPillarA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchRoof2mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchRoof2mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof2mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof2mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchRoof2mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchRoof4mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchRoof4mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof4mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof4mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchRoof4mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchRoof8mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchRoof8mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof8mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof8mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchRoof8mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchRoof8mB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchRoof8mB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof8mBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchRoof8mBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchRoof8mB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkway8x16mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkway8x16mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x16mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x16mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkway8x16mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkway8x2mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkway8x2mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x2mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x2mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkway8x2mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkway8x4mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkway8x4mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x4mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x4mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkway8x4mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Morphic",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkway8x6mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkway8x6mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x6mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x6mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkway8x6mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkway8x8mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkway8x8mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x8mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkway8x8mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkway8x8mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayRotatorA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayRotatorA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayRotatorAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayRotatorADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayRotatorA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Morphic",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayStepA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayStepA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayStepAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayStepADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayStepA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayStepsA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayStepsA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayStepsAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayStepsADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayStepsA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/ControlModule",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwaySupportPieceA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwaySupportPieceA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwaySupportPieceAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwaySupportPieceADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwaySupportPieceA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayWall2x16mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayWall2x16mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWall2x16mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWall2x16mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayWall2x16mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayWall2x8mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayWall2x8mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWall2x8mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWall2x8mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayWall2x8mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWalkwayWallPostA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWalkwayWallPostA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWallPostAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWalkwayWallPostADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWalkwayWallPostA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWall8x16mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWall8x16mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x16mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x16mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWall8x16mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWall8x2mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWall8x2mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x2mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x2mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWall8x2mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWall8x4mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWall8x4mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x4mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x4mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWall8x4mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWall8x8mA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWall8x8mA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x8mAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x8mADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWall8x8mA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWall8x8mAEntrance": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWall8x8mAEntrance",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x8mAEntranceName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWall8x8mAEntranceDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWall8x8mAEntrance.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWallDividerA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWallDividerA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallDividerAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallDividerADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWallDividerA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Morphic",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWallEntranceDoorSolidLeft": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWallEntranceDoorSolidLeft",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallEntranceDoorSolidLeftName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallEntranceDoorSolidLeftDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWallEntranceDoorSolidLeft.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceRareItem",
+                    "ItemCount": 2000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWallEntranceDoorSolidRight": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWallEntranceDoorSolidRight",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallEntranceDoorSolidRightName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallEntranceDoorSolidRightDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWallEntranceDoorSolidRight.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Gallium",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWallPostA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWallPostA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallPostAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallPostADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWallPostA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Morphic",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWallPostB": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWallPostB",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallPostBName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWallPostBDesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWallPostB.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                    "ItemCount": 30000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                }
+            ],
+            "capacityCost": 1
+        },
+        "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/GrineerTauPlaceables/GrineerTau2ndRelease/STMxGrnTrenchWindowFrameTriangleHalfA": {
+            "resultType": "/Lotus/Objects/Tenno/Props/TauGrineerPlaceables/STMxGrnTrenchWindowFrameTriangleHalfA",
+            "name": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWindowFrameTriangleHalfAName",
+            "description": "/Lotus/Language/DojoDecosGrineer/STMxGrnTrenchWindowFrameTriangleHalfADesc",
+            "icon": "/Lotus/Interface/Graphics/Dojo/DojoDecorations/GrineerPlaceables/GrineerTauPlaceables/STMxGrnTrenchWindowFrameTriangleHalfA.png",
+            "price": 50000,
+            "time": 86400,
+            "skipTimePrice": 750,
+            "ingredients": [
+                {
+                    "ItemType": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
+                    "ItemCount": 6000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/Ferrite",
+                    "ItemCount": 20000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                    "ItemCount": 10000
+                },
+                {
+                    "ItemType": "/Lotus/Types/Items/MiscItems/NeuralSensor",
+                    "ItemCount": 7
+                }
+            ],
+            "capacityCost": 1
+        },
         "/Lotus/Levels/ClanDojo/ComponentPropRecipes/GrineerPlaceables/CmpMachineDReducedRecipe": {
             "resultType": "/Lotus/Objects/Tenno/Props/GrineerPlaceables/CmpMachineDReduced",
             "name": "/Lotus/Language/DojoDecosGrineer/CmpMachineDReducedName",

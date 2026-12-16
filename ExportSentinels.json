@@ -33,6 +33,24 @@
         ],
         "excludeFromMarket": true
     },
+    "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit": {
+        "name": "/Lotus/Language/TauMafia/BryskoHoundName",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Companions/Zanukas/BryskoHoundSkin.png",
+        "health": 750,
+        "shield": 275,
+        "armor": 500,
+        "stamina": 8,
+        "power": 100,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/TauMafia/BryskoHoundDesc",
+        "productCategory": "SpecialItems",
+        "defaultWeapon": "",
+        "exalted": [
+            "BryskoHoundWeapon"
+        ],
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Sentinels/SentinelPowersuits/WyrmPowerSuit": {
         "name": "/Lotus/Language/Items/WyrmPowerSuitStoreItemName",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Companions/Sentinels/Types/Wyrm.png",
