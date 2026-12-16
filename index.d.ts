@@ -432,6 +432,8 @@ export type TFaction =
     | "FC_MITW"
     | "FC_SCALDRA"
     | "FC_TECHROT"
+    | "FC_DAZANNAH"
+    | "FC_TAU_SENTIENT"
     | "FC_DUVIRI"
     | "FC_TENNO"
     ;
@@ -620,6 +622,12 @@ export type TMissionType =
     | "MT_DESCENT"
     | "MT_TAU_WAR"
     | "MT_PAINT_FLOOD"
+    | "MT_PROTECTION"
+    | "MT_RACKET"
+    | "MT_CONVOY_DEFENSE"
+    | "MT_MAYHEM"
+    | "MT_HIGHWAY"
+    | "MT_NIGHT_WALK"
     ;
 
 export interface IMissionType {
@@ -843,6 +851,8 @@ export type TStandingLimitBin =
     | "STANDING_LIMIT_BIN_KAHL"
     | "STANDING_LIMIT_BIN_CAVIA"
     | "STANDING_LIMIT_BIN_HEX"
+    | "STANDING_LIMIT_BIN_GLAIVE"
+    | "STANDING_LIMIT_BIN_TAUFORNAX"
     ;
 
 export interface ISyndicate {
