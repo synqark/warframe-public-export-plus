@@ -2089,31 +2089,6 @@
                 "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill",
                 "Amount": 1,
                 "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock",
-                "Amount": 1,
-                "Rarity": "RARE"
             }
         ],
         "rarityWeightsPerRoll": [
@@ -2555,6 +2530,80 @@
                 "UNCOMMON": 0,
                 "RARE": 0.95,
                 "LEGENDARY": 0.05
+            }
+        ],
+        "canGiveDuplicates": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/BoosterPacks/EntratiLabsArcanePackJadeShadows": {
+        "name": "/Lotus/Language/Entrati/EntratiLabsArcanePackJadeShadows",
+        "description": "/Lotus/Language/Entrati/EntratiLabsArcanePackContentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Arcanes/ArcaneDistillationPacks/JadeShadowsPackIcon.png",
+        "components": [
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvergeRadialAttackOnAim",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityEfficiencyOnAbilityObjectCreation",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryColdOnPuncture",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
+                "Item": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyAttackDamageAndShieldOnShieldBreak",
+                "Amount": 1,
+                "Rarity": "RARE"
+            }
+        ],
+        "rarityWeightsPerRoll": [
+            {
+                "COMMON": 0,
+                "UNCOMMON": 0,
+                "RARE": 1,
+                "LEGENDARY": 0
+            },
+            {
+                "COMMON": 0,
+                "UNCOMMON": 0,
+                "RARE": 1,
+                "LEGENDARY": 0
+            },
+            {
+                "COMMON": 0,
+                "UNCOMMON": 0,
+                "RARE": 1,
+                "LEGENDARY": 0
             }
         ],
         "canGiveDuplicates": true,
@@ -3042,22 +3091,22 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/Pickups/VoidProjectionRandom.png",
         "components": [
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionGyrePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -3072,7 +3121,7 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -3082,12 +3131,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -3112,12 +3161,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -3127,12 +3176,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -3142,7 +3191,7 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -3162,12 +3211,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -3182,22 +3231,22 @@
                 "Rarity": "RARE"
             },
             {
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCBronze",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
                 "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeCBronze",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -4682,11 +4731,6 @@
                 "Item": "/Lotus/Upgrades/Mods/DataSpike/Cipher/DamageReductionOnHackMod",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
-            },
-            {
-                "Item": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponToxinDamageModExpert",
-                "Amount": 1,
-                "Rarity": "LEGENDARY"
             }
         ],
         "rarityWeightsPerRoll": [
@@ -7552,22 +7596,22 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/Pickups/VoidProjectionRandom.png",
         "components": [
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionGyrePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7582,7 +7626,7 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7592,12 +7636,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7622,12 +7666,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7637,12 +7681,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -7652,7 +7696,7 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -7672,12 +7716,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -7692,22 +7736,22 @@
                 "Rarity": "RARE"
             },
             {
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCBronze",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
                 "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeCBronze",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -7758,22 +7802,22 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/Pickups/VoidProjectionRandom.png",
         "components": [
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionGyrePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionStyanaxPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7788,7 +7832,7 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T1VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7798,12 +7842,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionVorunaPrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7828,12 +7872,12 @@
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "COMMON"
             },
@@ -7843,12 +7887,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeDBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeCBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -7858,7 +7902,7 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionCitrinePrimeCBronze",
+                "Item": "/Lotus/Types/Game/Projections/T3VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
             },
@@ -7878,12 +7922,12 @@
                 "Rarity": "UNCOMMON"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeDBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionVorunaPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeABronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -7898,22 +7942,22 @@
                 "Rarity": "RARE"
             },
             {
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeCBronze",
+                "Amount": 1,
+                "Rarity": "RARE"
+            },
+            {
                 "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionCitrinePrimeCBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeABronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeEBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
             {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeCBronze",
-                "Amount": 1,
-                "Rarity": "RARE"
-            },
-            {
-                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionStyanaxPrimeBBronze",
+                "Item": "/Lotus/Types/Game/Projections/T4VoidProjectionKullervoPrimeBBronze",
                 "Amount": 1,
                 "Rarity": "RARE"
             },
@@ -10809,11 +10853,6 @@
                 "Item": "/Lotus/Upgrades/Mods/DataSpike/Cipher/DamageReductionOnHackMod",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
-            },
-            {
-                "Item": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponToxinDamageModExpert",
-                "Amount": 1,
-                "Rarity": "LEGENDARY"
             }
         ],
         "rarityWeightsPerRoll": [
@@ -12290,11 +12329,6 @@
                 "Item": "/Lotus/Upgrades/Mods/DataSpike/Cipher/DamageReductionOnHackMod",
                 "Amount": 1,
                 "Rarity": "UNCOMMON"
-            },
-            {
-                "Item": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponToxinDamageModExpert",
-                "Amount": 1,
-                "Rarity": "LEGENDARY"
             }
         ],
         "rarityWeightsPerRoll": [

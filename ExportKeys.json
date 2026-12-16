@@ -2324,7 +2324,9 @@
                         "/Lotus/Upgrades/Skins/Scarves/SiriusOrionRightSyandana",
                         "/Lotus/Types/Items/ShipDecos/JadeShadows2FightPoster",
                         "/Lotus/Types/Items/ShipDecos/JadeShadows2SiriusPoster",
-                        "/Lotus/Types/Items/ShipDecos/JadeShadows2OrionPoster"
+                        "/Lotus/Types/Items/ShipDecos/JadeShadows2OrionPoster",
+                        "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModA",
+                        "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB"
                     ],
                     "countedAttachments": [],
                     "icon": "/Lotus/Interface/Icons/Npcs/Sentients/Hunhow.png",
@@ -4736,6 +4738,264 @@
             "maxEnemyLevel": 18
         }
     },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain": {
+        "name": "/Lotus/Language/TauMafia/QuestName",
+        "description": "/Lotus/Language/TauMafia/QuestDescription",
+        "icon": "/Lotus/Interface/Quests/TauQuestKeyChain.png",
+        "parentName": "/Lotus/Types/Game/KeyChainItem",
+        "codexSecret": false,
+        "chainStages": [
+            {
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage2Brysko",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage3Highway",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage4Casino",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage5Ordis",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage6Doctor",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage7Haulers",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage8DeadMan",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage9Drowners",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage10Albrecht",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage11PeritaPartA",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage12PeritaPartB",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage13CursedGift",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage14OldScores",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage15Raspos",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage16TheNest",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "key": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage17Aftermath",
+                "itemsToGiveWhenTriggered": []
+            },
+            {
+                "itemsToGiveWhenTriggered": [],
+                "messageToSendWhenTriggered": {
+                    "sender": "/Lotus/Language/Bosses/AlbrechtEntrati",
+                    "title": "/Lotus/Language/TauMafia/AlbrechtInboxSubject",
+                    "body": "/Lotus/Language/TauMafia/AlbrechtInboxBody",
+                    "attachments": [
+                        "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoBlueprint",
+                        "/Lotus/Types/Items/ShipDecos/BryskoBobbleHead",
+                        "/Lotus/Types/Items/ShipDecos/LaikaStatue",
+                        "/Lotus/Types/Items/ShipDecos/TauAlbrechtBobbleHead",
+                        "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileQuestAlbrechtsHideaway",
+                        "/Lotus/Upgrades/Skins/Clan/TauEmblemItem"
+                    ],
+                    "countedAttachments": [],
+                    "icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/TauAlbrecht.png",
+                    "highPriority": true
+                }
+            }
+        ]
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage2Brysko": {
+        "name": "/Lotus/Language/TauMafia/Stage2Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage3Highway": {
+        "name": "/Lotus/Language/TauMafia/Stage3Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage4Casino": {
+        "name": "/Lotus/Language/TauMafia/Stage4Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage5Ordis": {
+        "name": "/Lotus/Language/TauMafia/Stage5Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage6Doctor": {
+        "name": "/Lotus/Language/TauMafia/Stage6Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage7Haulers": {
+        "name": "/Lotus/Language/TauMafia/Stage7Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 5,
+            "maxEnemyLevel": 5
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage8DeadMan": {
+        "name": "/Lotus/Language/TauMafia/Stage8Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage9Drowners": {
+        "name": "/Lotus/Language/TauMafia/Stage9Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage10Albrecht": {
+        "name": "/Lotus/Language/TauMafia/QuestAlbrechtsHideawayNode",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage11PeritaPartA": {
+        "name": "/Lotus/Language/TauMafia/Stage11Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage12PeritaPartB": {
+        "name": "/Lotus/Language/TauMafia/Stage12Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage13CursedGift": {
+        "name": "/Lotus/Language/TauMafia/Stage13Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage14OldScores": {
+        "name": "/Lotus/Language/TauMafia/Stage14Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage15Raspos": {
+        "name": "/Lotus/Language/TauMafia/Stage15Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage16TheNest": {
+        "name": "/Lotus/Language/TauMafia/Stage16Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage17Aftermath": {
+        "name": "/Lotus/Language/TauMafia/Stage17Name",
+        "parentName": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
+        }
+    },
     "/Lotus/Types/Keys/TauPrequel/TauPrequelQuestKeyChain": {
         "name": "/Lotus/Language/TauPrequel/TauPrequelFinal/TauPrequelQuestName",
         "description": "/Lotus/Language/TauPrequel/TauPrequelFinal/TauPrequelQuestDesc",
@@ -5084,7 +5344,9 @@
                     "sender": "/Lotus/Language/Menu/Mailbox_WarframeSender_PostWar",
                     "title": "/Lotus/Language/TauPrologue/InboxMessageSubject",
                     "body": "/Lotus/Language/TauPrologue/InboxMessageBody",
-                    "attachments": [],
+                    "attachments": [
+                        "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain"
+                    ],
                     "countedAttachments": [],
                     "icon": "/Lotus/Interface/Icons/Npcs/Lotus_d.png",
                     "transmission": "/Lotus/Sounds/Dialog/RoadToTau/DPrologueTauInbox0800Lotus",
@@ -5369,21 +5631,14 @@
             },
             {
                 "key": "/Lotus/Types/Keys/WarWithinQuest/WarWithinQuestKeyMountainPassB",
-                "itemsToGiveWhenTriggered": [],
-                "messageToSendWhenTriggered": {
-                    "sender": "/Lotus/Language/Bosses/Ordis",
-                    "title": "/Lotus/Language/PersonalQuarters/BlueprintMailTitle",
-                    "body": "/Lotus/Language/PersonalQuarters/BlueprintMailBody",
-                    "attachments": [
-                        "/Lotus/Types/Items/ShipFeatureItems/PersonalQuartersFeatureBlueprint"
-                    ],
-                    "countedAttachments": [],
-                    "icon": "/Lotus/Interface/Icons/Npcs/Ordis.png",
-                    "transmission": "/Lotus/Sounds/Dialog/PersonalQuarters/DPQuarterAnnounce0010Ordis"
-                }
+                "itemsToGiveWhenTriggered": [
+                    "/Lotus/StoreItems/Types/Items/EmailItems/WarWithinPersonalQuartersEmailItem"
+                ]
             },
             {
-                "itemsToGiveWhenTriggered": [],
+                "itemsToGiveWhenTriggered": [
+                    "/Lotus/StoreItems/Types/Items/EmailItems/WarWithinPersonalQuartersEmailItem"
+                ],
                 "messageToSendWhenTriggered": {
                     "sender": "/Lotus/Language/Bosses/Teshin",
                     "title": "/Lotus/Language/G1Quests/WarWithinFinalInboxSubject",
@@ -8923,6 +9178,16 @@
         "mission": {
             "minEnemyLevel": 10,
             "maxEnemyLevel": 15
+        }
+    },
+    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyBase": {
+        "name": "[HC] TauQuestKeyBase",
+        "parentName": "/Lotus/Types/Game/KeyItem",
+        "codexSecret": true,
+        "rewards": [],
+        "mission": {
+            "minEnemyLevel": 40,
+            "maxEnemyLevel": 45
         }
     },
     "/Lotus/Types/Keys/TauPrequel/OldPeaceTauronAcademyDeployKey": {

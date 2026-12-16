@@ -571,6 +571,15 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Game/MoaPets/BryskoHoundSkin": {
+        "name": "/Lotus/Language/Skins/BryskoHoundSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Skins/BryskoHoundSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Companions/Zanukas/BryskoHoundSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 95
+    },
     "/Lotus/Types/Game/LotusArchwingCustomization": {
         "name": "LotusArchwingCustomization",
         "codexSecret": false,
@@ -3270,6 +3279,63 @@
         "platinumCost": 35,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourAName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourA.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50
+    },
+    "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourCName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourC.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 45
+    },
+    "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourLName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeArmourLDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KoumeiDeluxeArmourL.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 35
+    },
+    "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourA": {
+        "name": "/Lotus/Language/Armour/GrnDesertTiregArmourAName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Armour/GrnDesertTiregArmourDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourA.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourC": {
+        "name": "/Lotus/Language/Armour/GrnDesertTiregArmourCName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Armour/GrnDesertTiregArmourDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourC.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 45,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourL": {
+        "name": "/Lotus/Language/Armour/GrnDesertTiregArmourLName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Armour/GrnDesertTiregArmourDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourL.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/KuvaLichArmourAChest": {
         "name": "/Lotus/Language/Cosmetics/KuvaLichArmourAChestName",
         "codexSecret": false,
@@ -3974,6 +4040,39 @@
         "platinumCost": 35,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA": {
+        "name": "/Lotus/Language/Primes/PrimeKullervoArmorAName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Primes/PrimeKullervoArmorADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourA.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor"
+        ],
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC": {
+        "name": "/Lotus/Language/Primes/PrimeKullervoArmorCName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Primes/PrimeKullervoArmorCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourC.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 45,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL": {
+        "name": "/Lotus/Language/Primes/PrimeKullervoArmorLName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Primes/PrimeKullervoArmorLDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/KullervoPrimeArmourL.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 35,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/PrimeLavosArmor/PrimeLavosArmorA": {
         "name": "/Lotus/Language/Primes/LavosPrimeArmourAName",
         "codexSecret": false,
@@ -4327,6 +4426,36 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 35
+    },
+    "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackAArmor": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026RailjackAArmorName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026RailjackAArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackAArmor.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackCArmor": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026RailjackCArmorName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026RailjackCArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackCArmor.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 45,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackLArmor": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026RailjackLArmorName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026RailjackLArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/Tennobaum2026RailjackLArmor.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 35,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Armor/RedVeilArmor/RedVeilAArmor": {
         "name": "/Lotus/Language/Cosmetics/RedVeilArmorAName",
@@ -4755,6 +4884,16 @@
             "CP_ANDROID"
         ],
         "platinumCost": 50
+    },
+    "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor": {
+        "name": "/Lotus/Language/Armour/SentBryskoShoulderCapeAArmorName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Armour/SentBryskoShoulderCapeAArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SentBryskoShoulderCapeAArmor.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Armor/SentEvoArmor/SentEvoArmor1A": {
         "name": "/Lotus/Language/Cosmetics/SentEvoArmor1AName",
@@ -5260,6 +5399,26 @@
         "excludeFromCodex": true,
         "description": "/Lotus/Language/Cosmetics/StalkerShoulderArmorADesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/StalkerShoulderArmourA.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA": {
+        "name": "/Lotus/Language/TauHighMoon/SumpBruteArmorAName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpBruteArmorADesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/SumpDaxBruteArmourA.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC": {
+        "name": "/Lotus/Language/TauHighMoon/SumpShawlCName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpShawlCDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxShawlSyandana.png",
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 50,
@@ -6448,6 +6607,29 @@
         "platinumCost": 1000,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeDefaultArmourName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Primes/KullervoPrimeDefaultArmourDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/KullervoPrimeShoulderArmour.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeShoulderWristArmourName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Primes/KullervoPrimeShoulderWristArmourDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/KullervoPrimeShoulderWristArmour.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/LavosArmArmor": {
         "name": "/Lotus/Language/Cosmetics/WarframeDefaultArmourLavosName",
         "codexSecret": false,
@@ -6658,6 +6840,28 @@
         "platinumCost": 1000,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor": {
+        "name": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaArmorName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/SWShinwaVorunaArmor.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux": {
+        "name": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWShinwaVorunaLegAux.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWSonorityArmLeftArmor": {
         "name": "/Lotus/Language/SteamWorkshop/SWSonorityLeftArmArmourName",
         "codexSecret": false,
@@ -6669,6 +6873,28 @@
             "CP_IOS",
             "CP_ANDROID"
         ],
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux": {
+        "name": "/Lotus/Language/SteamWorkshop/SWVorunaDemionnaAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/SteamWorkshop/SWVorunaDemionnaAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWVorunaDemionnaLegAux.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux": {
+        "name": "/Lotus/Language/SteamWorkshop/SWVorunaKuvaelDrahkaanisAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/SteamWorkshop/SWVorunaKuvaelDrahkaanisAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/SWVorunaKuvaelLegAux.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
         "platinumCost": 1000,
         "excludeFromMarket": true
     },
@@ -6735,6 +6961,17 @@
         "platinumCost": 1000,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux": {
+        "name": "/Lotus/Language/Deluxe/VorunaDeluxeAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Deluxe/VorunaDeluxeAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaDeluxeLegAux.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeArmArmor": {
         "name": "/Lotus/Language/Primes/VorunaPrimeArmArmourName",
         "codexSecret": false,
@@ -6746,12 +6983,47 @@
         "platinumCost": 1000,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeLegAux": {
+        "name": "/Lotus/Language/Primes/VorunaPrimeAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Primes/VorunaPrimeAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaPrimeLegAux.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux": {
+        "name": "/Lotus/Language/Skins/VorunaVoidshellAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Skins/ChameleonSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/VorunaVoidshellLegAux.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfArmArmor": {
         "name": "/Lotus/Language/Suits/WerewolfDefaultArmourAName",
         "codexSecret": false,
         "excludeFromCodex": true,
         "description": "/Lotus/Language/Suits/WerewolfDefaultArmourADesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/WarframeSpecific/VorunaDefaultArmour.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfLegAux": {
+        "name": "/Lotus/Language/Suits/WerewolfDefaultLegAuxName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Suits/WerewolfDefaultLegAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Misc/WerewolfLegAux.png",
         "productCategory": "WeaponSkins",
         "alwaysAvailable": true,
         "tradable": false,
@@ -8083,6 +8355,84 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoAgileAnims": {
+        "name": "/Lotus/Language/Cosmetics/BryskoAgileAnims",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Cosmetics/BryskoAgileAnimsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BryskoAgile.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "requirement": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoAgile",
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet": {
+        "name": "/Lotus/Language/Suits/BryskoAltHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Suits/BryskoAltHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoAltHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 75
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet": {
+        "name": "/Lotus/Language/Suits/BryskoChimeraHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Suits/BryskoChimeraHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoChimeraHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin": {
+        "name": "/Lotus/Language/Suits/BryskoChimeraSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Suits/BryskoChimeraSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/BryskoChimeraSkin.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Types/Items/Emotes/GeminiEmote",
+            "/Lotus/Types/Items/Emotes/LegendaryBryskoEmote",
+            "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet"
+        ],
+        "tradable": false,
+        "platinumCost": 195
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet": {
+        "name": "/Lotus/Language/Suits/BryskoHelmetName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Suits/BryskoHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/BryskoHelmet.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoNobleAnims": {
+        "name": "/Lotus/Language/Cosmetics/BryskoNobleAnims",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Cosmetics/BryskoNobleAnimsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BryskoNoble.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "requirement": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoNoble",
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Brysko/BryskoSkin": {
+        "name": "/Lotus/Language/Suits/BryskoDefaultSkinName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Suits/BryskoDefaultSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Warframes/Brysko.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/CaliberChicks/AshGeminiCaliberChicksRifleSkin": {
         "name": "/Lotus/Language/Cosmetics/CaliberChicksAshGeminiRifleSkinName",
         "codexSecret": false,
@@ -8928,6 +9278,16 @@
         "excludeFromCodex": true,
         "description": "/Lotus/Language/Seasonal/CNY2025SnakeEmblemDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Emblems/Cny2025SnakeEmblem.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 10000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Clan/CNY2027RamEmblem": {
+        "name": "/Lotus/Language/Seasonal/CNY2027RamEmblemName",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Seasonal/CNY2027RamEmblemDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Emblems/Cny2027RamEmblem.png",
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 10000,
@@ -9800,6 +10160,16 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 10000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Clan/TauEmblemItem": {
+        "name": "/Lotus/Language/Cosmetics/TauEmblemName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Cosmetics/TauEmblemDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Emblems/TauEmblem.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 100,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Clan/TenYearAnniversaryBadgeItem": {
@@ -10877,6 +11247,15 @@
         "tradable": false,
         "platinumCost": 60
     },
+    "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown": {
+        "name": "/Lotus/Language/SteamWorkshop/SWCykronoxCrownName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWCykronoxCrownDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SWCykronoxCrown.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 60
+    },
     "/Lotus/Upgrades/Skins/Crowns/SWGothicaSignaCrown": {
         "name": "/Lotus/Language/SteamWorkshop/SWGothicaSignaName",
         "codexSecret": false,
@@ -10922,6 +11301,26 @@
         "tradable": false,
         "platinumCost": 60
     },
+    "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDaxCrownName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDaxCrownDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SumpDaxCrown.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 85,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown": {
+        "name": "/Lotus/Language/TauHighMoon/SumpKigahCrownName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpKigahCrownDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/SumpKigahCrown.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 85,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Crowns/TnTempleSignaCrown": {
         "name": "/Lotus/Language/Cosmetics/TnTempleSignaName",
         "codexSecret": false,
@@ -10939,6 +11338,16 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 60
+    },
+    "/Lotus/Upgrades/Skins/Crowns/XmasMistletoeSignaCrown": {
+        "name": "/Lotus/Language/Seasonal/XmasMistletoeSignaCrownName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/XmasMistletoeSignaCrownDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Halo/XmasMistletoeSignaCrown.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 65,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/CrpArSniper/CrpArSniperLichSkin": {
         "name": "/Lotus/Language/Skins/CrpArSniperLichSkinName",
@@ -11131,6 +11540,86 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 110
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxArchgunSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDaxArchgunName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDaxArchgunDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/HeavyWeapons/Skins/SumpDaxArchgunSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxBowSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDaxBowName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDaxBowDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SumpDaxBowSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 110,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxHammerSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDaxHammerName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDaxHammerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxHammerSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 75,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxKatanaSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDaxKatanaName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDaxKatanaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxKatanaSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 115,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxKunaiSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpKunaiName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpKunaiDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/SumpDaxKunaiSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxLeverRifleSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpLeverRifleName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpLeverRifleDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SumpDaxLeverRifleSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 110,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxMageStaffSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpMageStaffName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpMageStaffDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxMageStaffSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 75,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Dax/SumpDaxTeshinGlaiveSkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpGlaiveName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpGlaiveDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxTeshinGlaiveSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 20,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Daybreak/DaybreakBubonicoSkin": {
         "name": "/Lotus/Language/Skins/InfArmCannonDaybreakSkinName",
@@ -11722,6 +12211,15 @@
         "tradable": false,
         "platinumCost": 75,
         "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeNaginataName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeNaginataDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/KoumeiDeluxeNaginataSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 45
     },
     "/Lotus/Upgrades/Skins/Deluxe/LimboDeluxeCardSkin": {
         "name": "/Lotus/Language/Skins/LimboDeluxeCardSkinName",
@@ -12751,6 +13249,16 @@
         "platinumCost": 165,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera": {
+        "name": "/Lotus/Language/Ephemera/CGlaiveDaxDroneEphemeraName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Ephemera/CGlaiveDaxDroneEphemeraDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/CGlaiveDaxDroneEphemera.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 165,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Effects/CalibanDeluxeEphemera": {
         "name": "/Lotus/Language/Cosmetics/CalibanDeluxeEphemeraName",
         "codexSecret": false,
@@ -13287,6 +13795,16 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 60,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Effects/LushEphemera": {
+        "name": "/Lotus/Language/Ephemera/LushEphemeraName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Ephemera/LushEphemeraDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Ephemera/LushEphemera.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 165,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Effects/NarmerEvolvingEphemeraA": {
@@ -18942,6 +19460,49 @@
         "tradable": false,
         "platinumCost": 40
     },
+    "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet": {
+        "name": "/Lotus/Language/TauHighMoon/SumpHorseHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpHorseHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Horse/Helmets/SumpDaxHorseHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 60,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseSaddle": {
+        "name": "/Lotus/Language/TauHighMoon/SumpHorseSaddleName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpHorseSaddleDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Horse/Saddles/SumpDaxHorseSaddle.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 90,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail": {
+        "name": "/Lotus/Language/TauHighMoon/SumpHorseTailName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpHorseTailDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Horse/Tails/SumpDaxHorseTail.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 40,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin": {
+        "name": "/Lotus/Language/TauHighMoon/SumpOroHorseName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpOroHorseDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Horse/BodySkins/SumpOrokinHorseBodySkin.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail"
+        ],
+        "tradable": false,
+        "platinumCost": 220,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Hoverboard/HoverboardStickerA": {
         "name": "/Lotus/Language/Hoverboards/HoverboardStickerA",
         "codexSecret": false,
@@ -21044,6 +21605,37 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 75
+    },
+    "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeAux": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeAuxName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeAuxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KoumeiDeluxeSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KoumeiDeluxeHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KoumeiDeluxeSkin.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet",
+            "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeAux"
+        ],
+        "tradable": false,
+        "platinumCost": 165
     },
     "/Lotus/Upgrades/Skins/Koumei/KoumeiHelmet": {
         "name": "/Lotus/Language/Suits/KoumeiHelmetName",
@@ -25228,6 +25820,15 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Nokko/SWNokkoMycosecHelmet": {
+        "name": "/Lotus/Language/SteamWorkshop/SWNokkoMycosecHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWNokkoMycosecHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWNokkoMycosecHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105
+    },
     "/Lotus/Upgrades/Skins/Nvidia/NvidiaBratonSkin": {
         "name": "/Lotus/Language/Items/NvidiaBratonSkinName",
         "codexSecret": false,
@@ -28917,6 +29518,15 @@
         "platinumCost": 75,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA": {
+        "name": "/Lotus/Language/Cosmetics/HairRaverA",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Items/GenericOperatorHairDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Operator/Cosmetics/Hair/HairRaverA.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 25
+    },
     "/Lotus/Upgrades/Skins/Operator/Heads/AdultAlbedoA": {
         "name": "/Lotus/Language/Operator/AlbedoAName",
         "codexSecret": false,
@@ -32473,6 +33083,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast": {
+        "name": "/Lotus/Language/TauHighMoon/SkirtAdultOperatorCatulastName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/TauHighMoon/SkirtAdultOperatorCatulastDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtAdultOperatorCatulast.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 25,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorDemonframe": {
         "name": "/Lotus/Language/Operator/HipDrifterDemonframeName",
         "codexSecret": false,
@@ -32683,6 +33304,19 @@
         "productCategory": "WeaponSkins",
         "additionalItems": [
             "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultCalDeluxe"
+        ],
+        "tradable": false,
+        "platinumCost": 25,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast": {
+        "name": "/Lotus/Language/TauHighMoon/SkirtOperatorCatulastName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SkirtOperatorCatulastDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Operator/ArmourSets/Hips/SkirtOperatorCatulast.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast"
         ],
         "tradable": false,
         "platinumCost": 25,
@@ -34951,6 +35585,39 @@
         "tradable": false,
         "platinumCost": 75
     },
+    "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeBodyBladesName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Primes/KullervoPrimeBodyBladesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Primes/KullervoPrime.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Primes/KullervoPrimeHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/KullervoPrimeHelmet.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeDefaultSkinName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Primes/KullervoPrimeDefaultSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Primes/KullervoPrime.png",
+        "productCategory": "WeaponSkins",
+        "alwaysAvailable": true,
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoTwoHandedSwordSkin": {
         "name": "/Lotus/Language/Skins/KullervoTwoHandedSwordSkinName",
         "codexSecret": false,
@@ -35984,6 +36651,26 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 25
+    },
+    "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026KompressaSkin": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026KompressaSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026KompressaSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/Tennobaum2026KompressaSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 30,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026ThornbakSkin": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026ThornbakSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026ThornbakSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/Tennobaum2026ThornbakSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 25,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Promo/Seasonal/TennobaumArcaPlasmorSkin": {
         "name": "/Lotus/Language/Skins/TennobaumArcaPlasmorSkinName",
@@ -39573,6 +40260,26 @@
         "platinumCost": 50,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveSquareCapeName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/GlaiveSquareCapeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxSquareCape.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape": {
+        "name": "/Lotus/Language/TauHighMoon/GlaiveTwoTailsName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/GlaiveTwoTailsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxTwoTailsCape.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Scarves/CenturionCape": {
         "name": "/Lotus/Language/Items/CenturionCapeName",
         "codexSecret": false,
@@ -40219,6 +40926,15 @@
         "platinumCost": 105,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana": {
+        "name": "/Lotus/Language/Deluxe/KoumeiDeluxeSyandanaName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Deluxe/KoumeiDeluxeSyandanaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KoumeiDeluxeSyandana.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 110
+    },
     "/Lotus/Upgrades/Skins/Scarves/KulervoDeluxeSyandana": {
         "name": "/Lotus/Language/Cosmetics/KullervoDeluxeSyandanaName",
         "codexSecret": false,
@@ -40227,6 +40943,16 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 110
+    },
+    "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeSyandanaName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Primes/KullervoPrimeSyandanaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/KullervoPrimeCape.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Scarves/LasBackpackMedkitSyandana": {
         "name": "/Lotus/Language/Cosmetics/LasBackpackMedkitSyandanaName",
@@ -41649,6 +42375,15 @@
         ],
         "platinumCost": 105
     },
+    "/Lotus/Upgrades/Skins/Scarves/SWShinwaSyandana": {
+        "name": "/Lotus/Language/SteamWorkshop/SWShinwaSyandanaName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWShinwaSyandanaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SWShinwaSyandana.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105
+    },
     "/Lotus/Upgrades/Skins/Scarves/SWShirokuSyandana": {
         "name": "/Lotus/Language/SteamWorkshop/SWShirokuSyandanaName",
         "codexSecret": false,
@@ -41849,6 +42584,16 @@
         "tradable": false,
         "platinumCost": 100
     },
+    "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape": {
+        "name": "/Lotus/Language/Syandanas/SentBryskoShoulderCapeName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Syandanas/SentBryskoShoulderCapeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SentBryskoShoulderCape.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 95,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Scarves/SentSyandanaB": {
         "name": "/Lotus/Language/Cosmetics/SentSyandanaBName",
         "codexSecret": false,
@@ -41999,6 +42744,16 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 70
+    },
+    "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner": {
+        "name": "/Lotus/Language/TauHighMoon/SumpDoubleWarbannerName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/TauHighMoon/SumpDoubleWarbannerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/SumpDaxDoubleWarbanner.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Scarves/SyndicateAHScarf": {
         "name": "/Lotus/Language/Items/AHScarfName",
@@ -44116,6 +44871,61 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 35
+    },
+    "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankFive": {
+        "name": "/Lotus/Language/Sigils/TauFornaxRankFiveSigilName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Sigils/TauFornaxTanksSigilDesc",
+        "icon": "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel5.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankFour": {
+        "name": "/Lotus/Language/Sigils/TauFornaxRankFourSigilName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Sigils/TauFornaxTanksSigilDesc",
+        "icon": "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel4.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankOne": {
+        "name": "/Lotus/Language/Sigils/TauFornaxRankOneSigilName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Sigils/TauFornaxTanksSigilDesc",
+        "icon": "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel1.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankThree": {
+        "name": "/Lotus/Language/Sigils/TauFornaxRankThreeSigilName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Sigils/TauFornaxTanksSigilDesc",
+        "icon": "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel3.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankTwo": {
+        "name": "/Lotus/Language/Sigils/TauFornaxRankTwoSigilName",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "description": "/Lotus/Language/Sigils/TauFornaxTanksSigilDesc",
+        "icon": "/Lotus/Interface/Icons/Syndicates/FactionFornaxLevel2.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 0,
+        "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Sigils/Syndicate/CaviaRankFive": {
         "name": "/Lotus/Language/Sigils/CaviaRankFiveSigilName",
@@ -47393,6 +48203,16 @@
         "platinumCost": 40,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Sigils/WeGameNewYearRamSigil": {
+        "name": "/Lotus/Language/Sigils/WeGameNewYearRamSigilName",
+        "codexSecret": true,
+        "description": "/Lotus/Language/Sigils/WeGameNewYearRamSigilDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Sigils/Cny2027RamSigil.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 40,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Sigils/WeGameNewYearSnakeSigil": {
         "name": "/Lotus/Language/Sigils/WeGameNewYearSnakeSigilName",
         "codexSecret": false,
@@ -48556,6 +49376,15 @@
         "codexSecret": false,
         "description": "/Lotus/Language/SteamWorkshop/SWMaulleusDesc",
         "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SWMaulleusHammerSkin.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105
+    },
+    "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/HeavyWeapon/SWIgnakkHeavyBladeSkin": {
+        "name": "/Lotus/Language/SteamWorkshop/SWIgnakkHeavyBladeName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWIgnakkHeavyBladeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SWIgnakkHeavyBladeSkin.png",
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 105
@@ -52340,6 +53169,30 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet": {
+        "name": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaHelmetName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaHelmetDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Helmets/SWShinwaVorunaHelmet.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 105,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin": {
+        "name": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaSkinName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/SteamWorkshop/SWShinwaVorunaSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/SWShinwaVorunaSkin.png",
+        "productCategory": "WeaponSkins",
+        "additionalItems": [
+            "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux"
+        ],
+        "tradable": false,
+        "platinumCost": 165
+    },
     "/Lotus/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanisHelmet": {
         "name": "/Lotus/Language/SteamWorkshop/SWVorunaKuvaelDrahkaanisHelmetName",
         "codexSecret": false,
@@ -52358,7 +53211,8 @@
         "productCategory": "WeaponSkins",
         "additionalItems": [
             "/Lotus/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanisHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWKuvaelArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWKuvaelArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux"
         ],
         "tradable": false,
         "platinumCost": 165
@@ -52389,7 +53243,8 @@
         "productCategory": "WeaponSkins",
         "additionalItems": [
             "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux"
         ],
         "tradable": false,
         "platinumCost": 165
@@ -52411,7 +53266,8 @@
         "productCategory": "WeaponSkins",
         "additionalItems": [
             "/Lotus/Upgrades/Skins/Werewolf/VorunaDemionnaHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux"
         ],
         "tradable": false,
         "platinumCost": 165
@@ -52456,7 +53312,8 @@
         "productCategory": "WeaponSkins",
         "additionalItems": [
             "/Lotus/Upgrades/Skins/Werewolf/VorunaVoidShellHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfVoidshellArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfVoidshellArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux"
         ],
         "tradable": false,
         "platinumCost": 100,
@@ -52604,6 +53461,26 @@
         "productCategory": "WeaponSkins",
         "tradable": false,
         "platinumCost": 25,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026DexNouchali": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026DexNouchaliName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026DexNouchaliDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Syandanas/Tennobaum2026DexNouchali.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 1000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026Furax": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026FuraxName",
+        "codexSecret": false,
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026FuraxDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/Tennobaum2026Furax.png",
+        "productCategory": "WeaponSkins",
+        "tradable": false,
+        "platinumCost": 20,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/WinterSolstice/WinterSolsticeGammacorSkin": {

@@ -381,5 +381,15 @@
                 "RANGE": "30"
             }
         ]
+    },
+    "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod": {
+        "description": "/Lotus/Language/Mods/WarframeUmbraModSetDesc",
+        "icon": "/Lotus/Interface/Cards/Images/Sets/Umbra/UmbraHeader.png",
+        "numUpgradesInSet": 2,
+        "buffSet": true,
+        "levelStats": [
+            {},
+            {}
+        ]
     }
 }

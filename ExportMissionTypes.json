@@ -174,5 +174,29 @@
     "MT_PAINT_FLOOD": {
         "index": 45,
         "name": "/Lotus/Language/Missions/MissionName_PaintFlood"
+    },
+    "MT_PROTECTION": {
+        "index": 46,
+        "name": "/Lotus/Language/Missions/MissionName_Protection"
+    },
+    "MT_RACKET": {
+        "index": 47,
+        "name": "/Lotus/Language/Missions/MissionName_Racket"
+    },
+    "MT_CONVOY_DEFENSE": {
+        "index": 48,
+        "name": "/Lotus/Language/Missions/MissionName_ConvoyDefense"
+    },
+    "MT_MAYHEM": {
+        "index": 49,
+        "name": "/Lotus/Language/Missions/MissionName_Mayhem"
+    },
+    "MT_HIGHWAY": {
+        "index": 50,
+        "name": "/Lotus/Language/Missions/MissionName_Highway"
+    },
+    "MT_NIGHT_WALK": {
+        "index": 51,
+        "name": "/Lotus/Language/Missions/MissionName_NightWalk"
     }
 }

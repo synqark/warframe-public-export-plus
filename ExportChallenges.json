@@ -530,6 +530,13 @@
         "icon": "/Lotus/Interface/Quests/EntratiLabs/EntratiLabLootCratesChallenge.png",
         "requiredCount": 3
     },
+    "/Lotus/Types/Challenges/EntratiLab/EntratiLabNearConduitVulnerabilityChallenge": {
+        "name": "/Lotus/Language/EntratiLab/EntratiGeneral/Challenge_EntratiLabNearConduitVulnerabilityChallenge_Name",
+        "description": "/Lotus/Language/EntratiLab/EntratiGeneral/Challenge_EntratiLabNearConduitVulnerabilityChallenge_Desc",
+        "flavour": "/Lotus/Language/EntratiLab/EntratiGeneral/Challenge_EntratiLabNearConduitVulnerabilityChallenge_Flavor",
+        "icon": "/Lotus/Interface/Quests/EntratiLabs/EntratiLabNearConduitVulnerabilityChallenge.png",
+        "requiredCount": 1
+    },
     "/Lotus/Types/Challenges/EntratiLab/EntratiLabRangedMechWeakpointChallenge": {
         "name": "/Lotus/Language/EntratiLab/EntratiGeneral/Challenge_EntratiLabRangedMechWeakpointChallenge_Name",
         "description": "/Lotus/Language/EntratiLab/EntratiGeneral/Challenge_EntratiLabRangedMechWeakpointChallenge_Desc",
@@ -659,12 +666,6 @@
             }
         ]
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyAFirmShake": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyAFirmShake_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/AFirmShake.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyAimGlide": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyAimGlide_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/AimGlide.png",
@@ -674,12 +675,6 @@
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyArtist": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyArtist_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/Artist.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyAugmentation": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyAugmentation_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/Augmentation.png",
         "requiredCount": 1,
         "standing": 1000
     },
@@ -713,12 +708,6 @@
         "requiredCount": 15000,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyCollectHundredResources": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyCollectHundredResources_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/Resources.png",
-        "requiredCount": 1500,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyCompleteMission": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyCompleteMission_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/CompleteAnyMission.png",
@@ -743,12 +732,6 @@
         "requiredCount": 1,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyDeathFromAbove": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyDeathFromAbove_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/DeathFromAbove.png",
-        "requiredCount": 10,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyDeployAirSupport": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyDeployAirSupport_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/DeployAirSupport.png",
@@ -770,24 +753,6 @@
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyDonateLeverian": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyDonateLeverian_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/Patron.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyFeedMeMore": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyFeedMeMore_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/FeedMeMore.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyHelpingHand": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyHelpingHand_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/HelpingHand.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyHijackCrewship": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyHijackCrewship_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/HijackCrewshipFromEnemy.png",
         "requiredCount": 1,
         "standing": 1000
     },
@@ -905,27 +870,9 @@
         "requiredCount": 150,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyKillThrall": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyKillThrall_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/KillKuvaThrall.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyLichNode": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyLichNode_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/ClearLichInfluencedNode.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyLiquidation": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyLiquidation_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/Liquidation.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyMedic": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyMedic_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/Medic.png",
         "requiredCount": 1,
         "standing": 1000
     },
@@ -935,34 +882,16 @@
         "requiredCount": 1,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyOpenLockers": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyOpenLockers_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/OpenLootLocker.png",
-        "requiredCount": 20,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPickUpEnergy": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyPickUpEnergy_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/EnergyOrbs.png",
         "requiredCount": 20,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPickUpMedallion": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyPickUpMedallion_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/FindSyndicateMedallions.png",
-        "requiredCount": 5,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPickUpMods": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyPickUpMods_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/FindMod.png",
         "requiredCount": 8,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPilotFallenMech": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyPilotFallenMech_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/PilotDownedMech.png",
-        "requiredCount": 1,
         "standing": 1000
     },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPlaceMarker": {
@@ -977,40 +906,10 @@
         "requiredCount": 1,
         "standing": 1000
     },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyPlayMinigame": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyPlayMinigame_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/ChildAtHeart.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyRequiemTotem": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyRequiemTotem_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/ActivateDeimosRequiemTotem.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailySalutations": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailySalutations_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/Salutations.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailySlideKills": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailySlideKills_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/KillEnemiesWhileSliding.png",
         "requiredCount": 10,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailySolveCiphers": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailySolveCiphers_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/SolveCipher.png",
-        "requiredCount": 8,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyStayOnTop": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyStayOnTop_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/StayOnTop.png",
-        "requiredCount": 20,
         "standing": 1000
     },
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailySuspendFiveEnemies": {
@@ -1058,12 +957,6 @@
     "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyWholeArsenal": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyWholeArsenal_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Daily/WholeArsenal.png",
-        "requiredCount": 1,
-        "standing": 1000
-    },
-    "/Lotus/Types/Challenges/Seasons/Daily/SeasonDailyYourMove": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonDailyYourMove_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/YourMove.png",
         "requiredCount": 1,
         "standing": 1000
     },
@@ -1223,12 +1116,6 @@
         "requiredCount": 1,
         "standing": 4500
     },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyEternalGuardian": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyEternalGuardian_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/EternalGuardian.png",
-        "requiredCount": 2,
-        "standing": 4500
-    },
     "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyFeedHelminth": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyFeedHelminth_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Weekly/FeedHelminthResource.png",
@@ -1239,18 +1126,6 @@
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyFinelyTuned_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Weekly/FinelyTuned.png",
         "requiredCount": 1,
-        "standing": 4500
-    },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyGildModular": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyGildModular_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/GildKitgunZaw.png",
-        "requiredCount": 1,
-        "standing": 4500
-    },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyHighGround": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHighGround_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/HighGround.png",
-        "requiredCount": 3,
         "standing": 4500
     },
     "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyHorsingAround": {
@@ -1274,12 +1149,6 @@
     "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyKillArchgunEnemies": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyKillArchgunEnemies_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Weekly/HeavyOrdnance.png",
-        "requiredCount": 500,
-        "standing": 4500
-    },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyKillEnemies": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyKillEnemies_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/KillEnemiesWeekly.png",
         "requiredCount": 500,
         "standing": 4500
     },
@@ -1311,12 +1180,6 @@
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyLoyalty_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Weekly/Loyalty.png",
         "requiredCount": 5000,
-        "standing": 4500
-    },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyMadLab": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyMadLab_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/MadLab.png",
-        "requiredCount": 1,
         "standing": 4500
     },
     "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyMineRarePlainsResources": {
@@ -1811,21 +1674,9 @@
         "requiredCount": 10,
         "standing": 4500
     },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyPickUpRareMods": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyPickUpRareMods_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/AcquireRareMods.png",
-        "requiredCount": 8,
-        "standing": 4500
-    },
     "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyPlainsBounties": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyPlainsBounties_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Weekly/BountiesPoE.png",
-        "requiredCount": 3,
-        "standing": 4500
-    },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyRailjackHijackDestroyThree": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyRailjackHijackDestroyThree_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Daily/FriendlyFire.png",
         "requiredCount": 3,
         "standing": 4500
     },
@@ -1931,12 +1782,6 @@
         "requiredCount": 30,
         "standing": 4500
     },
-    "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyZarimanBountyHunter": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyZarimanBountyHunter_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/ZarimanBountyHunter.png",
-        "requiredCount": 4,
-        "standing": 4500
-    },
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardAntiquarian": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardAntiquarian_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/Antiquarian.png",
@@ -2015,12 +1860,6 @@
         "requiredCount": 2,
         "standing": 7000
     },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardExterminateNoAlarm": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardExterminateNoAlarm_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/ExterminationWithoutAlarms.png",
-        "requiredCount": 1,
-        "standing": 7000
-    },
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardFallenAngel": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardFallenAngel_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/FallenAngel.png",
@@ -2030,12 +1869,6 @@
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardFastCapture": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardFastCapture_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/Speedster.png",
-        "requiredCount": 1,
-        "standing": 7000
-    },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardFinishLich": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardFinishLich_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/KillConvertKuvaLich.png",
         "requiredCount": 1,
         "standing": 7000
     },
@@ -2117,18 +1950,6 @@
         "requiredCount": 1,
         "standing": 7000
     },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardKillRopalolyst": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardKillRopalolyst_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Weekly/DefeatRopalolyst.png",
-        "requiredCount": 1,
-        "standing": 7000
-    },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardKillSilverGroveSpecters": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardKillSilverGroveSpecters_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/KillEnemiesHardcore.png",
-        "requiredCount": 1,
-        "standing": 7000
-    },
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardKillTank": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardKillTank_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/Tanked.png",
@@ -2153,12 +1974,6 @@
         "requiredCount": 4,
         "standing": 7000
     },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardPerplexed": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardPerplexed_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/Perplexed.png",
-        "requiredCount": 3,
-        "standing": 7000
-    },
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardRailjackMissions": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardRailjackMissions_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/Complete8RailjackMissions.png",
@@ -2174,12 +1989,6 @@
     "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardSpiderHunt": {
         "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardSpiderHunt_Name",
         "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/SpiderHunt.png",
-        "requiredCount": 1,
-        "standing": 7000
-    },
-    "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardSpyManualNoAlarms": {
-        "name": "/Lotus/Language/NightwaveChallenges/Challenge_SeasonWeeklyHardSpyManualNoAlarms_Name",
-        "icon": "/Lotus/Interface/Icons/Episodes/Hardcore/MachineInterface.png",
         "requiredCount": 1,
         "standing": 7000
     },
@@ -3246,6 +3055,14 @@
             }
         ]
     },
+    "/Lotus/Types/Challenges/Titles/CleavingGlaiveRank5TitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/CleavingGlaiveRank5Title",
+                "ItemCount": 1
+            }
+        ]
+    },
     "/Lotus/Types/Challenges/Titles/ClemTitleChallenge": {
         "countedRewards": [
             {
@@ -3298,6 +3115,30 @@
         "countedRewards": [
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/CompleteDescendiaWispTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/CompleteJeldrinZoffFornaxAssassinateTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/CompleteJeldrinZoffFornaxAssassinateTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/CompletePeritaThumperAssassinateTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/CompletePeritaThumperAssassinateTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/CompleteTauQuestTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/CompleteTauQuestTitle",
                 "ItemCount": 1
             }
         ]
@@ -3398,6 +3239,38 @@
             }
         ]
     },
+    "/Lotus/Types/Challenges/Titles/DetectiveCompletionTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/DetectiveModeAllTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/DetectiveModeCasinoTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/DetectiveModeCasinoTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/DetectiveModeDocksTitleChallegne": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/DetectiveModeDocksTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/DetectiveModeJunkyardTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/DetectiveModeJunkyardTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
     "/Lotus/Types/Challenges/Titles/DuviriTitleChallenge": {
         "countedRewards": [
             {
@@ -3450,6 +3323,14 @@
             }
         ]
     },
+    "/Lotus/Types/Challenges/Titles/FornaxRank5TitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/FornaxRank5Title",
+                "ItemCount": 1
+            }
+        ]
+    },
     "/Lotus/Types/Challenges/Titles/HardFragmentedTitleChallenge": {
         "countedRewards": [
             {
@@ -3474,6 +3355,14 @@
             }
         ]
     },
+    "/Lotus/Types/Challenges/Titles/Help100RacketTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/Help100RacketTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
     "/Lotus/Types/Challenges/Titles/HotwiredTitleChallenge": {
         "countedRewards": [
             {
@@ -3486,6 +3375,14 @@
         "countedRewards": [
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/HunhullsKillerTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/HunraEnforcersKillerTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/HunraEnforcersKillerTitle",
                 "ItemCount": 1
             }
         ]
@@ -3534,6 +3431,14 @@
         "countedRewards": [
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/LichKillerTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/LoseMillionChipsPortauTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/LoseMillionChipsPortauTitle",
                 "ItemCount": 1
             }
         ]
@@ -3658,6 +3563,14 @@
             }
         ]
     },
+    "/Lotus/Types/Challenges/Titles/MayhemMillionDamageTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/MayhemMillionDamageTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
     "/Lotus/Types/Challenges/Titles/MinVelTogetherTitleChallenge": {
         "countedRewards": [
             {
@@ -3742,6 +3655,14 @@
         "countedRewards": [
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/RoadToTauTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/RomanceLaryndeTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/RomanceLaryndeTitle",
                 "ItemCount": 1
             }
         ]
@@ -3878,6 +3799,14 @@
         "countedRewards": [
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/VorHardModeTitle",
+                "ItemCount": 1
+            }
+        ]
+    },
+    "/Lotus/Types/Challenges/Titles/WinMillionChipsPortauTitleChallenge": {
+        "countedRewards": [
+            {
+                "StoreItem": "/Lotus/StoreItems/Types/Items/Titles/WinMillionChipsPortauTitle",
                 "ItemCount": 1
             }
         ]

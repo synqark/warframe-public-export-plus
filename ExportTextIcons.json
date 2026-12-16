@@ -285,7 +285,9 @@
     },
     "MOUSE_B1": {
         "DIT_PC": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png",
-        "DIT_XBONE": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png"
+        "DIT_XBONE": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png",
+        "DIT_IOS": "/EE/Interface/Graphics/PlatformKeys/IOSController/IOSTap2_d.png",
+        "DIT_ANDROID": "/EE/Interface/Graphics/PlatformKeys/IOSController/IOSTap2_d.png"
     },
     "MOUSE_B2": {
         "DIT_PC": "/EE/Interface/Graphics/PlatformKeys/MouseWheelButton_d.png",
@@ -2297,5 +2299,83 @@
     },
     "IOS_VESSEL_GAZE": {
         "DIT_AUTO": "/EE/Interface/Graphics/PlatformKeys/IOSController/AbilityIcons/VesselLaser_d.png"
+    },
+    "NEW": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/ExclaimPending.png"
+    },
+    "TAU_CREDITS": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/TauCurrencyIcon_d.png"
+    },
+    "DT_SENTIENT_IMPACT": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Maelstrom_d.png"
+    },
+    "DT_SENTIENT_IMPACT_COLOR": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/MaelstromSymbol.png"
+    },
+    "DT_SENTIENT_IMPACT_COLOR_NO_ADV": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/MaelstromSymbol.png"
+    },
+    "DT_SENTIENT_IMPACT_OUTLINE": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Hud/Maelstrom_d.png"
+    },
+    "DT_SENTIENT_PUNCTURE": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Marrow_d.png"
+    },
+    "DT_SENTIENT_PUNCTURE_COLOR": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/MarrowSymbol.png"
+    },
+    "DT_SENTIENT_PUNCTURE_COLOR_NO_ADV": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/MarrowSymbol.png"
+    },
+    "DT_SENTIENT_PUNCTURE_OUTLINE": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Hud/Marrow_d.png"
+    },
+    "DT_SENTIENT_SLASH": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Tear_d.png"
+    },
+    "DT_SENTIENT_SLASH_COLOR": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/TearSymbol.png"
+    },
+    "DT_SENTIENT_SLASH_COLOR_NO_ADV": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StatSymbols/TearSymbol.png"
+    },
+    "DT_SENTIENT_SLASH_OUTLINE": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Damage/Hud/Tear_d.png"
+    },
+    "PERITA_JAMMING_STATION_POWER": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Markers/TauHighMoon/TauHMIconAssassinatePowerB1_d.png"
+    },
+    "PERITA_JAMMING_STATION_NO_POWER": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Markers/TauHighMoon/TauHMIconAssassinatePowerB2_d.png"
+    },
+    "HYDRAULYSTIC_FLUID": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceHydraulysticFluid.png"
+    },
+    "LASTBLOOM_SIGNET": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceLastbloomSignet.png"
+    },
+    "UNIVERSAL_AMNIOTIKA": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxResourceUniversalAmniotika.png"
+    },
+    "BITS": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StoreIcons/Currency/TauCredit.png"
+    },
+    "TAU_SURVIVAL_PILLAR_MARKER": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Markers/FornaxO2PostHudStatusLarge.png"
+    },
+    "TAU_SURVIVAL_PILLAR_OUTLINE_MARKER": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/Markers/FornaxO2PostHudStatusLargeOutline.png"
+    },
+    "TAU_CREDITS_OUTLINE": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/TauCurrencyIconOutlined_d.png"
+    },
+    "IOS_BRYSKO_CORECRACKER": {
+        "DIT_AUTO": "/EE/Interface/Graphics/PlatformKeys/IOSController/AbilityIcons/BryskoCorecracker_d.png"
+    },
+    "TAU_CHIPS": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxChips.png"
+    },
+    "LOCKED_LEFT_ALIGN": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/LockLeftIcon.png"
     }
 }

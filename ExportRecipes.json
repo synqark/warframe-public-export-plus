@@ -2874,6 +2874,36 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/ArmourAttachments/SumpShawlBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+                "ItemCount": 5000
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 10
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 250
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Components/AmberStarBlueprint": {
         "resultType": "/Lotus/Types/Items/FusionTreasures/OroFusexOrnamentB",
         "buildPrice": 100000,
@@ -6020,6 +6050,35 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Helmets/BryskoAltHelmetBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet",
+        "buildPrice": 20000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                "ItemCount": 600
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
+                "ItemCount": 300
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Tellurium",
+                "ItemCount": 2
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Helmets/CalibanAltHelmetBlueprint": {
         "resultType": "/Lotus/Upgrades/Skins/Sentient/CalibanAltHelmet",
         "buildPrice": 20000,
@@ -6684,6 +6743,35 @@
     },
     "/Lotus/Types/Recipes/Helmets/DragonAltHelmetBlueprint": {
         "resultType": "/Lotus/Upgrades/Skins/Dragon/DragonAltHelmet",
+        "buildPrice": 20000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                "ItemCount": 600
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
+                "ItemCount": 300
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Tellurium",
+                "ItemCount": 2
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Helmets/DuelistAltHelmetBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Duelist/DuelistAltHelmet",
         "buildPrice": 20000,
         "buildTime": 43200,
         "skipBuildTimePrice": 25,
@@ -10301,6 +10389,36 @@
             }
         ],
         "tradable": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/LandingCraftRecipes/GrineerShip/SkautPrimeBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "ItemCount": 100
+            }
+        ],
+        "tradable": false,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Recipes/LandingCraftRecipes/Gyroscope/GyroscopeAvionicsBlueprint": {
@@ -14112,6 +14230,66 @@
         "tradable": false,
         "creditsCost": 100000
     },
+    "/Lotus/Types/Recipes/Signas/KigahSignaBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 15
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 400
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Signas/SumpDaxSignaBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+                "ItemCount": 1000
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 30
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 300
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/SolarisRecipes/Arcanes/BulletToBatteryBlueprint": {
         "resultType": "/Lotus/Upgrades/CosmeticEnhancers/Utility/BulletToBattery",
         "buildPrice": 7500,
@@ -14662,6 +14840,36 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Syandanas/SumpDoubleWarbannerSyandanaBlueprint": {
+        "resultType": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 150
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 500
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 50
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 1000
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Syandanas/UruSyandanaBlueprint": {
         "resultType": "/Lotus/Upgrades/Skins/Scarves/RazorScarf",
         "buildPrice": 20000,
@@ -14773,6 +14981,127 @@
             {
                 "ItemType": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothUncommonFishAPartItem",
                 "ItemCount": 5
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoBlueprint": {
+        "resultType": "/Lotus/Powersuits/Brysko/Brysko",
+        "buildPrice": 25000,
+        "buildTime": 259200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 10
+            }
+        ],
+        "tradable": false,
+        "creditsCost": 35000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "ItemCount": 80
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 40
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 150
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 80
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 1010
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 150
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 50
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 250
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 300
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 120
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 200
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 80
             }
         ],
         "tradable": false,
@@ -20848,6 +21177,127 @@
             }
         ],
         "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeBlueprint": {
+        "resultType": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+        "buildPrice": 25000,
+        "buildTime": 259200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 15,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsComponent",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/OrokinCell",
+                "ItemCount": 5
+            }
+        ],
+        "tradable": true,
+        "creditsCost": 35000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 45,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Tellurium",
+                "ItemCount": 2
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Plastids",
+                "ItemCount": 450
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/PolymerBundle",
+                "ItemCount": 1425
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/AlloyPlate",
+                "ItemCount": 5500
+            }
+        ],
+        "tradable": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 100,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/ArgonCrystal",
+                "ItemCount": 2
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Cryotic",
+                "ItemCount": 600
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Circuits",
+                "ItemCount": 1100
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Nanospores",
+                "ItemCount": 4975
+            }
+        ],
+        "tradable": true,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsComponent",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 45,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Alertium",
+                "ItemCount": 2
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Neurode",
+                "ItemCount": 3
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Rubedo",
+                "ItemCount": 1250
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/Salvage",
+                "ItemCount": 3800
+            }
+        ],
+        "tradable": true,
         "excludeFromMarket": true
     },
     "/Lotus/Types/Recipes/WarframeRecipes/LOKIBlueprint": {
@@ -33135,6 +33585,219 @@
         "tradable": false,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunBarrelBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunBarrel",
+        "buildPrice": 20000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 540
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 70
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 300
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 40
+            }
+        ],
+        "tradable": false,
+        "creditsCost": 15000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunReceiverBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunReceiver",
+        "buildPrice": 20000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "ItemCount": 120
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 70
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 15
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 150
+            }
+        ],
+        "tradable": false,
+        "creditsCost": 15000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunStockBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunStock",
+        "buildPrice": 20000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 670
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 75
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 70
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 250
+            }
+        ],
+        "tradable": false,
+        "creditsCost": 15000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntletBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 750
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 65
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 30
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 150
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntletBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 150
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "ItemCount": 70
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 5
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 40
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaBladeBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaBlade",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 185
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "ItemCount": 35
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 10
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 50
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaHandleBlueprint": {
+        "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaHandle",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 350
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "ItemCount": 90
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "ItemCount": 60
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 350
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Weapons/WeaponParts/SiriusScytheBladeBlueprint": {
         "resultType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SiriusScytheBlade",
         "buildPrice": 20000,
@@ -41963,6 +42626,36 @@
         "creditsCost": 20000,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Weapons/RautaPrimeBlueprint": {
+        "resultType": "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 100,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeReceiver",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeBarrel",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeStock",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/OrokinCell",
+                "ItemCount": 10
+            }
+        ],
+        "tradable": true,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Weapons/ReconnasorBlueprint": {
         "resultType": "/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSDroidArray",
         "buildPrice": 20000,
@@ -42268,6 +42961,77 @@
             {
                 "ItemType": "/Lotus/Types/Items/MiscItems/OrokinCell",
                 "ItemCount": 1
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/SentBryskoShotgunBlueprint": {
+        "resultType": "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer",
+        "buildPrice": 25000,
+        "buildTime": 86400,
+        "skipBuildTimePrice": 25,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunBarrel",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunReceiver",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunStock",
+                "ItemCount": 1
+            }
+        ],
+        "tradable": false,
+        "creditsCost": 15000,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/SentEntBryskoFistBlueprint": {
+        "resultType": "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+        "buildPrice": 25000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet",
+                "ItemCount": 1
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/Weapons/SentEntTonfaBlueprint": {
+        "resultType": "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+        "buildPrice": 25000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaHandle",
+                "ItemCount": 2
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaBlade",
+                "ItemCount": 2
             }
         ],
         "tradable": false,
@@ -45431,6 +46195,32 @@
         "creditsCost": 35000,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Recipes/Weapons/VitricaPrimeBlueprint": {
+        "resultType": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica",
+        "buildPrice": 15000,
+        "buildTime": 43200,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "primeSellingPrice": 15,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/MiscItems/OrokinCell",
+                "ItemCount": 15
+            }
+        ],
+        "tradable": true,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/Recipes/Weapons/VolnusPrimeBlueprint": {
         "resultType": "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon",
         "buildPrice": 15000,
@@ -46231,6 +47021,36 @@
         "tradable": false,
         "excludeFromMarket": true,
         "oneTimePurchasable": true
+    },
+    "/Lotus/Types/Recipes/ScleraTinterBlueprint": {
+        "resultType": "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter",
+        "buildPrice": 20000,
+        "buildTime": 60,
+        "skipBuildTimePrice": 1,
+        "consumeOnUse": true,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "ItemCount": 100
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "ItemCount": 500
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "ItemCount": 20
+            },
+            {
+                "ItemType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "ItemCount": 500
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/Restoratives/Consumable/CatbrowVampireDisinfectBlueprint": {
         "resultType": "/Lotus/Types/Restoratives/CatbrowVampireDisinfect",
@@ -53422,6 +54242,52 @@
             {
                 "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthSynthetics",
                 "ItemCount": 790
+            }
+        ],
+        "tradable": false,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/Recipes/AbilityOverrides/BryskoCardsBlueprint": {
+        "resultType": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+        "buildPrice": 0,
+        "buildTime": 82800,
+        "skipBuildTimePrice": 50,
+        "consumeOnUse": false,
+        "num": 1,
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "hidden": true,
+        "ingredients": [
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthPheromones",
+                "ItemCount": 340
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthBiotics",
+                "ItemCount": 360
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthBile",
+                "ItemCount": 320
+            }
+        ],
+        "secretIngredientAction": "SIA_WARFRAME_ABILITY",
+        "secretIngredients": [
+            {
+                "ItemType": "/Lotus/Powersuits/Brysko/Brysko",
+                "ItemCount": 1
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthPheromones",
+                "ItemCount": 750
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthCalx",
+                "ItemCount": 600
+            },
+            {
+                "ItemType": "/Lotus/Types/Items/InfestedFoundry/HelminthSynthetics",
+                "ItemCount": 550
             }
         ],
         "tradable": false,

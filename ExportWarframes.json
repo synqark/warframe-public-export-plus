@@ -2370,6 +2370,59 @@
         "platinumCost": 325,
         "introducedAt": 1687359253
     },
+    "/Lotus/Powersuits/PaxDuviricus/KullervoPrime": {
+        "name": "/Lotus/Language/Primes/KullervoPrimeSuitName",
+        "parentName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricusBaseSuit",
+        "description": "/Lotus/Language/Primes/KullervoPrimeSuitDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Primes/KullervoPrime.png",
+        "health": 1005,
+        "shield": 0,
+        "armor": 625,
+        "stamina": 3,
+        "power": 200,
+        "codexSecret": false,
+        "masteryReq": 0,
+        "sprintSpeed": 1.1,
+        "passiveDescription": "/Lotus/Language/Suits/PaxDuviricusPassiveAbility",
+        "abilities": [
+            {
+                "uniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+                "name": "/Lotus/Language/Suits/PaxDuviricusTeleportAbilityName",
+                "description": "/Lotus/Language/Suits/PaxDuviricusTeleportAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/KullervoExecute.png",
+                "energyRequiredToActivate": 25
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
+                "name": "/Lotus/Language/Suits/PaxDuviricusBladesAbilityName",
+                "description": "/Lotus/Language/Suits/PaxDuviricusBladesAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/KullervoBackstab.png",
+                "energyRequiredToActivate": 50
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
+                "name": "/Lotus/Language/Suits/PaxDuviricusLinkAbilityName",
+                "description": "/Lotus/Language/Suits/PaxDuviricusLinkAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/KullervoSharedFate.png",
+                "energyRequiredToActivate": 75
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
+                "name": "/Lotus/Language/Suits/PaxDuviricusFieldAbilityName",
+                "description": "/Lotus/Language/Suits/PaxDuviricusFieldAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/KullervoRisingBlades.png",
+                "energyRequiredToActivate": 100
+            }
+        ],
+        "productCategory": "Suits",
+        "variantType": "VT_NORMAL",
+        "additionalItems": [
+            "/Lotus/Types/Items/Titles/KullervoPrimeTitle"
+        ],
+        "nemesisUpgradeTag": "InnateHeatDamage",
+        "platinumCost": 325,
+        "excludeFromMarket": true
+    },
     "/Lotus/Powersuits/Paladin/PaladinPrime": {
         "name": "/Lotus/Language/Primes/OberonPrimeName",
         "parentName": "/Lotus/Powersuits/Paladin/PaladinBaseSuit",
@@ -4720,7 +4773,8 @@
         "variantType": "VT_PRIME",
         "nemesisUpgradeTag": "InnateMagDamage",
         "platinumCost": 325,
-        "excludeFromMarket": true
+        "excludeFromMarket": true,
+        "introducedAt": 1790175780
     },
     "/Lotus/Powersuits/Garuda/GarudaPrime": {
         "name": "/Lotus/Language/Primes/GarudaPrimeName",
@@ -5456,7 +5510,8 @@
         "productCategory": "Suits",
         "variantType": "VT_NORMAL",
         "nemesisUpgradeTag": "InnateFreezeDamage",
-        "platinumCost": 370
+        "platinumCost": 370,
+        "introducedAt": 1790175780
     },
     "/Lotus/Powersuits/Dragon/Dragon": {
         "name": "/Lotus/Language/Suits/ChromaName",
@@ -6003,6 +6058,64 @@
         "nemesisUpgradeTag": "InnateHeatDamage",
         "platinumCost": 325,
         "introducedAt": 1718723953
+    },
+    "/Lotus/Powersuits/Brysko/Brysko": {
+        "name": "/Lotus/Language/TauMafia/BryskoName",
+        "parentName": "/Lotus/Powersuits/Brysko/BryskoBaseSuit",
+        "description": "/Lotus/Language/TauMafia/BryskoDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Warframes/Brysko.png",
+        "health": 675,
+        "shield": 200,
+        "armor": 600,
+        "stamina": 3,
+        "power": 175,
+        "codexSecret": false,
+        "masteryReq": 0,
+        "sprintSpeed": 1.1,
+        "passiveDescription": "/Lotus/Language/TauMafia/BryskoPassiveDesc",
+        "exalted": [
+            "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit",
+            "/Lotus/Powersuits/Brysko/Hound/BryskoHoundWeapon",
+            "/Lotus/Powersuits/Brysko/BryskoRevolver"
+        ],
+        "abilities": [
+            {
+                "uniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+                "name": "/Lotus/Language/TauMafia/BryskoCardsAbilityName",
+                "description": "/Lotus/Language/TauMafia/BryskoCardsAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/BryskoDeadmansHand.png",
+                "energyRequiredToActivate": 15
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+                "name": "/Lotus/Language/TauMafia/BryskoHoundAbilityName",
+                "description": "/Lotus/Language/TauMafia/BryskoHoundAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/BryskoTakedown.png",
+                "energyRequiredToActivate": 25
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+                "name": "/Lotus/Language/TauMafia/BryskoGritAbilityName",
+                "description": "/Lotus/Language/TauMafia/BryskoGritAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/BryskoBloodGambit.png",
+                "energyRequiredToActivate": 50
+            },
+            {
+                "uniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+                "name": "/Lotus/Language/TauMafia/BryskoRevolverAbilityName",
+                "description": "/Lotus/Language/TauMafia/BryskoRevolverAbilityDesc",
+                "icon": "/Lotus/Interface/Icons/Abilities/BryskoCorecracker.png",
+                "energyRequiredToActivate": 5
+            }
+        ],
+        "productCategory": "Suits",
+        "variantType": "VT_NORMAL",
+        "additionalItems": [
+            "/Lotus/Powersuits/Brysko/BryskoRevolver",
+            "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit"
+        ],
+        "nemesisUpgradeTag": "InnateElectricityDamage",
+        "platinumCost": 370
     },
     "/Lotus/Powersuits/BrokenFrame/XakuPrime": {
         "name": "/Lotus/Language/Primes/XakuPrimeSuitName",

@@ -2718,6 +2718,55 @@
         "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/HeirloomPackMesa",
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/Packages/2026Bundles/TauArsenalSupporterPack": {
+        "name": "/Lotus/Language/Bundles/TauArsenalSupPackName",
+        "description": "/Lotus/Language/Bundles/TauArsenalSupPackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/Marketing/TauArsenalPackMarketTile.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/TauArsenalBundle",
+                "purchaseQuantity": 1
+            }
+        ],
+        "bundledPlatinum": 200,
+        "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/TauArsenalBundle",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/Packages/2026Bundles/TauBryskoSupporterPack": {
+        "name": "/Lotus/Language/Bundles/TauBryskoSupPackName",
+        "description": "/Lotus/Language/Bundles/TauBryskoSupPackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/Marketing/BryskoWFPackMarketTile.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/WarframeBundles/BryskoItemsBundle",
+                "purchaseQuantity": 1
+            }
+        ],
+        "bundledPlatinum": 275,
+        "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/WarframeBundles/BryskoItemsBundle",
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/Packages/2026Bundles/TauCompleteSupporterPack": {
+        "name": "/Lotus/Language/Bundles/TauCompleteSupPackName",
+        "description": "/Lotus/Language/Bundles/TauCompleteSupPackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/Marketing/TauCompletePackMarketTile.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/WarframeBundles/BryskoItemsBundle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/TauArsenalBundle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Boosters/AffinityBooster7DayStoreItem",
+                "purchaseQuantity": 1
+            }
+        ],
+        "bundledPlatinum": 475,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/Packages/2026Bundles/TC2026DigitalPack": {
         "name": "/Lotus/Language/Bundles/TC2026DigitalPackName",
         "description": "/Lotus/Language/Bundles/TC2026DigitalPackDesc",
@@ -6235,6 +6284,58 @@
             }
         ],
         "platinumCost": 225
+    },
+    "/Lotus/Types/StoreItems/Packages/DeluxeBundles/KoumeiDeluxeArmourBundle": {
+        "name": "/Lotus/Language/Bundles/KoumeiDeluxeArmourBundleName",
+        "description": "/Lotus/Language/Bundles/KoumeiDeluxeArmourBundleDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/CosmeticBundles/Armour/KoumeiDeluxeArmourBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 100
+    },
+    "/Lotus/Types/StoreItems/Packages/DeluxeBundles/KoumeiDeluxeSkinBundle": {
+        "name": "/Lotus/Language/Bundles/KoumeiDeluxeSkinBundleName",
+        "description": "/Lotus/Language/Bundles/KoumeiDeluxeSkinBundleDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/WarframeBundles/KoumeiDeluxeBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 335
     },
     "/Lotus/Types/StoreItems/Packages/DeluxeBundles/KullervoDeluxeSkinBundle": {
         "name": "/Lotus/Language/Bundles/KullervoDeluxeBundleName",
@@ -14925,6 +15026,816 @@
             }
         ],
         "packageDiscount": 0.215
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsAshPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ash_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVUndaPrimeSentAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/YamakoPrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsAshPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ash_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Ninja/AshPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageAshPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageAshPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVUndaPrimeSentAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/YamakoPrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsAshPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdAshPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ash_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Ninja/AshPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsEmberPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ember_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTitanPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/PrimeFlameScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsEmberPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ember_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Ember/EmberPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageEmberPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageEmberPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeSicarus/PrimeSicarusPistol",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTitanPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/PrimeFlameScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsEmberPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdEmberPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Ember_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Ember/EmberPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeSicarus/PrimeSicarusPistol",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsFrostPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Frost_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTitanPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/PrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsFrostPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Frost_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Frost/FrostPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageFrostPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageFrostPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Rifle/LatronPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Scythe/ReaperWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTitanPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/PrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsFrostPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdFrostPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Frost_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Frost/FrostPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Rifle/LatronPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Scythe/ReaperWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsLokiPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Loki_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVSummusPrimeSentAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/PrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsLokiPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Loki_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Loki/LokiPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageLokiPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageLokiPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/PrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVSummusPrimeSentAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsLokiPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdLokiPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Loki_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Loki/LokiPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMagPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mag_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVDistillingExtractorPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTargisPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMagPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mag_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Mag/MagPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageMagPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageMagPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Shotgun/PrimeBoar",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVDistillingExtractorPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTargisPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMagPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMagPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mag_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Mag/MagPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Shotgun/PrimeBoar",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMesaPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mesa_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVOperatorPrimeAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Cowgirl/MesaPrimeAltHelmet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/PrimeDangleF",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMesaPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mesa_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Cowgirl/MesaPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageMesaPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageMesaPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeAkjagara/AkJagaraPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVOperatorPrimeAccessories",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Cowgirl/MesaPrimeAltHelmet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/PrimeDangleF",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsMesaPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdMesaPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Mesa_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Cowgirl/MesaPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeAkjagara/AkJagaraPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNovaPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nova_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVEdoPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Sigils/PrimeAccessSigilFive",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNovaPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nova_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/AntiMatter/NovaPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageNovaPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageNovaPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVEdoPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Sigils/PrimeAccessSigilFive",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNovaPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNovaPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nova_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/AntiMatter/NovaPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNyxPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nyx_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTargisPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/ValaPrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNyxPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nyx_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Jade/NyxPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageNyxPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageNyxPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/ThrowingWeapons/PrimeThrowingStar/PrimeHikou",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTargisPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/ValaPrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsNyxPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdNyxPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Nyx_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Jade/NyxPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/ThrowingWeapons/PrimeThrowingStar/PrimeHikou",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsRhinoPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Rhino_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/NoruPrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVDistillingExtractorPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsRhinoPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Rhino_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Rhino/RhinoPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageRhinoPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageRhinoPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/NoruPrimeScarf",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVDistillingExtractorPrimeSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsRhinoPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdRhinoPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Rhino_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Rhino/RhinoPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsVoltPrimeAccessoriesPack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeAccessoriesName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeAccessoriesDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Volt_AccessoriesPack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/KazeruPrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVEdoPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsVoltPrimeCompletePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeCompleteName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeCompleteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Volt_CompletePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Volt/VoltPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageVoltPrimeBright",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/StoreItems/AvatarImages/ImageVoltPrimeDark",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Archwing/PrimeJetPack/PrimeJetPack",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/MeleeDangles/KazeruPrimeMeleeDangle",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVEdoPrimeArmorSet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MegaPrimeVaultLegends/LegendsVoltPrimeStrikePack": {
+        "name": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeStrikeName",
+        "description": "/Lotus/Language/PrimeStore/MPVLgdVoltPrimeStrikeDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/MegaPrimeVault/Legends/WF_Volt_StrikePack_512x512.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Volt/VoltPrime",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Archwing/PrimeJetPack/PrimeJetPack",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle",
+                "purchaseQuantity": 1
+            }
+        ]
     },
     "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVAcanthusPrimeArmorSet": {
         "name": "/Lotus/Language/PrimeStore/MPVAcanthusArmorSet",
@@ -26899,6 +27810,61 @@
             }
         ]
     },
+    "/Lotus/Types/StoreItems/Packages/Tasks/TauFornax/GarvonTaskA": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagJokerName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagJokerDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJoker.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/Tasks/TauFornax/GarvonTaskB": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagJackName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagJackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagJack.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/Tasks/TauFornax/GarvonTaskC": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagQueenName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagQueenDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagQueen.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/Tasks/TauFornax/GarvonTaskD": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagKingName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagKingDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagKing.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/Tasks/TauFornax/GarvonTaskE": {
+        "name": "/Lotus/Language/TauMafia/TauFornaxDogTagAceName",
+        "description": "/Lotus/Language/TauMafia/TauFornaxDogTagAceDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Resources/TauFornax/TauFornaxDogTagAce.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
+                "purchaseQuantity": 1
+            }
+        ]
+    },
     "/Lotus/Types/StoreItems/Packages/Tasks/Zariman/AchimedeanTaskA": {
         "name": "/Lotus/Language/Zariman/ZarimanDogTagCommonName",
         "description": "/Lotus/Language/Zariman/ZarimanDogTagCommonDesc",
@@ -27150,6 +28116,35 @@
         ],
         "platinumCost": 55
     },
+    "/Lotus/Types/StoreItems/Packages/TauArsenalBundle": {
+        "name": "/Lotus/Language/Bundles/TauArsenalSupPackName",
+        "description": "/Lotus/Language/Bundles/TauArsenalSupPackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/Weapons/TauArsenalBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Game/MoaPets/BryskoHoundSkin",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Items/ShipDecos/Tau/LisetPropTauSlotMachine",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Items/ShipDecos/Tau/LisetPropTauPortauTable",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 525,
+        "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/2026Bundles/TauArsenalSupporterPack"
+    },
     "/Lotus/Types/StoreItems/Packages/TauDaxWeaponSkinBundle": {
         "name": "/Lotus/Language/Bundles/TauDaxWeaponSkinBundleName",
         "description": "/Lotus/Language/Bundles/TauDaxWeaponSkinBundleDesc",
@@ -27325,6 +28320,27 @@
             }
         ],
         "packageDiscount": 0.205
+    },
+    "/Lotus/Types/StoreItems/Packages/Tennobaum2026RailjackArmourBundle": {
+        "name": "/Lotus/Language/Seasonal/Tennobaum2026RailjackArmourBundleName",
+        "description": "/Lotus/Language/Seasonal/Tennobaum2026RailjackAArmorDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/CosmeticBundles/Armour/Tennobaum2026RailjackArmourBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackAArmor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackCArmor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackLArmor",
+                "purchaseQuantity": 1
+            }
+        ],
+        "packageDiscount": 0.2326,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/StoreItems/Packages/TennoCapePack": {
         "name": "/Lotus/Language/Items/TennoCapePackName",
@@ -29312,6 +30328,48 @@
             "CP_WINDOWS"
         ]
     },
+    "/Lotus/Types/StoreItems/Packages/TennoGenBundleTauA": {
+        "name": "/Lotus/Language/Bundles/TennoGenTauBundleAName",
+        "description": "/Lotus/Language/Bundles/TennoGenBundleGenericDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/TennoGen/TennoGenBundleTauA.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/SWShinwaSyandana",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 220,
+        "excludedPlatforms": [
+            "CP_WINDOWS"
+        ]
+    },
+    "/Lotus/Types/StoreItems/Packages/TennoGenBundleTauB": {
+        "name": "/Lotus/Language/Bundles/TennoGenTauBundleBName",
+        "description": "/Lotus/Language/Bundles/TennoGenBundleGenericDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/TennoGen/TennoGenBundleTauB.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Nokko/SWNokkoMycosecHelmet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/SteamWorkshop/Melee/HeavyWeapon/SWIgnakkHeavyBladeSkin",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Crowns/SWCykronoxCrown",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 220,
+        "excludedPlatforms": [
+            "CP_WINDOWS"
+        ]
+    },
     "/Lotus/Types/StoreItems/Packages/TennoGenBundleUnboundThree": {
         "name": "/Lotus/Language/Bundles/TennoGenBundleUnboundThreeName",
         "description": "/Lotus/Language/Bundles/TennoGenBundleGenericDesc",
@@ -31207,8 +32265,7 @@
                 "purchaseQuantity": 1
             }
         ],
-        "platinumCost": 145,
-        "excludeFromMarket": true
+        "platinumCost": 145
     },
     "/Lotus/Types/StoreItems/Packages/TNWSupporterPackA": {
         "name": "/Lotus/Language/Bundles/TheNewWarSupporterPackAName",
@@ -32448,6 +33505,59 @@
         ],
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/Packages/WarframeBundles/BryskoCapeBundle": {
+        "name": "/Lotus/Language/Bundles/TauBryskoCapeBundleName",
+        "description": "/Lotus/Language/Bundles/TauBryskoCapeBundleDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/CosmeticBundles/Syandanas/BryskoCapeBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 130
+    },
+    "/Lotus/Types/StoreItems/Packages/WarframeBundles/BryskoItemsBundle": {
+        "name": "/Lotus/Language/Bundles/TauBryskoSupPackName",
+        "description": "/Lotus/Language/Bundles/TauBryskoSupPackDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MarketBundles/WarframeBundles/BryskoItemsBundle.png",
+        "components": [
+            {
+                "typeName": "/Lotus/StoreItems/Powersuits/Brysko/Brysko",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoAltHelmet",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoChimeraSkin",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Types/Items/ShipDecos/Tau/LisetPropBryskoHat",
+                "purchaseQuantity": 1
+            },
+            {
+                "typeName": "/Lotus/StoreItems/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+                "purchaseQuantity": 1
+            }
+        ],
+        "platinumCost": 755,
+        "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/2026Bundles/TauBryskoSupporterPack"
+    },
     "/Lotus/Types/StoreItems/Packages/WarframeBundles/CitrineItemsBundle": {
         "name": "/Lotus/Language/Bundles/CitrineItemsBundleName",
         "description": "/Lotus/Language/Bundles/CitrineItemsBundleDesc",
@@ -32776,6 +33886,7 @@
                 "purchaseQuantity": 1
             }
         ],
+        "giftingBonus": "/Lotus/StoreItems/Types/Items/ShipDecos/Props/LisetPropIceblade",
         "platinumCost": 990,
         "platinumBundlePair": "/Lotus/Types/StoreItems/Packages/2026Bundles/IcebladeNarinSupporterPack"
     },
